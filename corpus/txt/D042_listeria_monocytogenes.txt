@@ -1,0 +1,75 @@
+Listeria monocytogenes
+
+Listeria monocytogenes es una especie de bacteria que se desarrolla intracelularmente y es causante de la listeriosis.​​ Es uno de los patógenos causante de infecciones alimentarias más violentos, con una tasa de mortalidad entre un 20 a 30 %, más alta que casi todas las restantes toxicoinfecciones alimentarias.​
+Listeria monocytogenes es un bacilo grampositivo, pequeño (0,4 a 0,5 micrones de ancho × 0,5 a 1,2 de largo) no ramificado y anaerobio facultativo capaz de proliferar en una amplia gama de temperaturas (1 °C a 45 °C) y una elevada concentración de sal. Es catalasapositivo y no presenta cápsula ni espora. Tiene flagelos peritricos, gracias a los cuales presenta movilidad a 30 °C o menos, pero es inmóvil a 37 °C, temperatura a la cual sus flagelos se inactivan.​​​
+
+
+== Concepto ==
+Listeria monocytogenes recibe su nombre del cirujano inglés Joseph Lister (Listeria) y de la capacidad de que extractos de su membrana estimulen la producción de monocitos (monocytogenes) en el conejo, aunque no en la enfermedad del humano.​
+
+
+== Características ==
+El género  se encuentra definido por poseer un contenido de ADN G+C, aproximadamente de un 38 % además en su membrana celular tiene una pared celular  de mureína, péptidoglucano que contiene ácido meso-diaminopimélico que se encuentra fijo a la membrana celular por el ácido teicoico y el ácido lipoteicoico presentes en la membrana celular. 
+Puede ser aislada de diversos ambientes como suelo, agua fresca, aguas residuales  y vegetación y puede llegar a infectar numerosos animales domésticos contaminando la vegetación y el suelo donde habitan.
+Es también un contaminante frecuente de los productos alimentarios, ya que es capaz de generar una biopelícula en alimentos que se encuentren en refrigeración, porque tiene la capacidad de crecer hasta a 4 °C.​
+La infección por Listeria monocytogenes, en el contexto del embarazo, suele diagnosticarse de forma tardía, produciéndose un cuadro muy grave, llamado granulomatosis infantiséptica, llegando a provocar abortos. También se ha relacionado con meningoencefalitis y meningitis especialmente en neonatos, ancianos e inmunodeprimidos, así como bacteriemia en mujeres gestantes, inmunodeprimidos y neonatos.
+
+
+== Patogenia ==
+Listeria monocytogenes es un patógeno facultativo intracelular que puede crecer en los macrófagos, las células epiteliales y los fibroblastos en cultivo. Tras la ingesta de alimentos contaminados, Listeria monocytogenes puede sobrevivir a la exposición a enzimas proteolíticas, ácido gástrico y sales biliares. 
+Principalmente contiene dos proteínas de superficie conocidas como internalina A e internalina B las cuales interactúan con los receptores de las células del huésped para la adhesión celular. Los receptores se conocen como E-cadherina y Met (este último siendo el receptor del factor de crecimiento de hepatocitos o HGF) que inducen la fagocitosis. La internalina A es necesaria para la internalización en ciertas subpoblaciones de células epiteliales, mientras que la internalina B promueve la entrada a un mayor número de células. Ambas proteínas están reguladas por el operón inIAB.​ 
+La presencia de internalinas facilita la entrada del microorganismo a las células. El organismo reacciona creando una especie de fagosoma con el fin de encapsular la bacteria pero ésta produce listeriolisina O y fosfolipasas C que le permiten destruir el fagosoma hidrolizando los lípidos de su membrana. Esta listeriolisina está codificada por el gen hly. Se ha demostrado además que la internalina B ayuda a la correcta formación de la vesícula de Listeria y a un escape vacular temprano reclutando proteínas como Rab7 o Vps34.​ Al estar dentro del citosol Listeria monocytogenes utiliza una proteína de superficie denominada ActA la cual genera la polimerización intracelular de la actina. Aparte de ActA, L. monocytogenes usa la proteína InIC para desplazarse a la siguiente célula y para reducir la respuesta inmune del huésped. Todas estas proteínas de supervivencia intracelular, además del operón inIAB, están reguladas por el factor de transcripción PrfA.​​
+Estos filamentos se reorganizan en una larga cola que se extiende desde un solo extremo de la bacteria. Mediante los movimientos de la cola el microorganismo migra por el citoplasma hacia la membrana de la célula huésped. En la periferia se forman protrusiones (filópodos) que pueden penetrar en las células adyacentes y que permiten el ingreso de la bacteria. Esto explica la necesidad de una inmunidad mediada por células. Puesto que estos microorganismos nunca son extracelulares, los anticuerpos humorales del huésped no serían efectivos.​
+
+
+== Identificación microbiológica ==
+
+Listeria monocytogenes se desarrolla muy bien en agar sangre generando colonias grisáceas y presentando beta hemólisis. Es un bacilo catalasapositivo, móvil y se evidencia en medios de cultivo semisólido donde a los 25 °C el microorganismo forma una especie de sombrilla. Se desarrolla de manera adecuada en bilis, por lo que se utilizan medios inclinados con agar bilis esculina. Esta prueba consiste en determinar la capacidad que tiene Listeria monocytogenes de hidrolizar la esculina a esculetina y la glucosa en presencia de sales biliares. La esculetina generada reacciona con los iones de hierro que contiene el cloruro férrico en el medio y genera una coloración negra, siendo esta positiva.​
+Listeria monocytogenes presenta un metabolismo fermentativo al generar ácido a partir de la glucosa y por producir acetona, lo que conlleva a una reacción de Voges-Proskauer positiva y no fermenta la xilosa. La fermentación de estos azúcares se evidencian por la técnica de Voges-Proskauer, la cual consiste en identificar si L. monocytogenes genera ácidos y diacetilo ya que el medio contiene azúcares fermentables. Para ver la reacción se utilizan los reveladores alfa-naftol y KOH. Si la suspensión se torna color rosa la prueba es positiva.​
+La prueba de CAMP es utilizada para la identificación de Listeria monocytogenes Consiste en sembrar en agar sangre una estría en forma horizontal de Listeria monocytogenes y una perpendicular a esta de S. aureus sin unirse entre sí. El resultado esperado será que Listeria monocytogenes genere el factor CAMP el cual produce un sinergismo con la beta lisina producida por Staphylococcus aureus sobre los eritrocitos generando una lisis de estos.​
+
+
+== Tratamiento ==
+Al ser la listeriosis una enfermedad relativamente rara en humanos, no hay estudios prospectivos y controlados que establezcan el mejor tratamiento antibiótico. Dado que la mayoría de los antibióticos son bacteriostáticos para Listeria monocytogenes, actualmente se considera que las mejores opciones son las combinaciones de gentamicina con penicilinas de espectro ampliado como la ampicilina.​​ Se han descrito fallos terapéuticos con estos antibióticos, pero nunca se ha demostrado in vitro resistencia al compuesto Antibiótico betalactámicoβ-lactámico utilizado. En el manejo de estas infecciones son de gran importancia el empleo de dosis altas y la duración adecuada del tratamiento, que deben individualizarse. En las enfermedades graves como la cerebritis o la granulomatosis infantiséptica, el inicio precoz del tratamiento es fundamental para el control de la infección. Estudios in vitro han demostrado sinergia de ampicilina y penicilina con aminoglucósidos. Esta asociación debe utilizarse en casos de granulomatosis infantiséptica o de sepsis neonatal. En aquellos pacientes con meningoencefalitis pueden asociarse aminoglucósidos, administrados por vía intratecal, al tratamiento base de penicilina o ampicilina.
+La combinación de trimetoprim y sulfametoxazol se ha utilizado con éxito en pacientes alérgicos a penicilinas, considerándose en la actualidad la terapia alternativa en esta circunstancia.
+La duración apropiada del tratamiento tampoco está clara. Tras dos semanas de terapia se han descrito recurrencias en pacientes inmunodeprimidos. Parece conveniente, por tanto, prolongar la terapia entre tres y seis meses en estos casos. En general dos semanas parecen ser suficientes en bacteriemias mientras que en meningitis se deberían utilizar ciclos más largos.​
+
+
+=== Resistencia antibiótica ===
+Listeria es resistente a las penicilinas naturales (penicilina G, penicilina V), penicilinas resistentes a β-lactamasa (meticilina, nafcilina, isoxazoilpenicilina—oxacilina, cloxacilina, dicloxacilina—) y a todas las cefalosporinas. Pero es susceptible a las penicilinas de espectro ampliado.​​
+
+
+=== Alternativas ===
+Otras alternativas son cotrimoxazol, eritromicina, cloranfenicol, rifampicina, tetraciclinas, carbapenémicos, entre otros.
+Igualmente, en agosto de 2006, la FDA (Food and Drug Administration) de Estados Unidos aprobó el uso de bacteriófagos en ciertas carnes con el fin de acabar con la bacteria Listeria monocytogenes.​
+
+
+== Profilaxis ==
+
+Es necesario un control exhaustivo en todas las fases. En las empresas alimentarias se debe implantar un programa de autocontrol de los procesos según el Sistema APPCC:​
+
+En la granja hay que controlar el ensilado para que acidifique cuanto antes, porque en el medio ácido la bacteria se desarrolla muy mal.
+Almacenar la leche a menos de 4 °C, para evitar el desarrollo microbiano.​
+Durante el procesado de los alimentos se debe evitar la contaminación cruzada, evitando que contacten los alimentos ya cocinados con los crudos.
+El trabajador que tenga síntomas de padecer la enfermedad debe abstenerse de manipular alimentos.
+Se deben cocinar los alimentos a temperaturas elevadas y durante el tiempo suficiente, así mismo evitar consumir alimentos crudos.​
+Los vegetales se deben lavar y desinfectar si se van a consumir crudos.
+Es de suma importancia su control en la industria cárnica, evitando contaminaciones cruzadas de los canales con materias fecales durante el sacrificio de los animales.
+La bacteria crece con relativa facilidad a temperaturas bajas, por ello es importante que los equipos de refrigeración funcionen dentro de unos rangos de temperatura menores de 4 °C.​​
+
+
+== Véase también ==
+Listeria
+Brote de listeriosis en Canadá de 2008
+Brote de listeriosis en Chile de 2008-2009
+
+
+== Referencias ==
+
+
+== Enlaces externos ==
+ Wikimedia Commons alberga una categoría multimedia sobre Listeria monocytogenes.
+ Wikispecies tiene un artículo sobre Listeria monocytogenes.
+U.S. Food and Drug Administration. Foodborne Pathogenic Microorganisms and Natural Toxins Handbook: Listeria monocytogenes
+Public Health Agency of Canada
+Type strain of Listeria monocytogenes at BacDive -  the Bacterial Diversity Metadatabase

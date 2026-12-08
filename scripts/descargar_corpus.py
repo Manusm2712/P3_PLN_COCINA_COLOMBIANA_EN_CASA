@@ -29,6 +29,7 @@ URLS_FOODKEEPER = [
     "http://www.fsis.usda.gov/shared/data/ES/foodkeeper.json",
 ]
 HOY = date.today().isoformat()
+PAUSA_WIKIPEDIA = 3  # segundos entre solicitudes, para no recibir el error 429
 
 sesion = requests.Session()
 sesion.headers.update(CABECERAS)
@@ -39,17 +40,23 @@ def slug(texto):
     return re.sub(r"[^a-zA-Z0-9]+", "_", texto).strip("_").lower()[:50]
 
 
-def pedir(url, **kwargs):
-    for intento in range(3):
+def pedir(url, intentos=6, **kwargs):
+    for intento in range(1, intentos + 1):
         try:
             r = sesion.get(url, timeout=60, **kwargs)
+            if r.status_code == 429:
+                espera = max(int(r.headers.get("Retry-After", 0) or 0), 15 * intento)
+                print(f"   Wikipedia pide esperar (429): {espera} s…")
+                time.sleep(espera)
+                continue
             r.raise_for_status()
             return r
+        except requests.HTTPError:
+            raise
         except requests.RequestException as error:
-            if intento == 2:
-                raise
-            print(f"   reintento {intento + 1}: {error}")
-            time.sleep(2)
+            print(f"   reintento {intento}: {error}")
+            time.sleep(5 * intento)
+    raise RuntimeError(f"sin respuesta después de {intentos} intentos: {url}")
 
 
 def descargar_pdf(fuente, destino):
@@ -138,7 +145,7 @@ def main():
             else:
                 version = DESCARGADORES[fuente["tipo_fuente"]](fuente, destino)
                 print(f"{fuente['id']} OK  {destino.name}")
-                time.sleep(0.5)
+                time.sleep(PAUSA_WIKIPEDIA if fuente["tipo_fuente"].startswith("wikipedia") else 0.5)
             inventario.append({
                 "id": fuente["id"],
                 "titulo": fuente["titulo"],

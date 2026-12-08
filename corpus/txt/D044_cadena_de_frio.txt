@@ -1,0 +1,109 @@
+Cadena de frío
+
+Una cadena de frío es una cadena de suministro con temperatura controlada. Una cadena de frío ininterrumpida consiste en una serie continua de actividades de producción, almacenamiento y distribución de productos refrigerados, junto con el equipo y la logística asociados, que mantienen la calidad dentro de un rango de baja temperatura deseado.​ Se utiliza para preservar, extender y garantizar la vida útil de productos como frutas y verduras frescas,​ mariscos, alimentos congelados, película fotográfica, productos químicos, productos biológicos y productos farmacéuticos.​
+A diferencia de otros bienes o mercancías, los productos de la cadena de frío son perecederos y están siempre "en tránsito" hacia su uso o destino final, incluso cuando se almacenan temporalmente en cámaras frigoríficas. Por ello, se les denomina comúnmente "carga" durante todo su ciclo logístico.​ El objetivo principal es ralentizar el crecimiento de microorganismos y la actividad enzimática que causan la descomposición, preservando así la calidad, la seguridad y el valor nutricional.​​
+
+
+== Principios fundamentales ==
+La eficacia de una cadena de frío se rige por principios clave que determinan la calidad final del producto:
+
+Principio 3T (Tiempo, Temperatura, Tolerancia): La calidad final del producto es el resultado acumulativo del tiempo que pasa a una temperatura determinada y de la tolerancia intrínseca del producto a esas condiciones. Dado que el deterioro por temperatura es acumulativo e irreversible, la gestión precisa de estos tres factores es crítica.​​
+Principio de la integridad de la cadena: Una cadena de frío es tan fuerte como su eslabón más débil. Una ruptura en cualquier punto (almacenamiento, carga, transporte, última milla) puede comprometer todo el lote, incluso si el resto de la cadena ha sido perfecta. Estas rupturas se conocen como "excursiones de temperatura".​​
+Efecto acumulativo: Las fluctuaciones de temperatura, incluso si son breves, tienen un efecto acumulativo en el deterioro del producto. Una serie de pequeñas excursiones puede ser tan dañina como una sola exposición prolongada a una temperatura inadecuada.​​
+
+
+== Historia ==
+Si bien el uso de hielo para la conservación de alimentos tiene raíces milenarias, la cadena de frío moderna comenzó con la refrigeración móvil en el siglo XIX:
+
+Comercio del hielo y primeros pasos: La recolección y el comercio de hielo natural a gran escala, liderado por empresarios como Frederic Tudor a principios del 1800, demostró la viabilidad de enviar productos perecederos a largas distancias. Esto llevó al desarrollo de los primeros barcos y camiones frigoríficos (básicamente, neveras con ruedas que usaban bloques de hielo).​​
+Refrigeración mecánica: La invención de la refrigeración mecánica fue un hito. El inventor afroamericano Frederick McKinley Jones desarrolló la primera unidad de refrigeración automática para camiones. En 1938, junto al empresario Joseph A. Numero, cofundó la compañía que más tarde se conocería como Thermo King. Obtuvieron la patente el 12 de julio de 1940, revolucionando el transporte de alimentos perecederos por carretera.​​
+Expansión farmacéutica y médica: Desde la década de 1950, la tecnología se aplicó para preservar tejidos y células. Su importancia se disparó con los avances médicos, como los tratamientos contra el cáncer, que requieren la distribución de productos biológicos altamente sensibles.​
+El impacto de la COVID-19: La pandemia de COVID-19 y el desarrollo de las vacunas de ARN mensajero (ARNm) supusieron un punto de inflexión. Estas vacunas requieren temperaturas ultrabajas (de -70 °C para la vacuna de Pfizer-BioNTech), lo que puso de manifiesto la necesidad crítica de una infraestructura de "cadena más fría" (o "cadena de frío profunda") a escala global y aceleró la inversión y la innovación en el sector.​​
+
+
+== Usos ==
+Las cadenas de frío son esenciales en múltiples industrias. A continuación, se detallan los usos más críticos:
+
+
+=== Productos farmacéuticos y vacunas ===
+Este es uno de los sectores más exigentes. La cadena de frío garantiza la potencia y seguridad de medicamentos, insulina, hemoderivados y, crucialmente, las vacunas.
+
+Vacunas de ARNm (COVID-19): Requieren una cadena de frío ultrafría o criogénica, entre -90 °C y -60 °C, para mantener la estabilidad de la molécula de ARN mensajero. Esto exige el uso de ultracongeladores especializados y contenedores con hielo seco.​​
+Vacunas congeladas: Vacunas como la de la varicela o el herpes zóster necesitan mantenerse a -20 °C.​
+Vacunas y medicamentos refrigerados: La gran mayoría (vacunas contra la gripe, la mayoría de las insulinas) deben mantenerse entre 2 °C y 8 °C. Cualquier desviación de este rango puede provocar la pérdida de eficacia o incluso la toxicidad del producto.​
+La Organización Mundial de la Salud (OMS) ha establecido directrices estrictas para la cadena de frío de las vacunas, especialmente en países con climas cálidos y redes de transporte limitadas.​ La interrupción de esta cadena, como ocurrió durante la guerra hispano-estadounidense en Filipinas, puede provocar brotes de enfermedades prevenibles por vacunación.​
+
+
+=== Productos alimenticios ===
+La cadena de frío es fundamental para la seguridad alimentaria mundial, reduciendo pérdidas poscosecha y permitiendo el comercio global de perecederos.
+
+Productos frescos (frutas, verduras): La cadena de frío a menudo se combina con la atmósfera controlada (modificando los niveles de oxígeno, dióxido de carbono y humedad) para ralentizar la maduración y la respiración del producto.​​
+Pescados y mariscos: Son extremadamente perecederos. La cadena de frío debe comenzar inmediatamente después de la captura (a bordo del barco) y mantenerse ininterrumpidamente. Tecnologías como el hielo en suspensión (una mezcla de hielo y agua de mar) se utilizan para enfriar rápidamente el producto sin dañarlo.​​
+Lácteos, carnes y productos congelados: Requieren un control estricto para prevenir el crecimiento de patógenos como *Listeria monocytogenes* o *Salmonella*. Las fluctuaciones de temperatura pueden causar condensación y proliferación bacteriana, o dañar la textura del producto por la formación de grandes cristales de hielo.​
+
+
+=== Otros productos ===
+Productos químicos: Ciertos adhesivos, pinturas, lubricantes y compuestos industriales pueden degradarse o polimerizarse si no se mantienen en rangos de temperatura específicos.​
+Flores y plantas ornamentales: Su longevidad y calidad se extienden significativamente si se mantienen en frío desde el corte hasta el punto de venta.​
+Película fotográfica y productos biológicos: Su estructura química y viabilidad, respectivamente, dependen de un ambiente fresco y estable.​
+
+
+== Componentes de la cadena de frío ==
+Una cadena de frío eficaz se compone de varios elementos interconectados:
+
+Procesamiento en frío: La etapa inicial donde el producto se enfría rápidamente hasta su temperatura óptima de conservación. Ejemplos: pre-enfriamiento de frutas (eliminando el calor del campo) o el enfriamiento rápido de la leche recién ordeñada.​
+Almacenamiento en frío: Infraestructuras como cámaras frigoríficas, almacenes frigoríficos y ultracongeladores, diseñados con aislamiento térmico y sistemas de refrigeración para mantener rangos de temperatura específicos y estables.​
+Transporte en frío: Vehículos isotermos (con aislamiento pero sin refrigeración propia), frigoríficos (con sistema de refrigeración propio, también conocidos como "reefers") y contenedores reefer para barco, tren o avión. La tecnología de "transporte bajo cadena de frío" asegura la integridad de los productos durante su traslado.
+Distribución y venta en frío: La "última milla" y el punto de venta final. Incluye camionetas de reparto refrigeradas, cámaras frigoríficas en tiendas y los muebles frigoríficos (vitrinas refrigeradas) en los supermercados.​​
+
+
+== Rangos de temperatura comunes ==
+Los rangos de temperatura varían según el producto. Una clasificación estándar en la industria logística es la siguiente:​​
+
+
+== Sistemas de refrigeración ==
+Para mantener estos rangos de temperatura se utilizan dos tipos principales de sistemas:
+
+Sistemas activos: Utilizan una fuente de energía (combustible del vehículo, electricidad de la red) para alimentar un sistema de refrigeración por compresión, similar a un frigorífico doméstico. Son comunes en camiones y contenedores reefer de larga distancia. Ofrecen un control preciso, pero dependen de un suministro continuo de energía y son susceptibles a averías mecánicas.​
+Sistemas pasivos: Utilizan contenedores o cajas altamente aislantes junto con acumuladores de frío (gel packs, placas eutécticas, hielo seco). No generan frío activamente, sino que "ralentizan" la entrada de calor del exterior. Son ideales para la "última milla" o envíos de volumen pequeño a medio. Su autonomía es limitada y dependen de una correcta "pre-acondicionamiento" (cargar los acumuladores de frío a la temperatura correcta).​
+
+
+== Validación y monitoreo ==
+Para garantizar que un producto nunca ha salido de su rango de temperatura seguro, la cadena de frío debe ser validada y monitoreada constantemente. Este proceso es una extensión de las buenas prácticas de fabricación (BPF) y es exigido por agencias reguladoras como la FDA (EE. UU.) y la EMA (Europa).​​
+
+Validación: Es el proceso documentado que demuestra que un equipo (una cámara, un camión), un proceso o un sistema de embalaje es capaz de mantener consistentemente las condiciones requeridas. Incluye pruebas en condiciones extremas (simulando el calor del verano o el frío del invierno).​
+Monitoreo continuo: Se utilizan dispositivos como:
+Registradores de datos (data loggers): Pequeños dispositivos electrónicos que miden y almacenan la temperatura (y a veces la humedad) a intervalos regulares durante todo el trayecto. Los datos se descargan al final para analizar el historial.​
+Indicadores de tiempo-temperatura (TTI): Etiquetas adhesivas que cambian de color de forma irreversible si el producto ha estado expuesto a temperaturas inaceptables durante un tiempo determinado. Son una solución visual y de bajo costo.​
+RFID y monitoreo en tiempo real (IoT): Las etiquetas RFID con sensores incorporados permiten el monitoreo en tiempo real. A través de redes celulares o satelitales, se puede conocer la ubicación exacta y la temperatura interior del contenedor en cualquier momento, recibiendo alertas automáticas si se produce una excursión de temperatura. Empresas como DHL y FedEx ofrecen sistemas de monitoreo 24/7 con capacidad de intervención inmediata.​​
+
+
+== Desafíos y tendencias futuras ==
+A pesar de los avances, la cadena de frío enfrenta desafíos importantes:
+
+Sostenibilidad: Los sistemas de refrigeración consumen mucha energía y muchos utilizan gases fluorados con alto potencial de calentamiento global (PCG). La tendencia es hacia refrigerantes naturales (CO2, amoniaco, propano), sistemas más eficientes y el uso de energías renovables.​
+Equidad global: La falta de infraestructura en países de ingresos bajos y medios es una barrera crítica, como se evidenció en la distribución de vacunas contra la COVID-19. Existe un gran esfuerzo por parte de organizaciones como la OMS y GAVI para fortalecer estas cadenas de suministro.​
+Visibilidad y predictibilidad: Aunque la tecnología IoT mejora la visibilidad, el reto es integrar todos los datos (temperatura, ubicación, humedad, golpes) en una sola plataforma y usar IA para predecir fallos (mantenimiento predictivo) o rutas óptimas antes de que ocurran.​
+
+
+== Véase también ==
+
+Crecimiento bacteriano
+Hielo seco
+HACCP
+Embalaje
+Duración
+Control de temperatura
+Descomposición térmica
+Aislamiento térmico
+Farmacopea de Estados Unidos
+Ultracongelador
+Refrigeración solar
+Vagón refrigerado
+Barco frigorífico
+
+
+== Referencias ==
+
+
+== Bibliografía ==

@@ -1,0 +1,57 @@
+id,titulo,formato,origen,url,fecha_version,archivo,tamano_kb
+D001,Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico,pdf,ICBF / FAO,https://www.minambiente.gov.co/wp-content/uploads/2023/11/guias_alimentarias_basadas_en_alimentos_para_la_poblacion_colombiana_mayor_de_2_anos_0.pdf,"Thu, 02 Nov 2023 10:55:05 GMT",corpus/pdf/D001_guias_alimentarias_basadas_en_alimentos_para_la_po.pdf,3380.7
+D002,Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Manual para facilitadores,pdf,ICBF / FAO,https://www.minambiente.gov.co/wp-content/uploads/2023/11/guias_alimentarias_basadas_en_alimentos_para_la_poblacion_colombiana_mayor_de_2_anos_3_0.pdf,"Thu, 02 Nov 2023 10:55:11 GMT",corpus/pdf/D002_guias_alimentarias_basadas_en_alimentos_para_la_po.pdf,3182.1
+D003,Manual sobre las cinco claves para la inocuidad de los alimentos,pdf,OMS,https://www.inti.gob.ar/assets/uploads/files/certificaciones/manipuladores-de-alimentos/manual_keys_es.pdf,2007,corpus/pdf/D003_manual_sobre_las_cinco_claves_para_la_inocuidad_de.pdf,3398.0
+D004,La inocuidad de los alimentos en el hogar,pdf,FAO,https://www.fao.org/3/cc0039es/cc0039es.pdf,"Mon, 15 May 2023 07:40:28 GMT",corpus/pdf/D004_la_inocuidad_de_los_alimentos_en_el_hogar.pdf,291.5
+D005,Manual para manipuladores de alimentos,pdf,FAO / OPS,https://www.inti.gob.ar/assets/uploads/files/certificaciones/manipuladores-de-alimentos/Manual-para-Manipuladores-alimentos-FAO.pdf,2016,corpus/pdf/D005_manual_para_manipuladores_de_alimentos.pdf,11182.1
+D006,Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana,pdf,ICBF,https://www.icbf.gov.co/system/files/caracterizacion-composicion-18-preparaciones-tradicionales-icbf1_0.pdf,"Fri, 05 Jun 2020 23:09:35 GMT",corpus/pdf/D006_caracterizacion_y_composicion_nutricional_de_18_pr.pdf,2136.0
+D007,Infografía Tabla de Composición de Alimentos Colombianos (TCAC),pdf,ICBF,https://www.icbf.gov.co/sites/default/files/infografia_tcac.pdf,2020,corpus/pdf/D007_infografia_tabla_de_composicion_de_alimentos_colom.pdf,3978.9
+D008,Manual las 5 claves para mantener los alimentos seguros,pdf,INCAP / OPS / OMS,https://www.mendoza.gov.ar/wp-content/uploads/sites/7/2020/12/Manual-las-5-claves-para-mantener-los-alimentos-seguros.pdf,2007,corpus/pdf/D008_manual_las_5_claves_para_mantener_los_alimentos_se.pdf,4257.1
+D009,Manual operativo para la implementación de preparaciones saludables en el sector gastronómico,pdf,Ministerio de Salud y Protección Social,https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/SNA/Manual-operativo-sector-gastronomico.pdf,"Wed, 09 May 2018 16:04:54 GMT",corpus/pdf/D009_manual_operativo_para_la_implementacion_de_prepara.pdf,3570.6
+D010,Guía de inocuidad de alimentos para establecimientos de almacenamiento,pdf,Ministerio de Salud y Protección Social / INVIMA,https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/SNA/Guia-inocuidad-alimentos-establecimientos-almacenamiento.pdf,2017,corpus/pdf/D010_guia_de_inocuidad_de_alimentos_para_establecimient.pdf,471.3
+D011,Manual manipulación de alimentos. Lectura fácil,pdf,Comunidad de Madrid,https://gestiona3.madrid.org/bvirtual/BVCM051386.pdf,2019,corpus/pdf/D011_manual_manipulacion_de_alimentos_lectura_facil.pdf,12185.6
+D012,Alimentarnos bien para estar sanos. Lección 8: Manteniendo los alimentos inocuos y nutritivos,pdf,FAO,https://fao.org/4/i3261s/i3261s09.pdf,"Mon, 08 Feb 2021 23:04:57 GMT",corpus/pdf/D012_alimentarnos_bien_para_estar_sanos_leccion_8_mante.pdf,6679.3
+D013,Glosario de alimentación saludable (Come sano),pdf,FAO,https://www.fao.org/fileadmin/user_upload/rlc/come-sano/g_es.pdf,"Fri, 02 May 2014 06:32:29 GMT",corpus/pdf/D013_glosario_de_alimentacion_saludable_come_sano.pdf,200.9
+D014,ABC de Cocinas para la Paz,pdf,Ministerio de las Culturas / FAO Colombia,https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/cocinas-para-la-paz/ABC.pdf,"Thu, 06 Nov 2025 13:08:45 GMT",corpus/pdf/D014_abc_de_cocinas_para_la_paz.pdf,2527.3
+D015,Bandeja paisa,html,Wikipedia en español,https://es.wikipedia.org/wiki/Bandeja_paisa,revisión 176308719 (descargado 2026-12-08),corpus/html/D015_bandeja_paisa.html,55.1
+D016,Ajiaco,html,Wikipedia en español,https://es.wikipedia.org/wiki/Ajiaco,revisión 175009787 (descargado 2026-12-08),corpus/html/D016_ajiaco.html,9.3
+D017,Sancocho,html,Wikipedia en español,https://es.wikipedia.org/wiki/Sancocho,revisión 174526262 (descargado 2026-12-08),corpus/html/D017_sancocho.html,68.6
+D018,Arepa,html,Wikipedia en español,https://es.wikipedia.org/wiki/Arepa,revisión 176574783 (descargado 2026-12-08),corpus/html/D018_arepa.html,271.3
+D019,Arepa de huevo,html,Wikipedia en español,https://es.wikipedia.org/wiki/Arepa_de_huevo,revisión 176076592 (descargado 2026-12-08),corpus/html/D019_arepa_de_huevo.html,20.7
+D020,Lechona,html,Wikipedia en español,https://es.wikipedia.org/wiki/Lechona,revisión 170962483 (descargado 2026-12-08),corpus/html/D020_lechona.html,17.5
+D021,Tamal,html,Wikipedia en español,https://es.wikipedia.org/wiki/Tamal,revisión 176138711 (descargado 2026-12-08),corpus/html/D021_tamal.html,266.9
+D022,Mondongo,html,Wikipedia en español,https://es.wikipedia.org/wiki/Mondongo,revisión 172037551 (descargado 2026-12-08),corpus/html/D022_mondongo.html,59.5
+D023,Changua,html,Wikipedia en español,https://es.wikipedia.org/wiki/Changua,revisión 175805046 (descargado 2026-12-08),corpus/html/D023_changua.html,29.6
+D024,Pandebono,html,Wikipedia en español,https://es.wikipedia.org/wiki/Pandebono,revisión 176215194 (descargado 2026-12-08),corpus/html/D024_pandebono.html,15.1
+D025,Almojábana,html,Wikipedia en español,https://es.wikipedia.org/wiki/Almojábana,revisión 175841407 (descargado 2026-12-08),corpus/html/D025_almojabana.html,141.3
+D026,Buñuelo,html,Wikipedia en español,https://es.wikipedia.org/wiki/Buñuelo,revisión 174176568 (descargado 2026-12-08),corpus/html/D026_bunuelo.html,70.0
+D027,Natilla,html,Wikipedia en español,https://es.wikipedia.org/wiki/Natilla,revisión 176637070 (descargado 2026-12-08),corpus/html/D027_natilla.html,43.2
+D028,Empanada,html,Wikipedia en español,https://es.wikipedia.org/wiki/Empanada,revisión 176568037 (descargado 2026-12-08),corpus/html/D028_empanada.html,200.0
+D029,Patacón,html,Wikipedia en español,https://es.wikipedia.org/wiki/Patacón,revisión 174242001 (descargado 2026-12-08),corpus/html/D029_patacon.html,7.5
+D030,Aguapanela,html,Wikipedia en español,https://es.wikipedia.org/wiki/Aguapanela,revisión 173415195 (descargado 2026-12-08),corpus/html/D030_aguapanela.html,20.4
+D031,Mazamorra,html,Wikipedia en español,https://es.wikipedia.org/wiki/Mazamorra,revisión 175671874 (descargado 2026-12-08),corpus/html/D031_mazamorra.html,74.9
+D032,Arroz con coco,html,Wikipedia en español,https://es.wikipedia.org/wiki/Arroz_con_coco,revisión 171429456 (descargado 2026-12-08),corpus/html/D032_arroz_con_coco.html,34.8
+D033,Gastronomía de Colombia,html,Wikipedia en español,https://es.wikipedia.org/wiki/Gastronomía_de_Colombia,revisión 176327400 (descargado 2026-12-08),corpus/html/D033_gastronomia_de_colombia.html,131.0
+D034,Chicharrón,html,Wikipedia en español,https://es.wikipedia.org/wiki/Chicharrón,revisión 175934379 (descargado 2026-12-08),corpus/html/D034_chicharron.html,69.4
+D035,Hogao,html,Wikipedia en español,https://es.wikipedia.org/wiki/Hogao,revisión 173291563 (descargado 2026-12-08),corpus/html/D035_hogao.html,19.1
+D036,Arroz con pollo,html,Wikipedia en español,https://es.wikipedia.org/wiki/Arroz_con_pollo,revisión 170529103 (descargado 2026-12-08),corpus/html/D036_arroz_con_pollo.html,21.3
+D037,Refrigerador,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Refrigerador,revisión 175642689 (2026-10-03),corpus/txt/D037_refrigerador.txt,13.4
+D038,Conservación de alimentos,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Conservación_de_alimentos,revisión 176574053 (2026-12-03),corpus/txt/D038_conservacion_de_alimentos.txt,27.5
+D039,Intoxicación alimentaria,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Intoxicación_alimentaria,revisión 167688743 (2025-05-30),corpus/txt/D039_intoxicacion_alimentaria.txt,14.9
+D040,Salmonella,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Salmonella,revisión 173769294 (2026-06-03),corpus/txt/D040_salmonella.txt,15.5
+D041,Botulismo,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Botulismo,revisión 176108786 (2026-11-02),corpus/txt/D041_botulismo.txt,14.9
+D042,Listeria monocytogenes,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Listeria_monocytogenes,revisión 176048194 (2026-10-29),corpus/txt/D042_listeria_monocytogenes.txt,10.7
+D043,Pasteurización,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Pasteurización,revisión 174643292 (2026-08-01),corpus/txt/D043_pasteurizacion.txt,27.4
+D044,Cadena de frío,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Cadena_de_frío,revisión 174474127 (2026-07-21),corpus/txt/D044_cadena_de_frio.txt,12.0
+D045,Fecha de caducidad,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Fecha_de_caducidad,revisión 176328471 (2026-11-16),corpus/txt/D045_fecha_de_caducidad.txt,3.6
+D046,Fibra alimentaria,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Fibra_alimentaria,revisión 176024910 (2026-10-27),corpus/txt/D046_fibra_alimentaria.txt,18.6
+D047,Índice glucémico,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Índice_glucémico,revisión 174804369 (2026-08-11),corpus/txt/D047_indice_glucemico.txt,7.5
+D048,Panela,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Panela,revisión 175999072 (2026-10-25),corpus/txt/D048_panela.txt,24.7
+D049,Manihot esculenta (yuca),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Manihot_esculenta,revisión 175336890 (2026-09-13),corpus/txt/D049_manihot_esculenta_yuca.txt,25.6
+D050,Plátano,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Plátano,revisión 176602437 (2026-12-04),corpus/txt/D050_platano.txt,31.7
+D051,Solanum tuberosum (papa),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Solanum_tuberosum,revisión 176595813 (2026-12-04),corpus/txt/D051_solanum_tuberosum_papa.txt,79.7
+D052,Zea mays (maíz),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Zea_mays,revisión 176453206 (2026-11-25),corpus/txt/D052_zea_mays_maiz.txt,50.1
+D053,Phaseolus vulgaris (fríjol),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Phaseolus_vulgaris,revisión 175998802 (2026-10-25),corpus/txt/D053_phaseolus_vulgaris_frijol.txt,22.6
+D054,Persea americana (aguacate),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Persea_americana,revisión 176532804 (2026-11-30),corpus/txt/D054_persea_americana_aguacate.txt,27.5
+D055,Arracacia xanthorrhiza (arracacha),txt,Wikipedia en español,https://es.wikipedia.org/wiki/Arracacia_xanthorrhiza,revisión 161238670 (2024-07-11),corpus/txt/D055_arracacia_xanthorrhiza_arracacha.txt,6.8
+D056,Olla a presión,txt,Wikipedia en español,https://es.wikipedia.org/wiki/Olla_a_presión,revisión 175195169 (2026-09-04),corpus/txt/D056_olla_a_presion.txt,13.1
