@@ -1,0 +1,387 @@
+{
+  "consulta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta con una sola intención sobre un tema específico de seguridad alimentaria.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D003-S0003",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 4",
+            "cita": "[D003, p. 4]",
+            "texto": "Catalogación por la Biblioteca de la OMS:\nManual sobre las cinco claves para la inocuidad de los alimentos. 1.Manipulación de alimentos - métodos. 2.Higiene alimentaria - métodos. 3.Contaminación de alimentos - prevención y control. 4.Manuales.",
+            "posicion": 1,
+            "puntaje": 10.8206,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D004-S0001",
+            "doc_id": "D004",
+            "titulo": "La inocuidad de los alimentos en el hogar",
+            "localizador": "p. 1",
+            "cita": "[D004, p. 1]",
+            "texto": "La importancia de la inocuidad de los alimentos\nUna de cada diez personas enferma \nal año por consumir alimentos no \ninocuos. Los alimentos no inocuos \nafectan especialmente a los grupos más \nvulnerables: mujeres embarazadas, \nniños menores de cinco años, ancianos \ny personas con un sistema inmunológico \ndebilitado. Los consumidores pueden influir \npositivamente en la prevención de las \nenfermedades de transmisión alimentaria, \nsi se mantienen informados y promueven \nla inocuidad de los alimentos. Al tomar \ndecisiones seguras y saludables sobre la \ndieta y practicar una manipulación que \ncontribuya a la inocuidad de los alimentos \nen el hogar, favorece la reducción de \nla carga mundial de morbilidad de las \nenfermedades y apoya el desarrollo de \nsistemas alimentarios sostenibles. Las cinco claves de la OMS para la inocuidad \nde los alimentos fueron creadas por un \ngrupo de científicos internacionales \npara dotar a todos los consumidores \ndel mundo de un conjunto de medidas \nsencillas y aplicables para prevenir las \nenfermedades transmitidas por los \nalimentos: mantener la limpieza, separar \nalimentos crudos y cocinados, cocinar \ncompletamente, mantener los alimentos a \ntemperaturas seguras y usar agua salubre \ny materias primas inocuas. La mayoría \nde las enfermedades trasmitidas por los \nalimentos se pueden prevenir mediante una \nmanipulación adecuada de los alimentos. ¡Usted y su familia pueden lograrlo!",
+            "posicion": 2,
+            "puntaje": 10.805,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D003-S0008",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 6",
+            "cita": "[D003, p. 6]",
+            "texto": "Se ha calculado que cada año mueren 1,8 millones de personas como consecuencia de enfermedades diarreicas, \ncuya causa puede atribuirse en la mayoría de los casos a la ingesta de agua o alimentos contaminados. Una preparación adecuada de los alimentos puede prevenir la mayoría de las enfermedades de transmisión \nalimentaria. Más de 200 enfermedades conocidas se transmiten a través de los alimentos.1\nLa Organización Mundial de la Salud (OMS) es consciente desde hace tiempo de la necesidad de concienciar \na los manipuladores de alimentos sobre sus responsabilidades respecto de la inocuidad de éstos. A principios \nde los años noventa, la OMS formuló las Diez reglas de oro para la preparación de alimentos inocuos, que \nse tradujeron y reprodujeron ampliamente. No obstante, se hizo evidente la necesidad de elaborar algo más \nsimple y de aplicación más general. Tras casi un año de consultas con expertos en inocuidad de los alimentos \ny en comunicación de riesgos, la OMS presentó en 2001 el póster Cinco claves para la inocuidad de los \nalimentos. en este póster se incluyen todos los mensajes de las Diez reglas de oro para la preparación de \nalimentos inocuos bajo encabezamientos más simples y fáciles de recordar, además de detallarse las razones \nque subyacen a las medidas propuestas. el póster Cinco claves para la inocuidad de los alimentos\nLos mensajes básicos de las Cinco claves para la inocuidad de los alimentos son: (1) mantenga la limpieza; (2)",
+            "posicion": 3,
+            "puntaje": 8.7508,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D003-S0084",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 30",
+            "cita": "[D003, p. 30]",
+            "texto": "recursos\nSe puede obtener más información sobre las cinco claves para la inocuidad de los alimentos en:\nwww.who.int/foodsafety/consumer/5keys/en/index.html\nSe pueden obtener copias electrónicas del póster en varios idiomas en:\nwww.who.int/foodsafety/publications/consumer/5keys/en/index.html\nLa adaptación de las cinco claves al contexto de los mercados de alimentos sanos está disponible en:\nwww.who.int/foodsafety/capacity/healthy_marketplaces/en/index.html\nAplicación de las cinco claves para la inocuidad de los alimentos en los países:\nLos asesores regionales de la OMS y los representantes de la OMS en los países desempeñan un papel fundamental \nen la creación y promoción de las políticas y prácticas de la OMS en los niveles regional y nacional. Se puede contactar \ncon ellos directamente para solicitar asistencia y asesoramiento respecto de la aplicación de las cinco claves para \nla inocuidad de los alimentos.",
+            "posicion": 4,
+            "puntaje": 8.0457,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D003-S0011",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 7",
+            "cita": "[D003, p. 7]",
+            "texto": "INTRODUCCIÓN \u0018MaNUal sObRe las CINCO Claves paRa la INOCUIDaD De lOs alIMeNTOs\nel Manual sobre las cinco claves para la inocuidad de los alimentos \nel Manual sobre las cinco claves para la inocuidad de los alimentos se divide en dos secciones. en la primera \nse proporciona material de referencia, y en la segunda se exponen las cinco claves para la inocuidad de los \nalimentos. en la sección segunda se detalla la información básica sobre la inocuidad de los alimentos que \nfigura en el póster Cinco claves para la inocuidad de los alimentos de la OMS, y se proponen formas de \ncomunicar esos mensajes. Al presentar el material relativo a las cinco claves para la inocuidad de los alimentos, \nes importante que esa información básica y su fundamento (esto es, el porqué) coincidan con los contenidos \nen el póster. La información proporcionada en la sección primera (material de referencia) no está concebida para ser \npresentada en el formato dado. el instructor puede elegir cómo y cuándo discutir los puntos contenidos en \nesta sección. el instructor debería determinar las cuestiones de esta sección que son aplicables a su auditorio \ne integrarlas en la presentación del material de la sección segunda. en ambas secciones, la información se divide en dos columnas. en la primera figura la información básica que \nse debería presentar a todos los auditorios. en la segunda se proporciona información adicional que no está",
+            "posicion": 5,
+            "puntaje": 7.7641,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          },
+          {
+            "chunk_id": "D008-S0013",
+            "doc_id": "D008",
+            "titulo": "Manual las 5 claves para mantener los alimentos seguros",
+            "localizador": "p. 10",
+            "cita": "[D008, p. 10]",
+            "texto": "2) Contaminación de alimentos \ncocidos con alimentos crudos o \ncon superficies contaminadas; y\n \n3) Mala cocción de los alimentos \nque no permite la destrucción \ntotal de los microbios. Estas enfermedades de origen ali-\nmentario podrían evitarse si se rea-\nlizan procedimientos que limiten \nel crecimiento y sobrevida de los \nmicrobios en los alimentos. Es impor-\ntante enseñar a la comunidad \neducativa y al personal encargado \nde preparar la alimentación escolar, \nasi como a la población en general, \nque siguiendo buenas prácticas de \nhigiene de los alimentos, utensilios y \nlugar de preparación, permite que \nlos alimentos sean considerados \n“seguros” de comer. Es decir, que \nse asegura que las personas que los \ncoman no corren ningún riesgo de \nadquirir enfermedades de origen \nalimentario. Considerando la importancia de \neste tema y la necesidad de con-\ntar con herramientas que promo-\ncionen estilos de vida saludables, \nespecíficamente relacionados con \nla inocuidad de alimentos, la OMS \nelaboró un manual sobre 5 claves \nbásicas para evitar la contami-\nnación de los alimentos durante su \npreparación y almacenamiento. Este manual ha sido adaptado \npara que los contenidos sean \nimpartidos en las escuelas prima-\nrias del país, como parte de la \niniciativa mundial de escuelas \nsaludables promovida por la OMS, \nla Organización Panamericana \nde la Salud (OPS) y el Instituto de \nNutrición de Centroamérica y",
+            "posicion": 6,
+            "puntaje": 7.338,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 12
+          }
+        ]
+      },
+      "segundos": 1.19
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "cinco claves para la inocuidad de los alimentos OMS mantenga la limpieza cocine completamente separe crudos y cocidos"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "cinco claves para la inocuidad de los alimentos OMS mantenga la limpieza cocine completamente separe crudos y cocidos",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D003-S0069",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 26",
+            "cita": "[D003, p. 26]",
+            "texto": "fORMUlaRIOs De evalUaCIÓN2\u0018 MaNUal sObRe las CINCO Claves paRa la INOCUIDaD De lOs alIMeNTOs\nii: para los participantes\nen este formulario se evalúan los conocimientos, las actitudes y los hábitos de los \nparticipantes en relación con la inocuidad de los alimentos. Los participantes deberían \nrellenar el formulario antes y después de la sesión de formación. Conocimientos\nClave 1 – Mantenga la limpieza\n1a. es importante lavarse las manos antes de manipular alimentos.  Verdadero  falso\n1b. Los trapos de limpieza pueden esparcir microorganismos.  Verdadero  falso\nClave 2 – Separe alimentos crudos y cocinados\n2a. Se puede utilizar la misma tabla de cortar para los alimentos crudos \ny los cocinados, siempre que parezca limpia.  Verdadero  falso\n2b. Los alimentos crudos y los cocinados se deben guardar por separado.  Verdadero  falso\nClave 3 – Cocine completamente\n3a. Los alimentos cocinados no tienen que recalentarse completamente.  Verdadero  falso\n3b. Para una cocción adecuada, cocine la carne hasta los 40°C.  Verdadero  falso\nClave 4 – Mantenga los alimentos a temperaturas seguras\n4a. La carne cocinada puede dejarse a temperatura ambiente durante la noche \npara que se enfríe antes de meterla en el refrigerador.  Verdadero  falso\n4b.",
+            "posicion": 1,
+            "puntaje": 8.9618,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          },
+          {
+            "chunk_id": "D003-S0033",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 13",
+            "cita": "[D003, p. 13]",
+            "texto": "separe alimentos crudos y cocinados;\n3. cocine completamente;\n4. mantenga los alimentos a temperaturas seguras; \ny\n5. use agua y materias primas seguras. Es muy importante seguir las cinco claves para la \ninocuidad de los alimentos, ya que una manipula-\nción adecuada de éstos es clave para prevenir las \nenfermedades de transmisión alimentaria. Estos mensajes constituyen información básica y \ndeberían trasladarse a todos los auditorios. En algunos países puede ser necesario tratar la \ncuestión del uso de agua y materias primas salubres \nantes de presentar las cinco claves para la inocuidad \nde los alimentos.",
+            "posicion": 2,
+            "puntaje": 8.6856,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D004-S0001",
+            "doc_id": "D004",
+            "titulo": "La inocuidad de los alimentos en el hogar",
+            "localizador": "p. 1",
+            "cita": "[D004, p. 1]",
+            "texto": "La importancia de la inocuidad de los alimentos\nUna de cada diez personas enferma \nal año por consumir alimentos no \ninocuos. Los alimentos no inocuos \nafectan especialmente a los grupos más \nvulnerables: mujeres embarazadas, \nniños menores de cinco años, ancianos \ny personas con un sistema inmunológico \ndebilitado. Los consumidores pueden influir \npositivamente en la prevención de las \nenfermedades de transmisión alimentaria, \nsi se mantienen informados y promueven \nla inocuidad de los alimentos. Al tomar \ndecisiones seguras y saludables sobre la \ndieta y practicar una manipulación que \ncontribuya a la inocuidad de los alimentos \nen el hogar, favorece la reducción de \nla carga mundial de morbilidad de las \nenfermedades y apoya el desarrollo de \nsistemas alimentarios sostenibles. Las cinco claves de la OMS para la inocuidad \nde los alimentos fueron creadas por un \ngrupo de científicos internacionales \npara dotar a todos los consumidores \ndel mundo de un conjunto de medidas \nsencillas y aplicables para prevenir las \nenfermedades transmitidas por los \nalimentos: mantener la limpieza, separar \nalimentos crudos y cocinados, cocinar \ncompletamente, mantener los alimentos a \ntemperaturas seguras y usar agua salubre \ny materias primas inocuas. La mayoría \nde las enfermedades trasmitidas por los \nalimentos se pueden prevenir mediante una \nmanipulación adecuada de los alimentos. ¡Usted y su familia pueden lograrlo!",
+            "posicion": 3,
+            "puntaje": 8.6021,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 14
+          },
+          {
+            "chunk_id": "D003-S0073",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 27",
+            "cita": "[D003, p. 27]",
+            "texto": " estoy de acuerdo  No estoy seguro/a  Discrepo\n1b. Mantener limpias las superficies de la cocina reduce el riesgo de enfermedad.  estoy de acuerdo  No estoy seguro/a  Discrepo\nClave 2 – Separe alimentos crudos y cocinados\n2a. La separación de los alimentos crudos y los cocinados contribuye a prevenir enfermedades.  estoy de acuerdo  No estoy seguro/a  Discrepo\n2b. Vale la pena molestarse en utilizar diferentes cuchillos y tablas de cortar para los alimentos crudos y los \ncocinados.  estoy de acuerdo  No estoy seguro/a  Discrepo\nClave 3 – Cocine completamente\n3a. Los termómetros para la carne son útiles para asegurarse de que los alimentos están completamente \ncalientes.  estoy de acuerdo  No estoy seguro/a  Discrepo\n3b. Las sopas y los guisos deberían hervirse siempre para garantizar su inocuidad.  estoy de acuerdo  No estoy seguro/a  Discrepo\nClave 4 – Mantenga los alimentos a temperaturas seguras\n4a. es más seguro descongelar los alimentos en un lugar fresco.  estoy de acuerdo  No estoy seguro/a  Discrepo\n4b. Creo que no es seguro dejar alimentos cocinados fuera del refrigerador durante más de dos horas.  estoy de acuerdo  No estoy seguro/a  Discrepo\nClave 5 – Use agua y materias primas seguras\n5a.",
+            "posicion": 4,
+            "puntaje": 7.9058,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 9
+          },
+          {
+            "chunk_id": "D005-S0068",
+            "doc_id": "D005",
+            "titulo": "Manual para manipuladores de alimentos",
+            "localizador": "p. 47",
+            "cita": "[D005, p. 47]",
+            "texto": "CINCO CLAVES PARA LA INOCUIDAD DE LOS ALIMENTOS\n45\nANEXOS ... Separa los alimentos \ncrudos de los cocidos\nEvita la contaminación cruzada! Los alimentos crudos pueden estar contaminados \ncon bacterias, y trasladarse a los alimentos \ncocidos o listos para comer. Separa siempre los alimentos crudos como pollos, carnes \ny pescados, de los cocinados y de los listos para comer. Conserva los alimentos en recipientes separados para \nevitar el contacto entre crudos y cocidos. Usa equipos y utensilios diferentes, como cuchillas o tablas \nde cortar, para manipular alimentos crudos y cocidos.",
+            "posicion": 5,
+            "puntaje": 5.8225,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D003-S0009",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 6",
+            "cita": "[D003, p. 6]",
+            "texto": "separa alimentos crudos y cocinados; (3) cocine completamente; (4) mantenga los alimentos a temperaturas \nseguras; y (5) use agua y materias primas seguras. el póster se ha traducido a más de 40 idiomas y se está \nutilizando para difundir el mensaje de la OMS sobre la higiene de los alimentos por todo el mundo. \u0004  Mead, P.S., et al, Food-Related Illness and Death in the United States Emerging Infectious Diseases, Vol 5, No.",
+            "posicion": 6,
+            "puntaje": 4.9418,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          }
+        ]
+      },
+      "segundos": 1.36
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D003-S0003",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 4",
+      "cita": "[D003, p. 4]",
+      "texto": "Catalogación por la Biblioteca de la OMS:\nManual sobre las cinco claves para la inocuidad de los alimentos. 1.Manipulación de alimentos - métodos. 2.Higiene alimentaria - métodos. 3.Contaminación de alimentos - prevención y control. 4.Manuales.",
+      "posicion": 1,
+      "puntaje": 10.8206,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D003-S0069",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 26",
+      "cita": "[D003, p. 26]",
+      "texto": "fORMUlaRIOs De evalUaCIÓN2\u0018 MaNUal sObRe las CINCO Claves paRa la INOCUIDaD De lOs alIMeNTOs\nii: para los participantes\nen este formulario se evalúan los conocimientos, las actitudes y los hábitos de los \nparticipantes en relación con la inocuidad de los alimentos. Los participantes deberían \nrellenar el formulario antes y después de la sesión de formación. Conocimientos\nClave 1 – Mantenga la limpieza\n1a. es importante lavarse las manos antes de manipular alimentos.  Verdadero  falso\n1b. Los trapos de limpieza pueden esparcir microorganismos.  Verdadero  falso\nClave 2 – Separe alimentos crudos y cocinados\n2a. Se puede utilizar la misma tabla de cortar para los alimentos crudos \ny los cocinados, siempre que parezca limpia.  Verdadero  falso\n2b. Los alimentos crudos y los cocinados se deben guardar por separado.  Verdadero  falso\nClave 3 – Cocine completamente\n3a. Los alimentos cocinados no tienen que recalentarse completamente.  Verdadero  falso\n3b. Para una cocción adecuada, cocine la carne hasta los 40°C.  Verdadero  falso\nClave 4 – Mantenga los alimentos a temperaturas seguras\n4a. La carne cocinada puede dejarse a temperatura ambiente durante la noche \npara que se enfríe antes de meterla en el refrigerador.  Verdadero  falso\n4b.",
+      "posicion": 1,
+      "puntaje": 8.9618,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 10,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D004-S0001",
+      "doc_id": "D004",
+      "titulo": "La inocuidad de los alimentos en el hogar",
+      "localizador": "p. 1",
+      "cita": "[D004, p. 1]",
+      "texto": "La importancia de la inocuidad de los alimentos\nUna de cada diez personas enferma \nal año por consumir alimentos no \ninocuos. Los alimentos no inocuos \nafectan especialmente a los grupos más \nvulnerables: mujeres embarazadas, \nniños menores de cinco años, ancianos \ny personas con un sistema inmunológico \ndebilitado. Los consumidores pueden influir \npositivamente en la prevención de las \nenfermedades de transmisión alimentaria, \nsi se mantienen informados y promueven \nla inocuidad de los alimentos. Al tomar \ndecisiones seguras y saludables sobre la \ndieta y practicar una manipulación que \ncontribuya a la inocuidad de los alimentos \nen el hogar, favorece la reducción de \nla carga mundial de morbilidad de las \nenfermedades y apoya el desarrollo de \nsistemas alimentarios sostenibles. Las cinco claves de la OMS para la inocuidad \nde los alimentos fueron creadas por un \ngrupo de científicos internacionales \npara dotar a todos los consumidores \ndel mundo de un conjunto de medidas \nsencillas y aplicables para prevenir las \nenfermedades transmitidas por los \nalimentos: mantener la limpieza, separar \nalimentos crudos y cocinados, cocinar \ncompletamente, mantener los alimentos a \ntemperaturas seguras y usar agua salubre \ny materias primas inocuas. La mayoría \nde las enfermedades trasmitidas por los \nalimentos se pueden prevenir mediante una \nmanipulación adecuada de los alimentos. ¡Usted y su familia pueden lograrlo!",
+      "posicion": 2,
+      "puntaje": 10.805,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 7,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D003-S0033",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 13",
+      "cita": "[D003, p. 13]",
+      "texto": "separe alimentos crudos y cocinados;\n3. cocine completamente;\n4. mantenga los alimentos a temperaturas seguras; \ny\n5. use agua y materias primas seguras. Es muy importante seguir las cinco claves para la \ninocuidad de los alimentos, ya que una manipula-\nción adecuada de éstos es clave para prevenir las \nenfermedades de transmisión alimentaria. Estos mensajes constituyen información básica y \ndeberían trasladarse a todos los auditorios. En algunos países puede ser necesario tratar la \ncuestión del uso de agua y materias primas salubres \nantes de presentar las cinco claves para la inocuidad \nde los alimentos.",
+      "posicion": 2,
+      "puntaje": 8.6856,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D003-S0008",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 6",
+      "cita": "[D003, p. 6]",
+      "texto": "Se ha calculado que cada año mueren 1,8 millones de personas como consecuencia de enfermedades diarreicas, \ncuya causa puede atribuirse en la mayoría de los casos a la ingesta de agua o alimentos contaminados. Una preparación adecuada de los alimentos puede prevenir la mayoría de las enfermedades de transmisión \nalimentaria. Más de 200 enfermedades conocidas se transmiten a través de los alimentos.1\nLa Organización Mundial de la Salud (OMS) es consciente desde hace tiempo de la necesidad de concienciar \na los manipuladores de alimentos sobre sus responsabilidades respecto de la inocuidad de éstos. A principios \nde los años noventa, la OMS formuló las Diez reglas de oro para la preparación de alimentos inocuos, que \nse tradujeron y reprodujeron ampliamente. No obstante, se hizo evidente la necesidad de elaborar algo más \nsimple y de aplicación más general. Tras casi un año de consultas con expertos en inocuidad de los alimentos \ny en comunicación de riesgos, la OMS presentó en 2001 el póster Cinco claves para la inocuidad de los \nalimentos. en este póster se incluyen todos los mensajes de las Diez reglas de oro para la preparación de \nalimentos inocuos bajo encabezamientos más simples y fáciles de recordar, además de detallarse las razones \nque subyacen a las medidas propuestas. el póster Cinco claves para la inocuidad de los alimentos\nLos mensajes básicos de las Cinco claves para la inocuidad de los alimentos son: (1) mantenga la limpieza; (2)",
+      "posicion": 3,
+      "puntaje": 8.7508,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 5,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D003-S0084",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 30",
+      "cita": "[D003, p. 30]",
+      "texto": "recursos\nSe puede obtener más información sobre las cinco claves para la inocuidad de los alimentos en:\nwww.who.int/foodsafety/consumer/5keys/en/index.html\nSe pueden obtener copias electrónicas del póster en varios idiomas en:\nwww.who.int/foodsafety/publications/consumer/5keys/en/index.html\nLa adaptación de las cinco claves al contexto de los mercados de alimentos sanos está disponible en:\nwww.who.int/foodsafety/capacity/healthy_marketplaces/en/index.html\nAplicación de las cinco claves para la inocuidad de los alimentos en los países:\nLos asesores regionales de la OMS y los representantes de la OMS en los países desempeñan un papel fundamental \nen la creación y promoción de las políticas y prácticas de la OMS en los niveles regional y nacional. Se puede contactar \ncon ellos directamente para solicitar asistencia y asesoramiento respecto de la aplicación de las cinco claves para \nla inocuidad de los alimentos.",
+      "posicion": 4,
+      "puntaje": 8.0457,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "Las cinco claves de la OMS para la inocuidad de los alimentos son mantener la limpieza [D004, p. 1] [D003, p. 6], separar alimentos crudos y cocinados [D004, p. 1] [D003, p. 13], cocinar completamente [D004, p. 1] [D003, p. 13], mantener los alimentos a temperaturas seguras [D004, p. 1] [D003, p. 13], y usar agua salubre y materias primas inocuas [D004, p. 1] o agua y materias primas seguras [D003, p. 13].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D004, p. 1]",
+    "[D003, p. 6]",
+    "[D003, p. 13]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D003-S0003",
+    "D003-S0069",
+    "D004-S0001",
+    "D003-S0033",
+    "D003-S0008",
+    "D003-S0084"
+  ],
+  "mapa_citas": {
+    "[D003, p. 4]": [
+      "D003-S0003"
+    ],
+    "[D003, p. 26]": [
+      "D003-S0069"
+    ],
+    "[D004, p. 1]": [
+      "D004-S0001"
+    ],
+    "[D003, p. 13]": [
+      "D003-S0033"
+    ],
+    "[D003, p. 6]": [
+      "D003-S0008"
+    ],
+    "[D003, p. 30]": [
+      "D003-S0084"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D004, p. 1]",
+      "[D003, p. 6]",
+      "[D003, p. 13]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D003, p. 4]": [
+        "D003-S0003"
+      ],
+      "[D003, p. 26]": [
+        "D003-S0069"
+      ],
+      "[D004, p. 1]": [
+        "D004-S0001"
+      ],
+      "[D003, p. 13]": [
+        "D003-S0033"
+      ],
+      "[D003, p. 6]": [
+        "D003-S0008"
+      ],
+      "[D003, p. 30]": [
+        "D003-S0084"
+      ]
+    },
+    "ids_enviados": [
+      "D003-S0003",
+      "D003-S0069",
+      "D004-S0001",
+      "D003-S0033",
+      "D003-S0008",
+      "D003-S0084"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Las cinco claves de la OMS para la inocuidad de los alimentos son mantener la limpieza [D004, p. 1] [D003, p. 6], separar alimentos crudos y cocinados [D004, p. 1] [D003, p. 13], cocinar completamente [D004, p. 1] [D003, p. 13], mantener los alimentos a temperaturas seguras [D004, p. 1] [D003, p. 13], y usar agua salubre y materias primas inocuas [D004, p. 1] o agua y materias primas seguras [D003, p. 13].",
+  "latencia_s": 17.17,
+  "llamadas_llm": 5,
+  "traza_id": "01a2580a-0222-7126-9f66-62c5e0adc03f",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+            "usar_hyde": false
+          },
+          "id": "call_4513813173381630144",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "cinco claves para la inocuidad de los alimentos OMS mantenga la limpieza cocine completamente separe crudos y cocidos"
+          },
+          "id": "call_1640044624198588129",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La búsqueda permitió encontrar las cinco claves completas de la OMS para la inocuidad de los alimentos en el documento D003 (páginas 13 y 26-27):\n1. Mantenga la limpieza.\n2. Separe alimentos crudos y cocinados.\n3. Cocine completamente.\n4. Mantenga los alimentos a temperaturas seguras.\n5. Use agua y materias primas seguras.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "hyde",
+  "motivo_ruta": "La pregunta es breve y coloquial sobre un uso culinario específico, ideal para la expansión de hipótesis (hyde).",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "usar_hyde": true
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "texto_hyde": "¡Claro que puedes rescatar ese arroz que te quedó de ayer para consentir a los tuyos! Eso sí, en la cocina colombiana sabemos que el secreto está en devolverle la humedad para que no quede como una suela de zapato. Simplemente ponlo en una sartén a fuego bajo con un chorrito generoso de agua, tápalo bien y déjalo que coja vapor unos minuticos. También funciona de maravilla si lo prefieres para un hogao rápido o para armar unos calentados mañaneros bien carregados de sabor. Lo importante es que, una vez caliente, te lo disfrutes de una vez y evites guardarlo de nuevo, porque el arroz recalentado varias veces pierde su gracia y puede caer pesadito.",
+        "items": [
+          {
+            "chunk_id": "D021-S0003",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Preparación, frag. 1",
+            "cita": "[D021, sec. Preparación, frag. 1]",
+            "texto": "Preparado generalmente a base de masa de maíz o de arroz rellena de carnes , verduras y hortalizas , salsas y de otros ingredientes, ​ ​ ​ los cuales se envuelven en hojas vegetales como de mazorca de maíz o de plátano , bijao , maguey , aguacate , canak , entre otras, e incluso papel de aluminio o plástico , y se cuecen luego en agua o al vapor . ​ ​\nPueden tener un sabor dulce o salado.",
+            "posicion": 1,
+            "puntaje": -3.4709,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          },
+          {
+            "chunk_id": "D006-S0050",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 26",
+            "cita": "[D006, p. 26]",
+            "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+            "posicion": 2,
+            "puntaje": -4.1491,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D003-S0051",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 19",
+            "cita": "[D003, p. 19]",
+            "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+            "posicion": 3,
+            "puntaje": -4.5302,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D008-S0089",
+            "doc_id": "D008",
+            "titulo": "Manual las 5 claves para mantener los alimentos seguros",
+            "localizador": "p. 54",
+            "cita": "[D008, p. 54]",
+            "texto": "Por \nello, es sumamente importante \nque se cocine perfectamente bien \ntodas las partes de este tipo de \nalimentos. • En el caso de sopas, recados y \nguisos, lleve a punto de hervor \nlos alimentos y que se mantenga \nhirviendo durante cinco minu-\ntos. • En el caso del huevo, cocinar \nhasta que tanto la clara como \nla yema estén bien cocidas. • Recaliente la comida cocinada \nhasta que esté bien caliente o \nhirviendo, por lo menos durante \n5 minutos. Ir a actividad no.",
+            "posicion": 4,
+            "puntaje": -4.8046,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D006-S0053",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+            "posicion": 5,
+            "puntaje": -4.8432,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 8
+          },
+          {
+            "chunk_id": "D035-S0002",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Descripción, frag. 1",
+            "cita": "[D035, sec. Descripción, frag. 1]",
+            "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+            "posicion": 6,
+            "puntaje": -5.0888,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 17
+          }
+        ]
+      },
+      "segundos": 8.5
+    },
+    {
+      "n": 2,
+      "herramienta": "consultar_conservacion",
+      "argumentos": {
+        "alimento": "arroz cocido"
+      },
+      "resultado": {
+        "tipo": "conservacion",
+        "items": [
+          {
+            "chunk_id": "FK-178",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 178",
+            "cita": "[FoodKeeper, ID 178]",
+            "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+            "puntaje": 1.0,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-23",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 23",
+            "cita": "[FoodKeeper, ID 23]",
+            "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-83",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 83",
+            "cita": "[FoodKeeper, ID 83]",
+            "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          }
+        ]
+      },
+      "segundos": 0.0
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D021-S0003",
+      "doc_id": "D021",
+      "titulo": "Tamal",
+      "localizador": "sec. Preparación, frag. 1",
+      "cita": "[D021, sec. Preparación, frag. 1]",
+      "texto": "Preparado generalmente a base de masa de maíz o de arroz rellena de carnes , verduras y hortalizas , salsas y de otros ingredientes, ​ ​ ​ los cuales se envuelven en hojas vegetales como de mazorca de maíz o de plátano , bijao , maguey , aguacate , canak , entre otras, e incluso papel de aluminio o plástico , y se cuecen luego en agua o al vapor . ​ ​\nPueden tener un sabor dulce o salado.",
+      "posicion": 1,
+      "puntaje": -3.4709,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 18,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D006-S0050",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 26",
+      "cita": "[D006, p. 26]",
+      "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+      "posicion": 2,
+      "puntaje": -4.1491,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D003-S0051",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 19",
+      "cita": "[D003, p. 19]",
+      "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+      "posicion": 3,
+      "puntaje": -4.5302,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 7,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D008-S0089",
+      "doc_id": "D008",
+      "titulo": "Manual las 5 claves para mantener los alimentos seguros",
+      "localizador": "p. 54",
+      "cita": "[D008, p. 54]",
+      "texto": "Por \nello, es sumamente importante \nque se cocine perfectamente bien \ntodas las partes de este tipo de \nalimentos. • En el caso de sopas, recados y \nguisos, lleve a punto de hervor \nlos alimentos y que se mantenga \nhirviendo durante cinco minu-\ntos. • En el caso del huevo, cocinar \nhasta que tanto la clara como \nla yema estén bien cocidas. • Recaliente la comida cocinada \nhasta que esté bien caliente o \nhirviendo, por lo menos durante \n5 minutos. Ir a actividad no.",
+      "posicion": 4,
+      "puntaje": -4.8046,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 4,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D006-S0053",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 28",
+      "cita": "[D006, p. 28]",
+      "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+      "posicion": 5,
+      "puntaje": -4.8432,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 8,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D035-S0002",
+      "doc_id": "D035",
+      "titulo": "Hogao",
+      "localizador": "sec. Descripción, frag. 1",
+      "cita": "[D035, sec. Descripción, frag. 1]",
+      "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+      "posicion": 6,
+      "puntaje": -5.0888,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 17,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [
+    {
+      "chunk_id": "FK-178",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 178",
+      "cita": "[FoodKeeper, ID 178]",
+      "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+      "puntaje": 1.0,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-23",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 23",
+      "cita": "[FoodKeeper, ID 23]",
+      "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-83",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 83",
+      "cita": "[FoodKeeper, ID 83]",
+      "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    }
+  ],
+  "tipo_respuesta": "completa",
+  "respuesta": "El arroz cocido se puede conservar en la nevera de 4 a 6 días [FoodKeeper, ID 178]. Al recalentar los alimentos cocinados, debe asegurarse de que queden completamente calientes [D003, p. 19]. También se recomienda recalentar la comida cocinada hasta que esté bien caliente o hirviendo, por lo menos durante 5 minutos [D008, p. 54].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[FoodKeeper, ID 178]",
+    "[D003, p. 19]",
+    "[D008, p. 54]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D021-S0003",
+    "D006-S0050",
+    "D003-S0051",
+    "D008-S0089",
+    "D006-S0053",
+    "D035-S0002",
+    "FK-178",
+    "FK-23",
+    "FK-83"
+  ],
+  "mapa_citas": {
+    "[D021, sec. Preparación, frag. 1]": [
+      "D021-S0003"
+    ],
+    "[D006, p. 26]": [
+      "D006-S0050"
+    ],
+    "[D003, p. 19]": [
+      "D003-S0051"
+    ],
+    "[D008, p. 54]": [
+      "D008-S0089"
+    ],
+    "[D006, p. 28]": [
+      "D006-S0053"
+    ],
+    "[D035, sec. Descripción, frag. 1]": [
+      "D035-S0002"
+    ],
+    "[FoodKeeper, ID 178]": [
+      "FK-178"
+    ],
+    "[FoodKeeper, ID 23]": [
+      "FK-23"
+    ],
+    "[FoodKeeper, ID 83]": [
+      "FK-83"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[FoodKeeper, ID 178]",
+      "[D003, p. 19]",
+      "[D008, p. 54]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D021, sec. Preparación, frag. 1]": [
+        "D021-S0003"
+      ],
+      "[D006, p. 26]": [
+        "D006-S0050"
+      ],
+      "[D003, p. 19]": [
+        "D003-S0051"
+      ],
+      "[D008, p. 54]": [
+        "D008-S0089"
+      ],
+      "[D006, p. 28]": [
+        "D006-S0053"
+      ],
+      "[D035, sec. Descripción, frag. 1]": [
+        "D035-S0002"
+      ],
+      "[FoodKeeper, ID 178]": [
+        "FK-178"
+      ],
+      "[FoodKeeper, ID 23]": [
+        "FK-23"
+      ],
+      "[FoodKeeper, ID 83]": [
+        "FK-83"
+      ]
+    },
+    "ids_enviados": [
+      "D021-S0003",
+      "D006-S0050",
+      "D003-S0051",
+      "D008-S0089",
+      "D006-S0053",
+      "D035-S0002",
+      "FK-178",
+      "FK-23",
+      "FK-83"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "El arroz cocido se puede conservar en la nevera de 4 a 6 días [FoodKeeper, ID 178]. Al recalentar los alimentos cocinados, debe asegurarse de que queden completamente calientes [D003, p. 19]. También se recomienda recalentar la comida cocinada hasta que esté bien caliente o hirviendo, por lo menos durante 5 minutos [D008, p. 54].",
+  "latencia_s": 19.58,
+  "llamadas_llm": 6,
+  "traza_id": "01a2580e-b765-7f36-9f4e-878bec1684e6",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+            "usar_hyde": true
+          },
+          "id": "call_11923402192368780539",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "consultar_conservacion",
+          "args": {
+            "alimento": "arroz cocido"
+          },
+          "id": "call_5198074757970974355",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La búsqueda de fragmentos aportó pautas generales de recalentamiento seguro de alimentos (calentar hasta que estén completamente calientes o hirviendo) y la herramienta de conservación (FoodKeeper) confirmó que el arroz cocido se conserva de 4 a 6 días en la nevera.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

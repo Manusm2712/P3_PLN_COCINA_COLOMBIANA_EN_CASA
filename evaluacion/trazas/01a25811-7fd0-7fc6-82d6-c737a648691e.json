@@ -1,0 +1,383 @@
+{
+  "consulta": "¿Qué es la lechona y cuántos días aguanta en la nevera la carne de cerdo cocida que sobra?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta tiene dos partes distintas: una sobre la definición de la lechona y otra sobre la conservación de la carne de cerdo.",
+  "subconsultas": [
+    "¿Qué es la lechona colombiana?",
+    "¿Cuántos días aguanta en la nevera la carne de cerdo cocida?"
+  ],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Qué es la lechona colombiana?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Qué es la lechona colombiana?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D020-S0001",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D020, sec. Introducción, frag. 1]",
+            "texto": "Lechona Lechona Datos generales Ingredientes Lechona, arveja, arroz, manteca de cerdo, cebolla larga. La lechona es un plato típico de la región colombiana del Tolima y el Huila , aunque su preparación se ha extendido a otros departamentos como el Valle del Cauca y Cundinamarca. Este plato fuerte está compuesto por carne de cerdo , arvejas y arroz (opcional).",
+            "posicion": 1,
+            "puntaje": 5.6109,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D025-S0022",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D025, sec. Colombia, frag. 1]",
+            "texto": "Desayuno tradicional cundiboyacense : chocolate santafereño con almojábana, pandequeso y queso fresco . La almojábana en Colombia es un amasijo popular que se prepara y consume en toda la geografía nacional, originario de la región cundiboyacense . Una forma tradicional de consumo es durante el desayuno, acompañando un chocolate caliente, o bien al final de la tarde, durante «las onces». ​ ​ Fue introducida por los españoles mano a mano con la introducción del ganado, el queso, la leche y el pan. La primera mención de la almojábana en Colombia se ubica en el siglo XIX en la ciudad de Soacha , al suroeste de Bogotá . ​ ​ Sin embargo, ya desde la época virreinal, se criaban en las haciendas suachunas gran cantidad de reses, que abastecían diariamente de lácteos a la capital, por lo que la almojábana pudo ser anterior a este siglo. En Soacha, debido a su condición de paso para acceder a Bogotá, paraban allí numerosos viajeros y transportes de todo tipo, «para degustar las garullas, almojábanas, longanizas, arequipes y la chicha» de la ciudad. ​ ​ La popularidad de la almojábana suachuna hizo que se extendiera su preparación tradicional a otras regiones, especialmente lugares fríos. Las almojábanas cundiboyacenses, en general son un amasijo de textura suave y ligeramente dulce, preparado a base de harina de maíz, cuajada , sal, panela y huevo. Algunas poblaciones famosas por sus almojábanas son:",
+            "posicion": 2,
+            "puntaje": 0.8794,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 14
+          },
+          {
+            "chunk_id": "D020-S0008",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Historia, frag. 2",
+            "cita": "[D020, sec. Historia, frag. 2]",
+            "texto": "Con el paso del tiempo este plato fue adoptado por muchos hogares Colombianos, lo que le dio sutiles diferencias en la preparación y la manera en que se acompaña el plato final, haciéndolo parte de las comidas típicas del país. Una de esas diferencias es que en algunos lugares lleva arroz y en su mayoría carne pulpa y en otros lleva más arveja y además, de la carne, lleva huesos de cerdo. En 2004 la Alcaldía del municipio de Espinal , Tolima mediante resolución del 29 de junio declaró ese día como el Nacional de la Lechona. ​",
+            "posicion": 3,
+            "puntaje": 0.8398,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D020-S0007",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Historia, frag. 1",
+            "cita": "[D020, sec. Historia, frag. 1]",
+            "texto": "Su origen es español, teniendo su antecesor en el asado castellano ; allí no se hace con el relleno. Durante la conquista de América, se fue modificando, y adaptándose a la gastronomía local. La lechona ha tenido una gran acogida desde que llegó a Colombia cuando los conquistadores españoles llegaron a tierras suramericanas. Era consumida inicialmente por los ricos de esta época para festejar ocasiones importantes y vísperas navideñas como sinónimo de compañía.",
+            "posicion": 4,
+            "puntaje": 0.274,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D033-S0002",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Introducción, frag. 2",
+            "cita": "[D033, sec. Introducción, frag. 2]",
+            "texto": "Llanos color #b4d88a XVIII. Amazonía\nLa arepa con chorizo es una comida rápida colombiana. Tamal sin abrir. Sancocho de espinazo de cerdo. La gastronomía de Colombia es el resultado de la fusión de alimentos, prácticas y tradiciones culinarias de las culturas indoamericanas locales, europeas (principalmente española) y africanas. Aunque no hay consenso en cuanto a un único plato que represente a toda la gastronomía colombiana , son muy reconocidos la arepa y el tamal (estando ellas entre la comida ancestral indígena colombiana), ​ el sancocho en sus distintas variantes, el ajiaco santafereño y la bandeja paisa , ​ la lechona tolimense , la ternera a la llanera (mamona) , la changua , el mote de queso , el mute santandereano , el caldo de pajarilla , el cholado , el pandebono , y los pescados , sobre todo en las regiones costeras y ribereñas . ​",
+            "posicion": 5,
+            "puntaje": 0.1497,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          },
+          {
+            "chunk_id": "D001-S0698",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 252",
+            "cita": "[D001, p. 252]",
+            "texto": "32 322\n2\n252\nGuías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años\nMensajes\nDe la misma manera que con el ícono, se realizó el proceso de validación de los mensajes. A continuación se presentan los resultados y se incorporan las categorías de beneficios y \ncomunicabilidad. Para cada mensaje se analizarán las categorías relacionadas a continuación: Comprensión, \naceptabilidad, aproximación a la conducta, factibilidad de implementarlo, beneficios, \nsugerencias y comunicabilidad. Mensaje 1: \nConsuma alimentos naturales y variados como lo indica \nel \"Plato Colombiano Saludable\"\nComprensión\nSe comprendió que el mensaje dice que no es necesario suprimir ningún tipo de alimento, \npero que es mejor variarlos y medir las proporciones en que se consumen. No se \ncomprendió la idea de “Plato Colombiano Saludable”, como una referencia directa al ícono \nque acompaña los mensajes. Este nombre se relacionó con platos típicos como bandeja \npaisa, tamal, lechona y ajiaco, y en segundo lugar con la variedad de productos que se \nconsiguen en Colombia:\n“Donde quiera que nosotros estemos, los colombianos tenemos productos \ndistintos pero reconocibles; o sea que la persona donde quiera que esté \nfuera de Colombia, vea el plato arreglado en la mesa y diga: Ah! Este \nplato es colombiano porque está el arroz que no falta, que la sopa como \nel ajiaco o la bandeja paisa... seleccionando las características que tiene”.",
+            "posicion": 6,
+            "puntaje": -2.3821,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          }
+        ]
+      },
+      "segundos": 1.4
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Cuántos días aguanta en la nevera la carne de cerdo cocida?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cuántos días aguanta en la nevera la carne de cerdo cocida?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D011-S0207",
+            "doc_id": "D011",
+            "titulo": "Manual manipulación de alimentos. Lectura fácil",
+            "localizador": "p. 131",
+            "cita": "[D011, p. 131]",
+            "texto": "Carnes\nLas carnes debemos guardarlas siempre en el frigorífico\nen un envase adecuado. El tiempo que se mantiene una carne refrigerada en buen estado \ndependen del tipo de carne, por ejemplo:\n► La carne picada 1 día. ► El pollo 2 días. ► El cerdo y la ternera nunca más de 4 días. Para que duren más, debemos congelarlas.",
+            "posicion": 1,
+            "puntaje": -0.7568,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D003-S0057",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 21",
+            "cita": "[D003, p. 21]",
+            "texto": " Prepare los alimentos en pequeñas cantidades \npara reducir las sobras.  Las sobras no deberían guardarse en el refrige-\nrador durante más de 3 días y no se deberían \nrecalentar más de una vez.  Descongele los alimentos en el refrigerador o en \notro lugar fresco. Las sobras se pueden enfriar rápidamente: colo-\ncándolas en bandejas descubiertas; en el caso de \nla carne, cortando los trozos grandes en trozos más \npequeños; colocándolas en un recipiente fresco y \nlimpio; o, en el caso de las sopas, removiendo con \nfrecuencia. Etiquete las sobras para saber el tiempo que llevan \nguardadas.",
+            "posicion": 2,
+            "puntaje": -2.0733,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 9
+          },
+          {
+            "chunk_id": "D009-S0296",
+            "doc_id": "D009",
+            "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+            "localizador": "p. 119",
+            "cita": "[D009, p. 119]",
+            "texto": "Enteros, con la forma característica de la variedad, de aspecto fresco y \nconsistencia firme, exentas de síntomas de deshidratación. Sanos, libres de ataques de insectos o enfermedades, limpios, exentos \nde olores, sabores o materias extrañas visibles. No debe presentar \nramificaciones, heridas, cortaduras o nódulos. La pulpa debe tener el color característico de la variedad, libre de \nmanchas que indiquen comienzo de descomposición. Temperatura de almacenamiento y condiciones de conservación: Se \ndebe almacenar a temperatura ambiente en un lugar seco, con buena \nventilación, libre de humedad, bien iluminado, en perfecta limpieza y \nprotegido de insectos y roedores. Vida útil: 15 días. Cereales Arroz: Humedad menor al 14%. Temperaturas de almacenamiento y conservación: Se deben almacenar \na temperatura ambiente, en un lugar seco, con buena ventilación, libre \nde humedad, bien iluminado, en perfecta limpieza y protegido del \ningreso de insectos y roedores. Vida Útil: 6 meses. Debe cumplir con lo establecido en la normatividad correspondiente para \nproductos de esta naturaleza y las demás que la modifiquen, sustituyan \no adicionen, en el momento que entren en vigencia. Pasta: \nTemperaturas de almacenamiento y conservación: Se deben almacenar \na temperatura ambiente, en un lugar seco, con buena ventilación, libre \nde humedad, bien iluminado, en perfecta limpieza y protegido del \ningreso de insectos y roedores. Vida Útil: 6 meses.",
+            "posicion": 3,
+            "puntaje": -2.3407,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 12
+          },
+          {
+            "chunk_id": "D034-S0007",
+            "doc_id": "D034",
+            "titulo": "Chicharrón",
+            "localizador": "sec. Argentina, Chile, Paraguay y Uruguay, frag. 3",
+            "cita": "[D034, sec. Argentina, Chile, Paraguay y Uruguay, frag. 3]",
+            "texto": "Su nombre se debe a la forma de trenzas de la carne antes de su cocción. Puede conservarse por varios días, en cuyo caso se lo protege con harina de maíz tostada o precocida.",
+            "posicion": 4,
+            "puntaje": -2.5854,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 13
+          },
+          {
+            "chunk_id": "D006-S0053",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+            "posicion": 5,
+            "puntaje": -2.9059,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D006-S0050",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 26",
+            "cita": "[D006, p. 26]",
+            "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+            "posicion": 6,
+            "puntaje": -3.1635,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          }
+        ]
+      },
+      "segundos": 1.44
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D020-S0001",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D020, sec. Introducción, frag. 1]",
+      "texto": "Lechona Lechona Datos generales Ingredientes Lechona, arveja, arroz, manteca de cerdo, cebolla larga. La lechona es un plato típico de la región colombiana del Tolima y el Huila , aunque su preparación se ha extendido a otros departamentos como el Valle del Cauca y Cundinamarca. Este plato fuerte está compuesto por carne de cerdo , arvejas y arroz (opcional).",
+      "posicion": 1,
+      "puntaje": 5.6109,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D011-S0207",
+      "doc_id": "D011",
+      "titulo": "Manual manipulación de alimentos. Lectura fácil",
+      "localizador": "p. 131",
+      "cita": "[D011, p. 131]",
+      "texto": "Carnes\nLas carnes debemos guardarlas siempre en el frigorífico\nen un envase adecuado. El tiempo que se mantiene una carne refrigerada en buen estado \ndependen del tipo de carne, por ejemplo:\n► La carne picada 1 día. ► El pollo 2 días. ► El cerdo y la ternera nunca más de 4 días. Para que duren más, debemos congelarlas.",
+      "posicion": 1,
+      "puntaje": -0.7568,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D025-S0022",
+      "doc_id": "D025",
+      "titulo": "Almojábana",
+      "localizador": "sec. Colombia, frag. 1",
+      "cita": "[D025, sec. Colombia, frag. 1]",
+      "texto": "Desayuno tradicional cundiboyacense : chocolate santafereño con almojábana, pandequeso y queso fresco . La almojábana en Colombia es un amasijo popular que se prepara y consume en toda la geografía nacional, originario de la región cundiboyacense . Una forma tradicional de consumo es durante el desayuno, acompañando un chocolate caliente, o bien al final de la tarde, durante «las onces». ​ ​ Fue introducida por los españoles mano a mano con la introducción del ganado, el queso, la leche y el pan. La primera mención de la almojábana en Colombia se ubica en el siglo XIX en la ciudad de Soacha , al suroeste de Bogotá . ​ ​ Sin embargo, ya desde la época virreinal, se criaban en las haciendas suachunas gran cantidad de reses, que abastecían diariamente de lácteos a la capital, por lo que la almojábana pudo ser anterior a este siglo. En Soacha, debido a su condición de paso para acceder a Bogotá, paraban allí numerosos viajeros y transportes de todo tipo, «para degustar las garullas, almojábanas, longanizas, arequipes y la chicha» de la ciudad. ​ ​ La popularidad de la almojábana suachuna hizo que se extendiera su preparación tradicional a otras regiones, especialmente lugares fríos. Las almojábanas cundiboyacenses, en general son un amasijo de textura suave y ligeramente dulce, preparado a base de harina de maíz, cuajada , sal, panela y huevo. Algunas poblaciones famosas por sus almojábanas son:",
+      "posicion": 2,
+      "puntaje": 0.8794,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 14,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D003-S0057",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 21",
+      "cita": "[D003, p. 21]",
+      "texto": " Prepare los alimentos en pequeñas cantidades \npara reducir las sobras.  Las sobras no deberían guardarse en el refrige-\nrador durante más de 3 días y no se deberían \nrecalentar más de una vez.  Descongele los alimentos en el refrigerador o en \notro lugar fresco. Las sobras se pueden enfriar rápidamente: colo-\ncándolas en bandejas descubiertas; en el caso de \nla carne, cortando los trozos grandes en trozos más \npequeños; colocándolas en un recipiente fresco y \nlimpio; o, en el caso de las sopas, removiendo con \nfrecuencia. Etiquete las sobras para saber el tiempo que llevan \nguardadas.",
+      "posicion": 2,
+      "puntaje": -2.0733,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 9,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D020-S0008",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Historia, frag. 2",
+      "cita": "[D020, sec. Historia, frag. 2]",
+      "texto": "Con el paso del tiempo este plato fue adoptado por muchos hogares Colombianos, lo que le dio sutiles diferencias en la preparación y la manera en que se acompaña el plato final, haciéndolo parte de las comidas típicas del país. Una de esas diferencias es que en algunos lugares lleva arroz y en su mayoría carne pulpa y en otros lleva más arveja y además, de la carne, lleva huesos de cerdo. En 2004 la Alcaldía del municipio de Espinal , Tolima mediante resolución del 29 de junio declaró ese día como el Nacional de la Lechona. ​",
+      "posicion": 3,
+      "puntaje": 0.8398,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D009-S0296",
+      "doc_id": "D009",
+      "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+      "localizador": "p. 119",
+      "cita": "[D009, p. 119]",
+      "texto": "Enteros, con la forma característica de la variedad, de aspecto fresco y \nconsistencia firme, exentas de síntomas de deshidratación. Sanos, libres de ataques de insectos o enfermedades, limpios, exentos \nde olores, sabores o materias extrañas visibles. No debe presentar \nramificaciones, heridas, cortaduras o nódulos. La pulpa debe tener el color característico de la variedad, libre de \nmanchas que indiquen comienzo de descomposición. Temperatura de almacenamiento y condiciones de conservación: Se \ndebe almacenar a temperatura ambiente en un lugar seco, con buena \nventilación, libre de humedad, bien iluminado, en perfecta limpieza y \nprotegido de insectos y roedores. Vida útil: 15 días. Cereales Arroz: Humedad menor al 14%. Temperaturas de almacenamiento y conservación: Se deben almacenar \na temperatura ambiente, en un lugar seco, con buena ventilación, libre \nde humedad, bien iluminado, en perfecta limpieza y protegido del \ningreso de insectos y roedores. Vida Útil: 6 meses. Debe cumplir con lo establecido en la normatividad correspondiente para \nproductos de esta naturaleza y las demás que la modifiquen, sustituyan \no adicionen, en el momento que entren en vigencia. Pasta: \nTemperaturas de almacenamiento y conservación: Se deben almacenar \na temperatura ambiente, en un lugar seco, con buena ventilación, libre \nde humedad, bien iluminado, en perfecta limpieza y protegido del \ningreso de insectos y roedores. Vida Útil: 6 meses.",
+      "posicion": 3,
+      "puntaje": -2.3407,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 12,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "La lechona es un plato típico de la región colombiana del Tolima y el Huila compuesto por carne de cerdo, arvejas y arroz [D020, sec. Introducción, frag. 1]. La carne de cerdo refrigerada se mantiene en buen estado nunca más de 4 días [D011, p. 131].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D020, sec. Introducción, frag. 1]",
+    "[D011, p. 131]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D020-S0001",
+    "D011-S0207",
+    "D025-S0022",
+    "D003-S0057",
+    "D020-S0008",
+    "D009-S0296"
+  ],
+  "mapa_citas": {
+    "[D020, sec. Introducción, frag. 1]": [
+      "D020-S0001"
+    ],
+    "[D011, p. 131]": [
+      "D011-S0207"
+    ],
+    "[D025, sec. Colombia, frag. 1]": [
+      "D025-S0022"
+    ],
+    "[D003, p. 21]": [
+      "D003-S0057"
+    ],
+    "[D020, sec. Historia, frag. 2]": [
+      "D020-S0008"
+    ],
+    "[D009, p. 119]": [
+      "D009-S0296"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D020, sec. Introducción, frag. 1]",
+      "[D011, p. 131]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D020, sec. Introducción, frag. 1]": [
+        "D020-S0001"
+      ],
+      "[D011, p. 131]": [
+        "D011-S0207"
+      ],
+      "[D025, sec. Colombia, frag. 1]": [
+        "D025-S0022"
+      ],
+      "[D003, p. 21]": [
+        "D003-S0057"
+      ],
+      "[D020, sec. Historia, frag. 2]": [
+        "D020-S0008"
+      ],
+      "[D009, p. 119]": [
+        "D009-S0296"
+      ]
+    },
+    "ids_enviados": [
+      "D020-S0001",
+      "D011-S0207",
+      "D025-S0022",
+      "D003-S0057",
+      "D020-S0008",
+      "D009-S0296"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "La lechona es un plato típico de la región colombiana del Tolima y el Huila compuesto por carne de cerdo, arvejas y arroz [D020, sec. Introducción, frag. 1]. La carne de cerdo refrigerada se mantiene en buen estado nunca más de 4 días [D011, p. 131].",
+  "latencia_s": 13.25,
+  "llamadas_llm": 4,
+  "traza_id": "01a25811-7fd0-7fc6-82d6-c737a648691e",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Qué es la lechona colombiana?",
+            "usar_hyde": false
+          },
+          "id": "call_12604659623655057679",
+          "type": "tool_call"
+        },
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Cuántos días aguanta en la nevera la carne de cerdo cocida?",
+            "usar_hyde": false
+          },
+          "id": "call_12604659623655058454",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: \n- ¿Qué es la lechona colombiana?: Se encontró evidencia (fragmentos D020) que detalla que es un plato típico de la región del Tolima y el Huila compuesto por carne de cerdo, arvejas y arroz (opcional), con origen en el asado castellano traído por los españoles.\n- ¿Cuántos días aguanta en la nevera la carne de cerdo cocida?: Se encontró evidencia en manuales de inocuidad (fragmento D011, indicando que el cerdo no debe durar más de 4 días refrigerado) y lineamientos generales de sobras cocidas (fragmento D003, que sugiere un máximo de 3 días para sobras en el refrigerador).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}
