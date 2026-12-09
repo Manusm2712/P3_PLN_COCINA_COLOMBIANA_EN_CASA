@@ -1,0 +1,402 @@
+{
+  "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "hyde",
+  "motivo_ruta": "La pregunta es breve y coloquial, propia de la ruta hyde para inferir la intención culinaria.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "usar_hyde": true
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "texto_hyde": "¡Claro que sí, mijo! El arroz que te sobró de ayer se puede recalentar perfectamente en el caldero, siempre y cuando lo hayas guardado a tiempo en la nevera. Para devolverle esa humedad y textura suelta tan sabrosas, lo mejor es agregarle una cucharadita de agua o un toque de mantequilla antes de taparlo bien. Ponlo a fuego muy bajo para que recupere el calor uniformemente sin irse a quemar en el fondo. Eso sí, recuerda que el arroz es delicado, así que calienta únicamente la porción que te vayas a comer y evita recalentarlo más de una vez para cuidar la salud de tu familia.",
+        "items": [
+          {
+            "chunk_id": "D006-S0082",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 50",
+            "cita": "[D006, p. 50]",
+            "texto": "Agregar el arroz y sofreír durante un minuto \nmás, sin dejar de revolver. Adicionar el agua y cocinar a fuego \nalto durante 10 minutos. Incorporar el queso, mezclar y cocinar \na fuego medio durante 3 minutos más. Tapar y cocinar a fuego \nbajo durante 30 minutos. Mezclar y servir caliente. La preparación se puede servir como plato único o como \ncomplemento de un plato a base de pescado. PARA 1 PORCIÓN\nArroz blanco 110,1g, fideos 20g, aceite 5g, queso costeño 79,6g, \nagua 203g, cebolla cabezona 12,4g, ajo 2,9g, sal 1,1g. Generalmente, la preparación se sirve acompañada de plátano \nhartón verde frito en patacón. En la región se tiene la creencia de que, al momento de agregar \nel arroz a la olla hay que reírse, para que el arroz crezca \nadecuadamente durante la cocción. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 1,
+            "puntaje": 0.01529,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 5,
+            "rango_bm25": 6
+          },
+          {
+            "chunk_id": "D006-S0050",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 26",
+            "cita": "[D006, p. 26]",
+            "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+            "posicion": 2,
+            "puntaje": 0.01484,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 8
+          },
+          {
+            "chunk_id": "D003-S0051",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 19",
+            "cita": "[D003, p. 19]",
+            "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+            "posicion": 3,
+            "puntaje": 0.00984,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D009-S0229",
+            "doc_id": "D009",
+            "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+            "localizador": "p. 90",
+            "cita": "[D009, p. 90]",
+            "texto": "arroz, entre otros, deben mantenerse en una temperatura ≥60°C.  Sugerencias al decorar 41 \n- Los bordes de los platos deben estar limpios y evitar dejar huellas dactilares.",
+            "posicion": 4,
+            "puntaje": 0.00968,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D011-S0034",
+            "doc_id": "D011",
+            "titulo": "Manual manipulación de alimentos. Lectura fácil",
+            "localizador": "p. 26",
+            "cita": "[D011, p. 26]",
+            "texto": "La comida caliente y recién hecha\ndebemos mantenerla caliente \nen un horno o en un electrodoméstico\nllamado mesa caliente. La mesa caliente mantiene la comida caliente \nhasta que se va a comer. Nunca debemos dejar la comida que no vamos a comer,\nfuera de la nevera \npara que se enfríe lentamente.",
+            "posicion": 5,
+            "puntaje": 0.00952,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 3,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D005-S0067",
+            "doc_id": "D005",
+            "titulo": "Manual para manipuladores de alimentos",
+            "localizador": "p. 46",
+            "cita": "[D005, p. 46]",
+            "texto": "Recalienta completamente la comida cocinada. Asegúrate que su interior alcance los 70°C. 82°C\n77°C\n74°C\n71°C\n63°C\nAves enteras, piernas, \nmusculos y alas. Pechugas de pollo y de pavo. Carne bien cocida de res, \nternera, cordero. Sobrantes, rellenos y cazuelas. Carne semicruda de res, \nternera, cordero. Carne molida, hamburguesas, \nalbóndigas, medallones. Carne a término medio de \nres, ternera, cordero. Platos a base de huevo.",
+            "posicion": 6,
+            "puntaje": 0.00937,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": null
+          }
+        ]
+      },
+      "segundos": 1.46
+    },
+    {
+      "n": 2,
+      "herramienta": "consultar_conservacion",
+      "argumentos": {
+        "alimento": "arroz cocido"
+      },
+      "resultado": {
+        "tipo": "conservacion",
+        "items": [
+          {
+            "chunk_id": "FK-178",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 178",
+            "cita": "[FoodKeeper, ID 178]",
+            "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+            "puntaje": 1.0,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-23",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 23",
+            "cita": "[FoodKeeper, ID 23]",
+            "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-83",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 83",
+            "cita": "[FoodKeeper, ID 83]",
+            "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          }
+        ]
+      },
+      "segundos": 0.01
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D006-S0082",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 50",
+      "cita": "[D006, p. 50]",
+      "texto": "Agregar el arroz y sofreír durante un minuto \nmás, sin dejar de revolver. Adicionar el agua y cocinar a fuego \nalto durante 10 minutos. Incorporar el queso, mezclar y cocinar \na fuego medio durante 3 minutos más. Tapar y cocinar a fuego \nbajo durante 30 minutos. Mezclar y servir caliente. La preparación se puede servir como plato único o como \ncomplemento de un plato a base de pescado. PARA 1 PORCIÓN\nArroz blanco 110,1g, fideos 20g, aceite 5g, queso costeño 79,6g, \nagua 203g, cebolla cabezona 12,4g, ajo 2,9g, sal 1,1g. Generalmente, la preparación se sirve acompañada de plátano \nhartón verde frito en patacón. En la región se tiene la creencia de que, al momento de agregar \nel arroz a la olla hay que reírse, para que el arroz crezca \nadecuadamente durante la cocción. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+      "posicion": 1,
+      "puntaje": 0.01529,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 5,
+      "rango_bm25": 6,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D006-S0050",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 26",
+      "cita": "[D006, p. 26]",
+      "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+      "posicion": 2,
+      "puntaje": 0.01484,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 7,
+      "rango_bm25": 8,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D003-S0051",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 19",
+      "cita": "[D003, p. 19]",
+      "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+      "posicion": 3,
+      "puntaje": 0.00984,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": null,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D009-S0229",
+      "doc_id": "D009",
+      "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+      "localizador": "p. 90",
+      "cita": "[D009, p. 90]",
+      "texto": "arroz, entre otros, deben mantenerse en una temperatura ≥60°C.  Sugerencias al decorar 41 \n- Los bordes de los platos deben estar limpios y evitar dejar huellas dactilares.",
+      "posicion": 4,
+      "puntaje": 0.00968,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": null,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D011-S0034",
+      "doc_id": "D011",
+      "titulo": "Manual manipulación de alimentos. Lectura fácil",
+      "localizador": "p. 26",
+      "cita": "[D011, p. 26]",
+      "texto": "La comida caliente y recién hecha\ndebemos mantenerla caliente \nen un horno o en un electrodoméstico\nllamado mesa caliente. La mesa caliente mantiene la comida caliente \nhasta que se va a comer. Nunca debemos dejar la comida que no vamos a comer,\nfuera de la nevera \npara que se enfríe lentamente.",
+      "posicion": 5,
+      "puntaje": 0.00952,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 3,
+      "rango_bm25": null,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D005-S0067",
+      "doc_id": "D005",
+      "titulo": "Manual para manipuladores de alimentos",
+      "localizador": "p. 46",
+      "cita": "[D005, p. 46]",
+      "texto": "Recalienta completamente la comida cocinada. Asegúrate que su interior alcance los 70°C. 82°C\n77°C\n74°C\n71°C\n63°C\nAves enteras, piernas, \nmusculos y alas. Pechugas de pollo y de pavo. Carne bien cocida de res, \nternera, cordero. Sobrantes, rellenos y cazuelas. Carne semicruda de res, \nternera, cordero. Carne molida, hamburguesas, \nalbóndigas, medallones. Carne a término medio de \nres, ternera, cordero. Platos a base de huevo.",
+      "posicion": 6,
+      "puntaje": 0.00937,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": null,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [
+    {
+      "chunk_id": "FK-178",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 178",
+      "cita": "[FoodKeeper, ID 178]",
+      "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+      "puntaje": 1.0,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-23",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 23",
+      "cita": "[FoodKeeper, ID 23]",
+      "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-83",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 83",
+      "cita": "[FoodKeeper, ID 83]",
+      "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    }
+  ],
+  "tipo_respuesta": "completa",
+  "respuesta": "Sí, el arroz cocido se puede guardar en la nevera de 4 a 6 días [FoodKeeper, ID 178]. Al recalentar los alimentos cocinados, debes asegurarte de que estén completamente calientes [D003, p. 19] y que su interior alcance la temperatura adecuada [D005, p. 46].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[FoodKeeper, ID 178]",
+    "[D003, p. 19]",
+    "[D005, p. 46]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D006-S0082",
+    "D006-S0050",
+    "D003-S0051",
+    "D009-S0229",
+    "D011-S0034",
+    "D005-S0067",
+    "FK-178",
+    "FK-23",
+    "FK-83"
+  ],
+  "mapa_citas": {
+    "[D006, p. 50]": [
+      "D006-S0082"
+    ],
+    "[D006, p. 26]": [
+      "D006-S0050"
+    ],
+    "[D003, p. 19]": [
+      "D003-S0051"
+    ],
+    "[D009, p. 90]": [
+      "D009-S0229"
+    ],
+    "[D011, p. 26]": [
+      "D011-S0034"
+    ],
+    "[D005, p. 46]": [
+      "D005-S0067"
+    ],
+    "[FoodKeeper, ID 178]": [
+      "FK-178"
+    ],
+    "[FoodKeeper, ID 23]": [
+      "FK-23"
+    ],
+    "[FoodKeeper, ID 83]": [
+      "FK-83"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[FoodKeeper, ID 178]",
+      "[D003, p. 19]",
+      "[D005, p. 46]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D006, p. 50]": [
+        "D006-S0082"
+      ],
+      "[D006, p. 26]": [
+        "D006-S0050"
+      ],
+      "[D003, p. 19]": [
+        "D003-S0051"
+      ],
+      "[D009, p. 90]": [
+        "D009-S0229"
+      ],
+      "[D011, p. 26]": [
+        "D011-S0034"
+      ],
+      "[D005, p. 46]": [
+        "D005-S0067"
+      ],
+      "[FoodKeeper, ID 178]": [
+        "FK-178"
+      ],
+      "[FoodKeeper, ID 23]": [
+        "FK-23"
+      ],
+      "[FoodKeeper, ID 83]": [
+        "FK-83"
+      ]
+    },
+    "ids_enviados": [
+      "D006-S0082",
+      "D006-S0050",
+      "D003-S0051",
+      "D009-S0229",
+      "D011-S0034",
+      "D005-S0067",
+      "FK-178",
+      "FK-23",
+      "FK-83"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Sí, el arroz cocido se puede guardar en la nevera de 4 a 6 días [FoodKeeper, ID 178]. Al recalentar los alimentos cocinados, debes asegurarte de que estén completamente calientes [D003, p. 19] y que su interior alcance la temperatura adecuada [D005, p. 46].",
+  "latencia_s": 8.68,
+  "llamadas_llm": 6,
+  "traza_id": "01a25960-691e-79bc-adbd-5fc924accc55",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+            "usar_hyde": true
+          },
+          "id": "call_5510024197364794104",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "consultar_conservacion",
+          "args": {
+            "alimento": "arroz cocido"
+          },
+          "id": "call_1520772071925369597",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: El tiempo de conservación del arroz cocido en la nevera (4 a 6 días, según el FoodKeeper) cubre si se puede comer el arroz del día anterior, y las guías de inocuidad (OMS/FAO) cubren las recomendaciones para recalentarlo de forma segura (alcanzando temperaturas internas altas).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

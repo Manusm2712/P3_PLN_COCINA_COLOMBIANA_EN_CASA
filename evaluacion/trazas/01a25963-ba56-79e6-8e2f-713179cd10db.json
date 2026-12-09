@@ -1,0 +1,490 @@
+{
+  "consulta": "¿Qué ingredientes unen la masa del pandebono y cómo se incorpora el huevo en la arepa de huevo?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta tiene dos partes independientes sobre recetas distintas de la gastronomía colombiana, por lo que debe descomponerse en dos subconsultas.",
+  "subconsultas": [
+    "¿Qué ingredientes unen la masa del pandebono?",
+    "¿Cómo se incorpora el huevo en la arepa de huevo?"
+  ],
+  "llamadas": 3,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Qué ingredientes unen la masa del pandebono?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Qué ingredientes unen la masa del pandebono?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D028-S0040",
+            "doc_id": "D028",
+            "titulo": "Empanada",
+            "localizador": "sec. Italia, frag. 1",
+            "cita": "[D028, sec. Italia, frag. 1]",
+            "texto": "Las empanadas tradicionales italianas, llamadas panzerotti , son típicas de la región de Apulia . ​ La masa se hace con harina de trigo, agua, levadura de cerveza y, a veces, patatas hervidas para darle más suavidad. El relleno tradicional es de salsa de tomate y queso mozzarella, aunque hay variantes de queso y carne y de cebolla, huevo y requesón . Se fríen en aceite de oliva y se sirven calientes. Los calzone rellenos son más grandes que los panzerotti y se cocinan en el horno. En Cerdeña , la empanada se denomina panada ​ y se considera heredera de la empanada española. ​ Tiene forma redonda y se cocina al horno.",
+            "posicion": 1,
+            "puntaje": -1.5405,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 12
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 2,
+            "puntaje": -1.7202,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D006-S0054",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "El tamal se puede servir frío o caliente, en cualquier momento \ndel día. PARA 1 PORCIÓN\nPara la masa: maíz blanco trillado 12,5g, arroz blanco 6,3g, arveja \namarilla seca 25g, sal 0,5g, comino 0,3g, pimienta 0,3g, cebolla \nlarga 16,8g, ajo 0,3g, pimentón sin semillas 33,6g, achiote 0,3g, \nmanteca de cerdo 4,4g. Para el relleno: tocino de cerdo 25g, costilla de cerdo 25g, pollo \n25g, cebolla larga 4,2g, papa común 25g, zanahoria 12,5g, huevo \nde gallina 10g, aceite 8g. La preparación se puede consumir solamente acompañada de \nuna bebida fría o caliente (como chocolate), de acuerdo a la \nhora de consumo. También se puede acompañar de arepa de \nmaíz blanco pre-cocida fría, pan blanco, bizcochos de cuajada, \ny opcionalmente, insulso (envuelto de maíz endulzado con \npanela). Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 3,
+            "puntaje": -1.9055,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 15
+          },
+          {
+            "chunk_id": "D022-S0016",
+            "doc_id": "D022",
+            "titulo": "Mondongo",
+            "localizador": "sec. Panamá, frag. 1",
+            "cita": "[D022, sec. Panamá, frag. 1]",
+            "texto": "El mondongo en Panamá se cocina con cebolla , ajo , sal , pimienta negra , salsa de tomate, culantro , guisantes ; normalmente se acompaña con arroz blanco. En Panamá es muy común que todas las comidas estén muy condimentas con culantro en los platos típicos de este país.",
+            "posicion": 4,
+            "puntaje": -1.9285,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D026-S0030",
+            "doc_id": "D026",
+            "titulo": "Buñuelo",
+            "localizador": "sec. Venezuela, frag. 2",
+            "cita": "[D026, sec. Venezuela, frag. 2]",
+            "texto": "En paralelo, se prepara un melado de azúcar o preferiblemente de papelón, pero la mayoría lo acompañan con miel. También consisten en una pasta de harina mezclada con huevo , leche y levadura , que se fríe en abundante aceite y puede ir acompañada de otros ingredientes. Hay distintas clases de buñuelos: de viento (sin ingredientes adicionales, con tan solo la masa), de bacalao , calabaza , manzana , piña , queso y yuca .",
+            "posicion": 5,
+            "puntaje": -2.242,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D018-S0030",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Otros ingredientes, frag. 2",
+            "cita": "[D018, sec. Otros ingredientes, frag. 2]",
+            "texto": "Mantequilla o Aceite : su adición mejora la textura y el sabor de la masa. También se emplean para engrasar la plancha o sartén donde se cocinan las arepas. Azúcar o panela : utilizadas en la preparación de arepas dulces, especialmente como acompañamiento del café o chocolate caliente. Huevo : al mezclarse con la masa, aporta cohesión y un sabor más intenso. Chicharrón : en ciertas regiones se incorpora chicharrón a la masa, lo que le confiere sabor salado y textura crujiente. Plátano maduro : en algunas zonas se mezcla plátano maduro con la masa para producir arepas dulces con notas afrutadas.",
+            "posicion": 6,
+            "puntaje": -2.2783,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          }
+        ]
+      },
+      "segundos": 2.42
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D018-S0038",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 2",
+            "cita": "[D018, sec. Colombia, frag. 2]",
+            "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+            "posicion": 1,
+            "puntaje": 0.3054,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D018-S0030",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Otros ingredientes, frag. 2",
+            "cita": "[D018, sec. Otros ingredientes, frag. 2]",
+            "texto": "Mantequilla o Aceite : su adición mejora la textura y el sabor de la masa. También se emplean para engrasar la plancha o sartén donde se cocinan las arepas. Azúcar o panela : utilizadas en la preparación de arepas dulces, especialmente como acompañamiento del café o chocolate caliente. Huevo : al mezclarse con la masa, aporta cohesión y un sabor más intenso. Chicharrón : en ciertas regiones se incorpora chicharrón a la masa, lo que le confiere sabor salado y textura crujiente. Plátano maduro : en algunas zonas se mezcla plátano maduro con la masa para producir arepas dulces con notas afrutadas.",
+            "posicion": 2,
+            "puntaje": 0.1554,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          },
+          {
+            "chunk_id": "D023-S0007",
+            "doc_id": "D023",
+            "titulo": "Changua",
+            "localizador": "sec. Preparación, frag. 1",
+            "cita": "[D023, sec. Preparación, frag. 1]",
+            "texto": "En una olla mediana, se mezclan el agua y la leche, a fuego medio. Se agregan 3 ramas de cilantro y la parte blanca del puerro ancho. Se deja hervir, cuidando que no se rebose. Se agregan los huevos y se pone a fuego bajo, se cuecen los huevos hasta que estén a su gusto. Salpimentar a su gusto. Con cuidado se sirve en un cuenco o plato hondo, se colocan los trozos de pan tostado o calado y se le pone cilantro picado. ​",
+            "posicion": 3,
+            "puntaje": -0.6351,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 19
+          },
+          {
+            "chunk_id": "D019-S0001",
+            "doc_id": "D019",
+            "titulo": "Arepa de huevo",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D019, sec. Introducción, frag. 1]",
+            "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+            "posicion": 4,
+            "puntaje": -1.538,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D018-S0033",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Rellenos, frag. 3",
+            "cita": "[D018, sec. Rellenos, frag. 3]",
+            "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+            "posicion": 5,
+            "puntaje": -2.1436,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D018-S0025",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Ingrediente, frag. 1",
+            "cita": "[D018, sec. Ingrediente, frag. 1]",
+            "texto": "El ingrediente fundamental de la arepa es el maíz, preferiblemente en sus variedades nativas. La sal es un componente opcional que se emplea para dar sabor y fortalecer la masa; en algunos lugares ni siquiera se utiliza en su elaboración. Dependiendo del tipo de arepa, pueden incorporarse otros ingredientes.",
+            "posicion": 6,
+            "puntaje": -2.1702,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          }
+        ]
+      },
+      "segundos": 2.18
+    },
+    {
+      "n": 3,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "ingredientes masa pandebono almidon queso huevo cuajada"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "ingredientes masa pandebono almidon queso huevo cuajada",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D025-S0001",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D025, sec. Introducción, frag. 1]",
+            "texto": "Almojábana almoábana, almohábana, almojábano, almojábena, mojábana, almojaba, almojávena, monjávena ​ ​ ​ ​ almojábana colombiana Tipo dulce , pan , masa enriquecida Consumo Origen gastronomía andalusí Distribución España e Hispanoamérica Datos generales Ingredientes harina , agua , huevos , sal , azúcar u otro endulzante, y según la receta, queso o canela\nAlmojábana es el nombre de varios alimentos que se preparan y consumen en diferentes gastronomías del mundo . Por lo general, es una masa dulce de pequeño tamaño, horneada o frita, y aunque existen numerosas recetas, éstas se dividen principalmente en dos:\nUn pan, fritura o empanadilla que en su relleno contiene queso (que es la original si atenemos a su etimología), más propio del sur de España, Canarias, Marruecos, Colombia, Panamá, Puerto Rico y otros países latinoamericanos; o bien, Una rosquilla o preparación dulce que se hornea, que no contiene queso, aromatizada con canela , y que es más típica del Levante español (Aragón, Comunidad Valenciana y Murcia). Mientras que las recetas españolas usan exclusivamente harina de trigo , en las recetas americanas es más común la harina de maíz .",
+            "posicion": 1,
+            "puntaje": 0.7276,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D025-S0026",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Panamá y Costa Rica, frag. 1",
+            "cita": "[D025, sec. Panamá y Costa Rica, frag. 1]",
+            "texto": "Cerdo ahumado con almojábanos, cena estilo criollo en San Andrés (Chiriquí, Panamá). Los almojábanos se consideran un desayuno típico de Panamá, y más concretamente de la provincia de Chiriquí , en el oeste del país. Su masa se elabora con maíz pilado, cocido y molido fresco o bien con harina de maíz , a la cual se le añade queso blanco salado (en algunos sitios se utiliza queso amarillo ). Se amasa, se le da forma de «S» y se fríe en aceite muy caliente. Los almojábanos acompañan un café o chocolate, ​ o también suelen servirse como guarnición de la carne, principalmente el cerdo ahumado. ​ ​ ​\nDesde 2011, se celebra en Dolega , Chiriquí, el Festival Folklórico del Almojábano con Queso. Se celebra ininterrumpidamente, a excepción del año 2012, cada año en enero o febrero. En este festival se mezclan música y danza tradicionales con almojábanos. desde 2016, es un festival internacional, invitando a grupos musicales de todo el mundo. ​\nDebido a la inmigración chiricana, los almojábanos son típicos del sur de Costa Rica, particularmente de Golfito y otras zonas de la provincia de Puntarenas . ​ Son típicos de la Semana Santa y se preparan a la manera de Panamá.",
+            "posicion": 2,
+            "puntaje": -0.7071,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 17
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 3,
+            "puntaje": -0.9992,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D006-S0029",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 12",
+            "cita": "[D006, p. 12]",
+            "texto": "Pasar los cubos \npor el apanado preparado, cubrir con huevo batido (el huevo \nse encuentra sazonado con sal, pimienta y color), pasar \nnuevamente por el apanado preparado. Fritar el pescado \nen aceite a una temperatura media, entre 75°C a 90°C por 3 \na 4 minutos, volteando suavemente, hasta que se obtenga \nun dorado homogéneo en su superficie. Sáquelos del aceite, \ndéjelos escurrir y colóquelos sobre papel absorbente, dejar \nreposar por 30 seg a 1 min. Sírvalos calientes en una bandeja \ncon sus acompañantes. Ocasionalmente se sirve sobre hoja de plátano, acompañado \ncon ensalada. PARA 1 PORCIÓN \nFiletes de Pirarucu 400g , 1 huevo batido, apanado 100g (harina \nde trigo 70g, almidón de maíz 30g), sal, pimienta al gusto, aceite \nen cantidad suficiente. Patacones de plátano verde, papa a la francesa, salsa tártara o \nvinagreta o salsa casera (Perejil, mayonesa, cebolla cabezona \nroja, limón y sal) y cascos de limón. Opcionalmente puede \ntambién ser acompañado el plato con tomate en cascos, cebolla \ncabezona y lechuga. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 4,
+            "puntaje": -1.0717,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D006-S0054",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "El tamal se puede servir frío o caliente, en cualquier momento \ndel día. PARA 1 PORCIÓN\nPara la masa: maíz blanco trillado 12,5g, arroz blanco 6,3g, arveja \namarilla seca 25g, sal 0,5g, comino 0,3g, pimienta 0,3g, cebolla \nlarga 16,8g, ajo 0,3g, pimentón sin semillas 33,6g, achiote 0,3g, \nmanteca de cerdo 4,4g. Para el relleno: tocino de cerdo 25g, costilla de cerdo 25g, pollo \n25g, cebolla larga 4,2g, papa común 25g, zanahoria 12,5g, huevo \nde gallina 10g, aceite 8g. La preparación se puede consumir solamente acompañada de \nuna bebida fría o caliente (como chocolate), de acuerdo a la \nhora de consumo. También se puede acompañar de arepa de \nmaíz blanco pre-cocida fría, pan blanco, bizcochos de cuajada, \ny opcionalmente, insulso (envuelto de maíz endulzado con \npanela). Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 5,
+            "puntaje": -2.3111,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 16
+          },
+          {
+            "chunk_id": "D033-S0015",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Valle del Cauca, frag. 2",
+            "cita": "[D033, sec. Valle del Cauca, frag. 2]",
+            "texto": "Platos y Sopas Arroz atollado Chuleta valluna Tamales vallunos Tamal de Piangua Pusandao Fiambre Sancocho de gallina Sancocho de cola Cus-cus Arroz de panela Viuda de pescado Sancocho de carne salada Amasijos y Principios Pandebono Arepa valluna Panderos Aborrajados Empanadas vallunas Tostadas con hogao Masitas de choclo tierno Plátano asado con queso Marranitas Torta de chontaduro Cuaresmeros Torta de maduro Bebidas Champús Lulada Jugo de borojó Jugo de chontaduro Sorbete de badea Dulces y Postres Cholado Caspiroleta Gelatina blanca y negra ( Andalucía ) Manjar blanco Dulce desamargado Torta de pastores Macetas Dulce de leche Dulce de yuca Dulce de coco Dulce de orejera Dulce de mango Dulce de arroz Dulce de guayaba Cocadas Cucas Tajadas en melado",
+            "posicion": 6,
+            "puntaje": -2.5172,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 15
+          }
+        ]
+      },
+      "segundos": 2.66
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D028-S0040",
+      "doc_id": "D028",
+      "titulo": "Empanada",
+      "localizador": "sec. Italia, frag. 1",
+      "cita": "[D028, sec. Italia, frag. 1]",
+      "texto": "Las empanadas tradicionales italianas, llamadas panzerotti , son típicas de la región de Apulia . ​ La masa se hace con harina de trigo, agua, levadura de cerveza y, a veces, patatas hervidas para darle más suavidad. El relleno tradicional es de salsa de tomate y queso mozzarella, aunque hay variantes de queso y carne y de cebolla, huevo y requesón . Se fríen en aceite de oliva y se sirven calientes. Los calzone rellenos son más grandes que los panzerotti y se cocinan en el horno. En Cerdeña , la empanada se denomina panada ​ y se considera heredera de la empanada española. ​ Tiene forma redonda y se cocina al horno.",
+      "posicion": 1,
+      "puntaje": -1.5405,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 12,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D018-S0038",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Colombia, frag. 2",
+      "cita": "[D018, sec. Colombia, frag. 2]",
+      "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+      "posicion": 1,
+      "puntaje": 0.3054,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D025-S0001",
+      "doc_id": "D025",
+      "titulo": "Almojábana",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D025, sec. Introducción, frag. 1]",
+      "texto": "Almojábana almoábana, almohábana, almojábano, almojábena, mojábana, almojaba, almojávena, monjávena ​ ​ ​ ​ almojábana colombiana Tipo dulce , pan , masa enriquecida Consumo Origen gastronomía andalusí Distribución España e Hispanoamérica Datos generales Ingredientes harina , agua , huevos , sal , azúcar u otro endulzante, y según la receta, queso o canela\nAlmojábana es el nombre de varios alimentos que se preparan y consumen en diferentes gastronomías del mundo . Por lo general, es una masa dulce de pequeño tamaño, horneada o frita, y aunque existen numerosas recetas, éstas se dividen principalmente en dos:\nUn pan, fritura o empanadilla que en su relleno contiene queso (que es la original si atenemos a su etimología), más propio del sur de España, Canarias, Marruecos, Colombia, Panamá, Puerto Rico y otros países latinoamericanos; o bien, Una rosquilla o preparación dulce que se hornea, que no contiene queso, aromatizada con canela , y que es más típica del Levante español (Aragón, Comunidad Valenciana y Murcia). Mientras que las recetas españolas usan exclusivamente harina de trigo , en las recetas americanas es más común la harina de maíz .",
+      "posicion": 1,
+      "puntaje": 0.7276,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D024-S0004",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Etimología, frag. 2",
+      "cita": "[D024, sec. Etimología, frag. 2]",
+      "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+      "posicion": 2,
+      "puntaje": -1.7202,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D018-S0030",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Otros ingredientes, frag. 2",
+      "cita": "[D018, sec. Otros ingredientes, frag. 2]",
+      "texto": "Mantequilla o Aceite : su adición mejora la textura y el sabor de la masa. También se emplean para engrasar la plancha o sartén donde se cocinan las arepas. Azúcar o panela : utilizadas en la preparación de arepas dulces, especialmente como acompañamiento del café o chocolate caliente. Huevo : al mezclarse con la masa, aporta cohesión y un sabor más intenso. Chicharrón : en ciertas regiones se incorpora chicharrón a la masa, lo que le confiere sabor salado y textura crujiente. Plátano maduro : en algunas zonas se mezcla plátano maduro con la masa para producir arepas dulces con notas afrutadas.",
+      "posicion": 2,
+      "puntaje": 0.1554,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 6,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D025-S0026",
+      "doc_id": "D025",
+      "titulo": "Almojábana",
+      "localizador": "sec. Panamá y Costa Rica, frag. 1",
+      "cita": "[D025, sec. Panamá y Costa Rica, frag. 1]",
+      "texto": "Cerdo ahumado con almojábanos, cena estilo criollo en San Andrés (Chiriquí, Panamá). Los almojábanos se consideran un desayuno típico de Panamá, y más concretamente de la provincia de Chiriquí , en el oeste del país. Su masa se elabora con maíz pilado, cocido y molido fresco o bien con harina de maíz , a la cual se le añade queso blanco salado (en algunos sitios se utiliza queso amarillo ). Se amasa, se le da forma de «S» y se fríe en aceite muy caliente. Los almojábanos acompañan un café o chocolate, ​ o también suelen servirse como guarnición de la carne, principalmente el cerdo ahumado. ​ ​ ​\nDesde 2011, se celebra en Dolega , Chiriquí, el Festival Folklórico del Almojábano con Queso. Se celebra ininterrumpidamente, a excepción del año 2012, cada año en enero o febrero. En este festival se mezclan música y danza tradicionales con almojábanos. desde 2016, es un festival internacional, invitando a grupos musicales de todo el mundo. ​\nDebido a la inmigración chiricana, los almojábanos son típicos del sur de Costa Rica, particularmente de Golfito y otras zonas de la provincia de Puntarenas . ​ Son típicos de la Semana Santa y se preparan a la manera de Panamá.",
+      "posicion": 2,
+      "puntaje": -0.7071,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 17,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "insuficiente",
+  "respuesta": "No puedo ofrecer una respuesta con citas verificables.\nSin evidencia suficiente: ¿Qué ingredientes unen la masa del pandebono y cómo se incorpora el huevo en la arepa de huevo?",
+  "partes_sin_evidencia": [
+    "¿Qué ingredientes unen la masa del pandebono y cómo se incorpora el huevo en la arepa de huevo?"
+  ],
+  "citas_usadas": [],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D028-S0040",
+    "D018-S0038",
+    "D025-S0001",
+    "D024-S0004",
+    "D018-S0030",
+    "D025-S0026"
+  ],
+  "mapa_citas": {
+    "[D028, sec. Italia, frag. 1]": [
+      "D028-S0040"
+    ],
+    "[D018, sec. Colombia, frag. 2]": [
+      "D018-S0038"
+    ],
+    "[D025, sec. Introducción, frag. 1]": [
+      "D025-S0001"
+    ],
+    "[D024, sec. Etimología, frag. 2]": [
+      "D024-S0004"
+    ],
+    "[D018, sec. Otros ingredientes, frag. 2]": [
+      "D018-S0030"
+    ],
+    "[D025, sec. Panamá y Costa Rica, frag. 1]": [
+      "D025-S0026"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D018-S0038, sec. Colombia, frag. 2]"
+    ],
+    "citas_invalidas": [
+      "[D018-S0038, sec. Colombia, frag. 2]"
+    ],
+    "mapa_citas": {
+      "[D028, sec. Italia, frag. 1]": [
+        "D028-S0040"
+      ],
+      "[D018, sec. Colombia, frag. 2]": [
+        "D018-S0038"
+      ],
+      "[D025, sec. Introducción, frag. 1]": [
+        "D025-S0001"
+      ],
+      "[D024, sec. Etimología, frag. 2]": [
+        "D024-S0004"
+      ],
+      "[D018, sec. Otros ingredientes, frag. 2]": [
+        "D018-S0030"
+      ],
+      "[D025, sec. Panamá y Costa Rica, frag. 1]": [
+        "D025-S0026"
+      ]
+    },
+    "ids_enviados": [
+      "D028-S0040",
+      "D018-S0038",
+      "D025-S0001",
+      "D024-S0004",
+      "D018-S0030",
+      "D025-S0026"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Durante la fritura de la arepa de huevo se le introduce un huevo crudo que se cocina en su interior [D018-S0038, sec. Colombia, frag. 2].",
+  "latencia_s": 13.37,
+  "llamadas_llm": 6,
+  "traza_id": "01a25963-ba56-79e6-8e2f-713179cd10db",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Qué ingredientes unen la masa del pandebono?",
+            "usar_hyde": false
+          },
+          "id": "call_18213967338477936093",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?",
+            "usar_hyde": false
+          },
+          "id": "call_8666495063372474808",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "ingredientes masa pandebono almidon queso huevo cuajada"
+          },
+          "id": "call_11184799211869369951",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La búsqueda sobre la masa del pandebono recuperó fragmentos sobre su origen e ingredientes (como almidón/maíz y huevo); la búsqueda sobre la arepa de huevo recuperó fragmentos que explican cómo se le introduce un huevo crudo durante la fritura para que se cocine en su interior.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

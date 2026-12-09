@@ -1,0 +1,387 @@
+{
+  "consulta": "pandebono, ¿va con harina de trigo?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta sobre los ingredientes de una receta específica de la cocina colombiana.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "pandebono, ¿va con harina de trigo?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "pandebono, ¿va con harina de trigo?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D028-S0032",
+            "doc_id": "D028",
+            "titulo": "Empanada",
+            "localizador": "sec. América, frag. 20",
+            "cita": "[D028, sec. América, frag. 20]",
+            "texto": "En Oaxaca se preparan empanadas de mole verde, de mole amarillo y las quesadillas, rellenas con quesillo y flor de calabaza y champiñones. En este estado, como en Chiapas y Veracruz, se encuentran empanadas de maíz (o de una mezcla de maíz y trigo) fritas en aceite y rellenas de pollo, carne vacuna o queso. En Puebla los rellenos típicos son mole poblano , tinga , rajas poblanas y, entre las variantes dulces, crema, manzana y piña. En Yucatán las empanadas más comunes son las de guiso de cazón y tomate, las de carne, frijol y las de chaya , una planta común de la región cuyas hojas picadas se mezclan en la masa de maíz. Las empanadas suelen acompañarse con cebolla roja o blanca picada y curtida con naranja agría y solo en algunos casos con salsa de tomate. En el Estado de Hidalgo se prepara un platillo similar a las empanadas llamado Paste . ​\nPanamá\nPor lo general, las empanadas tienen una masa hecha con harina de trigo o de maíz y están rellenas de carne vacuna, pero hay variantes con pollo y con queso blanco o amarillo. La mayoría son fritas, aunque también pueden ser al horno. En Colón , debido a la fuerte influencia del Caribe , se preparan las tartas de plátano , unas empanadas más pequeñas rellenas con puré de plátano. Se hacen al horno y se consumen como aperitivo o en el almuerzo o cena. Paraguay\nLas empanadas se consumen en todas las regiones y se venden en negocios de comida rápida. Se preparan al horno o fritas.",
+            "posicion": 1,
+            "puntaje": -2.6587,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 14
+          },
+          {
+            "chunk_id": "D006-S0073",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 42",
+            "cita": "[D006, p. 42]",
+            "texto": "Cuando se \nablanden todos los ingredientes agregar el pescado en trozos, \nla cebolla cabezona, ajo, sal y pimienta. Finalmente se cubre la \npreparación con las hojas de albahaca y los dumplings (bolitas \nde harina de trigo, bicarbonato y sal que se amasan con agua). Se tapa muy bien y se deja conservar por un rato. Se sirve en una bandeja o plato hondo. Puede prepararse con \nconchas o también con carne de res fresca o salada, costilla \nde cerdo o pollo. Como bastimento también se puede incluir \nguatila. PARA 1 PORCIÓN\n300ml de leche de coco, 120g de plátano hartón verde, 120g de \nyuca , 120g de ñame, 85g pan de fruta (pelada y cortada), 90g \nde cola de cerdo, 300 g de pescado, hojas de albahaca, 20g de \nrodajas de cebolla cabezona, 2g de ajo macerados (1 diente), 4 \n-5 bolas pequeñas de masa de harina de trigo (dumplings, sal y \npimienta al gusto)\nEl acompañamiento más común es con arroz blanco. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 2,
+            "puntaje": -3.2281,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 3,
+            "puntaje": -3.3132,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D021-S0072",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 1",
+            "cita": "[D021, sec. Variedades, frag. 1]",
+            "texto": "Cajamarquino : Harina de maíz, ají colorado amasados con caldo de gallina; se rellenan de carne de cerdo y se envuelven en hojas de maíz o plátano. ​ Chapana : tamal dulce hecho a base de yuca rallada o harina de yuca, que se mezcla con chancaca o azúcar, anís, clavo de olor, pasas y canela. ​ Sur Chico : Harina de maíz blanco molido en batán, ají panca y amarillo, relleno de papada y carne de cerdo además de huevo duro y aceitunas; se envuelve en hojas de plátano haciendo una forma cuadrada. ​ Criollo : se elaboran de una masa de mote con ají colorado; rellenos con carne de cerdo y envueltos en hojas de plátano. ​ De Supe : Harina de maíz, ají colorado, relleno de pollo, envuelto en hojas de plátano en forma rectangular. ​ En la actualidad, [ ¿cuándo? ] el tamal de Supe es envasado en latas y exportado a Chile. ​ Serrano: Con base en mote de maíz blanco, manteca y sal; se rellena con carne de res y se envuelve con pancas (hojas que envuelven la mazorca de maíz).",
+            "posicion": 4,
+            "puntaje": -3.6127,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D049-S0040",
+            "doc_id": "D049",
+            "titulo": "Manihot esculenta (yuca)",
+            "localizador": "sec. Harina de yuca, frag. 1",
+            "cita": "[D049, sec. Harina de yuca, frag. 1]",
+            "texto": "La harina de yuca es muy rica en hidratos de carbono y no contiene gluten. Tiene buenas cualidades espesantes por lo que puede ser un recurso en la cocina para espesar salsas. También se puede hacer pirón, farofa o tortillas de yuca, o pan como sustituto de la harina de trigo, galletas, tortas, empanadas, arepas, etc, siempre teniendo en cuenta que la ausencia de gluten nos va a dar masas menos elásticas y esponjosas (por lo cual requiere aditivos como la goma xanthan). En Brasil es tradicional la producción artesanal de la harina de yuca.[cita requerida]\nTiene la particularidad de no poseer gluten lo que la convierte en una alternativa para las personas celiacas, siendo a su vez una harina alternativa a la hora de preparar alimentos en nuestros hogares.​",
+            "posicion": 5,
+            "puntaje": -3.7517,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 12
+          },
+          {
+            "chunk_id": "D009-S0298",
+            "doc_id": "D009",
+            "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+            "localizador": "p. 120",
+            "cita": "[D009, p. 120]",
+            "texto": "120 \nGrupos de \nAlimentos Alimentos Requisitos \nHarina de trigo, cuchuco de maíz, cebada, cuchuco de trigo y cebada \nperlada, harina de maíz: \nDebe estar exenta de excrementos animales, no debe presentar olores ni \nsabores fungosos fermentados, rancios, amargos o cualquier otro olor o \nsabor objetables. Cumplir con el etiquetado según lo establecido en la Resolución 5109 \nde 2005.",
+            "posicion": 6,
+            "puntaje": -4.0608,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 9
+          }
+        ]
+      },
+      "segundos": 2.67
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "receta pandebono almidon de yuca harina de maiz queso almidon agrio",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "receta pandebono almidon de yuca harina de maiz queso almidon agrio",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D025-S0001",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D025, sec. Introducción, frag. 1]",
+            "texto": "Almojábana almoábana, almohábana, almojábano, almojábena, mojábana, almojaba, almojávena, monjávena ​ ​ ​ ​ almojábana colombiana Tipo dulce , pan , masa enriquecida Consumo Origen gastronomía andalusí Distribución España e Hispanoamérica Datos generales Ingredientes harina , agua , huevos , sal , azúcar u otro endulzante, y según la receta, queso o canela\nAlmojábana es el nombre de varios alimentos que se preparan y consumen en diferentes gastronomías del mundo . Por lo general, es una masa dulce de pequeño tamaño, horneada o frita, y aunque existen numerosas recetas, éstas se dividen principalmente en dos:\nUn pan, fritura o empanadilla que en su relleno contiene queso (que es la original si atenemos a su etimología), más propio del sur de España, Canarias, Marruecos, Colombia, Panamá, Puerto Rico y otros países latinoamericanos; o bien, Una rosquilla o preparación dulce que se hornea, que no contiene queso, aromatizada con canela , y que es más típica del Levante español (Aragón, Comunidad Valenciana y Murcia). Mientras que las recetas españolas usan exclusivamente harina de trigo , en las recetas americanas es más común la harina de maíz .",
+            "posicion": 1,
+            "puntaje": -0.3067,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 12
+          },
+          {
+            "chunk_id": "D024-S0002",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Introducción, frag. 2",
+            "cita": "[D024, sec. Introducción, frag. 2]",
+            "texto": "Se encuentra en forma redonda y de rosca, si bien el tradicional tiene forma de tira corta. En su preparación no se utiliza harina de trigo, sino fécula de maíz , junto con almidón de yuca fermentado, queso y huevo . Luego de amasarse, se forman pequeñas porciones, usualmente achatadas que posteriormente se hornean. Se utiliza para acompañar desayunos, meriendas en las tardes o en cualquier momento del día.",
+            "posicion": 2,
+            "puntaje": -0.5615,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 8
+          },
+          {
+            "chunk_id": "D025-S0031",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Mérida, Venezuela, frag. 1",
+            "cita": "[D025, sec. Mérida, Venezuela, frag. 1]",
+            "texto": "Las almojábanas andinas hechas en los estados venezolanos de Mérida , Táchira y Trujillo consisten en panecillos redondos cuya masa se elabora con almidón de yuca, queso blanco, manteca, leche, huevos y sal y que se hornea. Puede ser dulce o salado.",
+            "posicion": 3,
+            "puntaje": -1.1387,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 13
+          },
+          {
+            "chunk_id": "D006-S0039",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 18",
+            "cita": "[D006, p. 18]",
+            "texto": "Adicionar el frijol, la \nmazorca desgranada, las arvejas, el haba, la papa partida en \ncuadros y finalmente la papa criolla entera (o en cuadros, con \ncascara) y los tallos o col cortados en tiras. Cocinar a fuego \nmedio hasta que todos los ingredientes ablanden. Sacar la \ncarne y cortarla en trozos pequeños, devolver a la olla. Aparte \ncolocar en la licuadora el maíz porva con agua que lo cubra \nligeramente, licuar y colar. Agregar el líquido obtenido a la \npreparación agitando con movimientos envolventes hasta que \nse mezcle bien y alcance el espeso deseado (puede espesarse \ntambién con harina de maíz porva). Dejar en cocción a fuego \nbajo por unos minutos más, servir caliente. Preparar un picado \nde cebolla larga y cilantro para colocar sobre la sopa durante \nel servido. Puede emplearse mezcla de diferentes tipos de carnes, \ncomo costilla de res, de cerdo y/o menudo o callo. Se sirve \ncomúnmente en vasija de barro. PARA 1 PORCIÓN\nAgua 700ml, carne de res (murillo) 120g, costilla 140g, ajo, \ncebolla larga, condimentos y sal al gusto, aceite 10g, frijol verde \n25g, mazorca desgranada 20g, arveja verde 25g, haba verde 25 \ng, tallos o coles 20g, papa sabanera 100g, papa criolla pequeña \nentera 65g, maiz porva 25g , cilantro, cebolla larga en cantidades \nsuficientes para el picado. Se acompaña con arroz blanco y aguacate o sólo con una tajada \nde aguacate.",
+            "posicion": 4,
+            "puntaje": -1.1763,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 20
+          },
+          {
+            "chunk_id": "D021-S0072",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 1",
+            "cita": "[D021, sec. Variedades, frag. 1]",
+            "texto": "Cajamarquino : Harina de maíz, ají colorado amasados con caldo de gallina; se rellenan de carne de cerdo y se envuelven en hojas de maíz o plátano. ​ Chapana : tamal dulce hecho a base de yuca rallada o harina de yuca, que se mezcla con chancaca o azúcar, anís, clavo de olor, pasas y canela. ​ Sur Chico : Harina de maíz blanco molido en batán, ají panca y amarillo, relleno de papada y carne de cerdo además de huevo duro y aceitunas; se envuelve en hojas de plátano haciendo una forma cuadrada. ​ Criollo : se elaboran de una masa de mote con ají colorado; rellenos con carne de cerdo y envueltos en hojas de plátano. ​ De Supe : Harina de maíz, ají colorado, relleno de pollo, envuelto en hojas de plátano en forma rectangular. ​ En la actualidad, [ ¿cuándo? ] el tamal de Supe es envasado en latas y exportado a Chile. ​ Serrano: Con base en mote de maíz blanco, manteca y sal; se rellena con carne de res y se envuelve con pancas (hojas que envuelven la mazorca de maíz).",
+            "posicion": 5,
+            "puntaje": -1.2002,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 11
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 6,
+            "puntaje": -1.3919,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          }
+        ]
+      },
+      "segundos": 2.48,
+      "argumentos_llm": {
+        "consulta": "receta pandebono almidon de yuca harina de maiz queso almidon agrio",
+        "usar_hyde": true
+      }
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D028-S0032",
+      "doc_id": "D028",
+      "titulo": "Empanada",
+      "localizador": "sec. América, frag. 20",
+      "cita": "[D028, sec. América, frag. 20]",
+      "texto": "En Oaxaca se preparan empanadas de mole verde, de mole amarillo y las quesadillas, rellenas con quesillo y flor de calabaza y champiñones. En este estado, como en Chiapas y Veracruz, se encuentran empanadas de maíz (o de una mezcla de maíz y trigo) fritas en aceite y rellenas de pollo, carne vacuna o queso. En Puebla los rellenos típicos son mole poblano , tinga , rajas poblanas y, entre las variantes dulces, crema, manzana y piña. En Yucatán las empanadas más comunes son las de guiso de cazón y tomate, las de carne, frijol y las de chaya , una planta común de la región cuyas hojas picadas se mezclan en la masa de maíz. Las empanadas suelen acompañarse con cebolla roja o blanca picada y curtida con naranja agría y solo en algunos casos con salsa de tomate. En el Estado de Hidalgo se prepara un platillo similar a las empanadas llamado Paste . ​\nPanamá\nPor lo general, las empanadas tienen una masa hecha con harina de trigo o de maíz y están rellenas de carne vacuna, pero hay variantes con pollo y con queso blanco o amarillo. La mayoría son fritas, aunque también pueden ser al horno. En Colón , debido a la fuerte influencia del Caribe , se preparan las tartas de plátano , unas empanadas más pequeñas rellenas con puré de plátano. Se hacen al horno y se consumen como aperitivo o en el almuerzo o cena. Paraguay\nLas empanadas se consumen en todas las regiones y se venden en negocios de comida rápida. Se preparan al horno o fritas.",
+      "posicion": 1,
+      "puntaje": -2.6587,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 14,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D025-S0001",
+      "doc_id": "D025",
+      "titulo": "Almojábana",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D025, sec. Introducción, frag. 1]",
+      "texto": "Almojábana almoábana, almohábana, almojábano, almojábena, mojábana, almojaba, almojávena, monjávena ​ ​ ​ ​ almojábana colombiana Tipo dulce , pan , masa enriquecida Consumo Origen gastronomía andalusí Distribución España e Hispanoamérica Datos generales Ingredientes harina , agua , huevos , sal , azúcar u otro endulzante, y según la receta, queso o canela\nAlmojábana es el nombre de varios alimentos que se preparan y consumen en diferentes gastronomías del mundo . Por lo general, es una masa dulce de pequeño tamaño, horneada o frita, y aunque existen numerosas recetas, éstas se dividen principalmente en dos:\nUn pan, fritura o empanadilla que en su relleno contiene queso (que es la original si atenemos a su etimología), más propio del sur de España, Canarias, Marruecos, Colombia, Panamá, Puerto Rico y otros países latinoamericanos; o bien, Una rosquilla o preparación dulce que se hornea, que no contiene queso, aromatizada con canela , y que es más típica del Levante español (Aragón, Comunidad Valenciana y Murcia). Mientras que las recetas españolas usan exclusivamente harina de trigo , en las recetas americanas es más común la harina de maíz .",
+      "posicion": 1,
+      "puntaje": -0.3067,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 12,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D006-S0073",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 42",
+      "cita": "[D006, p. 42]",
+      "texto": "Cuando se \nablanden todos los ingredientes agregar el pescado en trozos, \nla cebolla cabezona, ajo, sal y pimienta. Finalmente se cubre la \npreparación con las hojas de albahaca y los dumplings (bolitas \nde harina de trigo, bicarbonato y sal que se amasan con agua). Se tapa muy bien y se deja conservar por un rato. Se sirve en una bandeja o plato hondo. Puede prepararse con \nconchas o también con carne de res fresca o salada, costilla \nde cerdo o pollo. Como bastimento también se puede incluir \nguatila. PARA 1 PORCIÓN\n300ml de leche de coco, 120g de plátano hartón verde, 120g de \nyuca , 120g de ñame, 85g pan de fruta (pelada y cortada), 90g \nde cola de cerdo, 300 g de pescado, hojas de albahaca, 20g de \nrodajas de cebolla cabezona, 2g de ajo macerados (1 diente), 4 \n-5 bolas pequeñas de masa de harina de trigo (dumplings, sal y \npimienta al gusto)\nEl acompañamiento más común es con arroz blanco. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+      "posicion": 2,
+      "puntaje": -3.2281,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D024-S0002",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Introducción, frag. 2",
+      "cita": "[D024, sec. Introducción, frag. 2]",
+      "texto": "Se encuentra en forma redonda y de rosca, si bien el tradicional tiene forma de tira corta. En su preparación no se utiliza harina de trigo, sino fécula de maíz , junto con almidón de yuca fermentado, queso y huevo . Luego de amasarse, se forman pequeñas porciones, usualmente achatadas que posteriormente se hornean. Se utiliza para acompañar desayunos, meriendas en las tardes o en cualquier momento del día.",
+      "posicion": 2,
+      "puntaje": -0.5615,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 8,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D024-S0004",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Etimología, frag. 2",
+      "cita": "[D024, sec. Etimología, frag. 2]",
+      "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+      "posicion": 3,
+      "puntaje": -3.3132,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D025-S0031",
+      "doc_id": "D025",
+      "titulo": "Almojábana",
+      "localizador": "sec. Mérida, Venezuela, frag. 1",
+      "cita": "[D025, sec. Mérida, Venezuela, frag. 1]",
+      "texto": "Las almojábanas andinas hechas en los estados venezolanos de Mérida , Táchira y Trujillo consisten en panecillos redondos cuya masa se elabora con almidón de yuca, queso blanco, manteca, leche, huevos y sal y que se hornea. Puede ser dulce o salado.",
+      "posicion": 3,
+      "puntaje": -1.1387,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 13,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "En la preparación del pandebono no se utiliza harina de trigo [D024, sec. Introducción, frag. 2].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D024, sec. Introducción, frag. 2]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D028-S0032",
+    "D025-S0001",
+    "D006-S0073",
+    "D024-S0002",
+    "D024-S0004",
+    "D025-S0031"
+  ],
+  "mapa_citas": {
+    "[D028, sec. América, frag. 20]": [
+      "D028-S0032"
+    ],
+    "[D025, sec. Introducción, frag. 1]": [
+      "D025-S0001"
+    ],
+    "[D006, p. 42]": [
+      "D006-S0073"
+    ],
+    "[D024, sec. Introducción, frag. 2]": [
+      "D024-S0002"
+    ],
+    "[D024, sec. Etimología, frag. 2]": [
+      "D024-S0004"
+    ],
+    "[D025, sec. Mérida, Venezuela, frag. 1]": [
+      "D025-S0031"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D024, sec. Introducción, frag. 2]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D028, sec. América, frag. 20]": [
+        "D028-S0032"
+      ],
+      "[D025, sec. Introducción, frag. 1]": [
+        "D025-S0001"
+      ],
+      "[D006, p. 42]": [
+        "D006-S0073"
+      ],
+      "[D024, sec. Introducción, frag. 2]": [
+        "D024-S0002"
+      ],
+      "[D024, sec. Etimología, frag. 2]": [
+        "D024-S0004"
+      ],
+      "[D025, sec. Mérida, Venezuela, frag. 1]": [
+        "D025-S0031"
+      ]
+    },
+    "ids_enviados": [
+      "D028-S0032",
+      "D025-S0001",
+      "D006-S0073",
+      "D024-S0002",
+      "D024-S0004",
+      "D025-S0031"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "En la preparación del pandebono no se utiliza harina de trigo [D024, sec. Introducción, frag. 2].",
+  "latencia_s": 9.16,
+  "llamadas_llm": 5,
+  "traza_id": "01a25961-419c-7f6a-9296-af15a6e1bf87",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "pandebono, ¿va con harina de trigo?",
+            "usar_hyde": false
+          },
+          "id": "call_6976903412644574095",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "receta pandebono almidon de yuca harina de maiz queso almidon agrio",
+            "usar_hyde": true
+          },
+          "id": "call_9696491190852264782",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: El documento D024 confirma explícitamente que en la preparación del pandebono tradicional no se utiliza harina de trigo, sino fécula de maíz, almidón de yuca fermentado, queso y huevo.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

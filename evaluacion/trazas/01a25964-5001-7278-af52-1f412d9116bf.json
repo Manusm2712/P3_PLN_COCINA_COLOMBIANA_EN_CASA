@@ -1,0 +1,23 @@
+{
+  "consulta": "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "aclaracion",
+  "motivo_ruta": "Falta información específica sobre el producto adquirido para poder identificar un número de lote.",
+  "subconsultas": [],
+  "llamadas": 0,
+  "pendientes_ruta": [
+    "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?"
+  ],
+  "resultados_herramientas": [],
+  "motivo_terminacion": "falta un dato imprescindible",
+  "tipo_respuesta": "aclaracion",
+  "respuesta": "¿De qué marca o tipo de queso estás hablando y dónde está la etiqueta del producto?",
+  "latencia_s": 60.89,
+  "llamadas_llm": 1,
+  "traza_id": "01a25964-5001-7278-af52-1f412d9116bf",
+  "decisiones_react": [],
+  "agentes": [
+    "agente_enrutador"
+  ]
+}

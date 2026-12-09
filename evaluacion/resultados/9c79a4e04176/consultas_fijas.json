@@ -1,0 +1,101 @@
+{
+  "P01": [
+    {
+      "consulta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ],
+  "P02": [
+    {
+      "consulta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ],
+  "P03": [
+    {
+      "consulta": "¿Cómo se fríe y se rellena la arepa de huevo caribeña?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ],
+  "P04": [
+    {
+      "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+      "parte": null,
+      "texto_hyde": "¡Claro que sí, mijo! El arroz que te sobró de ayer se puede recalentar perfectamente, siempre y cuando lo hayas guardado bien tapado en la nevera desde el mismo día. Para devolverle su textura suelta y evitar que te quede masacote, te aconsejo pasarlo a un caldero con un chorrito bien pequeño de agua o un toque de mantequilla. Ponlo a fuego medio, tápalo por unos minutos y revuélvelo con un tenedor para que recupere el calor de manera uniforme. Así te quedará como recién hecho, listo para acompañar el hogao y los frijoles de la abuela."
+    }
+  ],
+  "P05": [
+    {
+      "consulta": "hogao casero, ¿qué va en el sartén?",
+      "parte": null,
+      "texto_hyde": "Para preparar un auténtico hogao colombiano, el secreto está en llevar al sartén ingredientes frescos y finamente picados que aporten los sabores tradicionales de la abuela. Primero se sofríen la cebolla larga y el tomate maduro en un buen toque de aceite achiotado, dejando que suelten sus jugos a fuego lento. Luego, se incorporan los ajos machacados junto con una pizca de sal, comino y pimienta al gusto para perfumar el guiso. Se remueve constantemente con una cuchara de madera hasta que el sofrito tome una textura espesa y homogénea, lista para bañar cualquier plato típico."
+    }
+  ],
+  "P06": [
+    {
+      "consulta": "pandebono, ¿va con harina de trigo?",
+      "parte": null,
+      "texto_hyde": "El pandebono tradicional y auténtico de la cultura gastronómica colombiana no lleva harina de trigo bajo ninguna circunstancia. Su característico secreto radica en la combinación perfecta de almidón de yuca, harina de maíz precocida y queso fresco, logrando una textura suave por dentro y ligeramente crujiente por fuera. Añadir trigo alteraría por completo la consistencia ligera y el sabor artesanal que distingue a esta delicia horneada en las fondas y pancherías del Valle del Cauca. Por lo tanto, para mantener la receta original y libre de gluten, es mejor prescindir por completo de este ingrediente. Disfrútalo siempre recién salido del horno acompañado de un buen chocolate caliente."
+    }
+  ],
+  "P07": [
+    {
+      "consulta": "¿Qué ingredientes lleva el ajiaco santafereño?",
+      "parte": "ajiaco",
+      "texto_hyde": null
+    },
+    {
+      "consulta": "¿Qué ingredientes lleva el sancocho colombiano y cómo varían según la región?",
+      "parte": "sancocho",
+      "texto_hyde": null
+    }
+  ],
+  "P08": [
+    {
+      "consulta": "¿De qué región colombiana es típica la lechona?",
+      "parte": "región",
+      "texto_hyde": null
+    },
+    {
+      "consulta": "¿Con qué acompañamientos se sirve la lechona en el Tolima?",
+      "parte": "acompañamientos",
+      "texto_hyde": null
+    }
+  ],
+  "P09": [
+    {
+      "consulta": "¿Con qué ingredientes se hace la masa del pandebono?",
+      "parte": "pandebono",
+      "texto_hyde": null
+    },
+    {
+      "consulta": "¿Cómo se agrega el huevo a la arepa de huevo durante la fritura?",
+      "parte": "arepa",
+      "texto_hyde": null
+    }
+  ],
+  "P10": [
+    {
+      "consulta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ],
+  "P11": [
+    {
+      "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ],
+  "P12": [
+    {
+      "consulta": "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?",
+      "parte": null,
+      "texto_hyde": null
+    }
+  ]
+}

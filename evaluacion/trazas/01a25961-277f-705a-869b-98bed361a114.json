@@ -1,0 +1,401 @@
+{
+  "consulta": "pandebono, ¿va con harina de trigo?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta sobre los ingredientes de una receta específica que se puede buscar directamente en la base de datos.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "pandebono, ¿va con harina de trigo?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "pandebono, ¿va con harina de trigo?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D024-S0001",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D024, sec. Introducción, frag. 1]",
+            "texto": "Pandebono a medio hornear\nEl pandebono es un amasijo característico del departamento del Valle del Cauca y que también se prepara en toda Colombia . Su origen es de la región del Valle del Cauca , en la antigua vía que conducía de Cali a Buenaventura . Aunque es llamado pan, no lo es en realidad.",
+            "posicion": 1,
+            "puntaje": 0.01613,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D009-S0298",
+            "doc_id": "D009",
+            "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+            "localizador": "p. 120",
+            "cita": "[D009, p. 120]",
+            "texto": "120 \nGrupos de \nAlimentos Alimentos Requisitos \nHarina de trigo, cuchuco de maíz, cebada, cuchuco de trigo y cebada \nperlada, harina de maíz: \nDebe estar exenta de excrementos animales, no debe presentar olores ni \nsabores fungosos fermentados, rancios, amargos o cualquier otro olor o \nsabor objetables. Cumplir con el etiquetado según lo establecido en la Resolución 5109 \nde 2005.",
+            "posicion": 2,
+            "puntaje": 0.01504,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 9,
+            "rango_bm25": 3
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 3,
+            "puntaje": 0.0149,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 19
+          },
+          {
+            "chunk_id": "D049-S0040",
+            "doc_id": "D049",
+            "titulo": "Manihot esculenta (yuca)",
+            "localizador": "sec. Harina de yuca, frag. 1",
+            "cita": "[D049, sec. Harina de yuca, frag. 1]",
+            "texto": "La harina de yuca es muy rica en hidratos de carbono y no contiene gluten. Tiene buenas cualidades espesantes por lo que puede ser un recurso en la cocina para espesar salsas. También se puede hacer pirón, farofa o tortillas de yuca, o pan como sustituto de la harina de trigo, galletas, tortas, empanadas, arepas, etc, siempre teniendo en cuenta que la ausencia de gluten nos va a dar masas menos elásticas y esponjosas (por lo cual requiere aditivos como la goma xanthan). En Brasil es tradicional la producción artesanal de la harina de yuca.[cita requerida]\nTiene la particularidad de no poseer gluten lo que la convierte en una alternativa para las personas celiacas, siendo a su vez una harina alternativa a la hora de preparar alimentos en nuestros hogares.​",
+            "posicion": 4,
+            "puntaje": 0.01489,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 12,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D002-S0042",
+            "doc_id": "D002",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Manual para facilitadores",
+            "localizador": "p. 22",
+            "cita": "[D002, p. 22]",
+            "texto": "• Carne, pescado, pollo, hígado. • Huevos. • Nueces y maní sin sal. • Leguminosas. • Harina de trigo fortificada. B6\n(Piridoxina)\nIndispensable en el proceso de \nutilización de las proteínas por el \norganismo. • Carnes blancas (pollo, pescado) e hígado. • Cereales integrales, harinas enriquecidas. • Yema de huevo. • Plátano, papa.",
+            "posicion": 5,
+            "puntaje": 0.01467,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 10
+          },
+          {
+            "chunk_id": "D006-S0020",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 6",
+            "cita": "[D006, p. 6]",
+            "texto": "Este \nejercicio permite contar con datos nuevos disponibles para ser \nincluidos en la herramienta de la Política Nacional de Seguridad \nAlimentaria y Nutricional de Tabla de Composición de Alimentos \nColombianos. I. Introducción\n 1 Corresponde a una masa elaborada con harina de trigo, agua y sal.",
+            "posicion": 6,
+            "puntaje": 0.01451,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 11,
+            "rango_bm25": 6
+          }
+        ]
+      },
+      "segundos": 0.04
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "receta pandebono ingredientes almidón de yuca harina de maíz queso"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "receta pandebono ingredientes almidón de yuca harina de maíz queso",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 1,
+            "puntaje": 0.01639,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D024-S0002",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Introducción, frag. 2",
+            "cita": "[D024, sec. Introducción, frag. 2]",
+            "texto": "Se encuentra en forma redonda y de rosca, si bien el tradicional tiene forma de tira corta. En su preparación no se utiliza harina de trigo, sino fécula de maíz , junto con almidón de yuca fermentado, queso y huevo . Luego de amasarse, se forman pequeñas porciones, usualmente achatadas que posteriormente se hornean. Se utiliza para acompañar desayunos, meriendas en las tardes o en cualquier momento del día.",
+            "posicion": 2,
+            "puntaje": 0.01613,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D049-S0025",
+            "doc_id": "D049",
+            "titulo": "Manihot esculenta (yuca)",
+            "localizador": "sec. Ecuador, frag. 2",
+            "cita": "[D049, sec. Ecuador, frag. 2]",
+            "texto": "Asimismo, se utiliza el almidón extraído de la yuca para la elaboración del \"pan de yuca\" o \"pan de almidón\", que en Manabí es costumbre como desayuno o merienda acompañado con café, y que suele ser degustado con yogur o aguas aromáticas. En la Amazonia de Ecuador se usa para beber y comer todos los días.[cita requerida]",
+            "posicion": 3,
+            "puntaje": 0.01457,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 17
+          },
+          {
+            "chunk_id": "D025-S0031",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Mérida, Venezuela, frag. 1",
+            "cita": "[D025, sec. Mérida, Venezuela, frag. 1]",
+            "texto": "Las almojábanas andinas hechas en los estados venezolanos de Mérida , Táchira y Trujillo consisten en panecillos redondos cuya masa se elabora con almidón de yuca, queso blanco, manteca, leche, huevos y sal y que se hornea. Puede ser dulce o salado.",
+            "posicion": 4,
+            "puntaje": 0.01438,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 8,
+            "rango_bm25": 12
+          },
+          {
+            "chunk_id": "D021-S0072",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 1",
+            "cita": "[D021, sec. Variedades, frag. 1]",
+            "texto": "Cajamarquino : Harina de maíz, ají colorado amasados con caldo de gallina; se rellenan de carne de cerdo y se envuelven en hojas de maíz o plátano. ​ Chapana : tamal dulce hecho a base de yuca rallada o harina de yuca, que se mezcla con chancaca o azúcar, anís, clavo de olor, pasas y canela. ​ Sur Chico : Harina de maíz blanco molido en batán, ají panca y amarillo, relleno de papada y carne de cerdo además de huevo duro y aceitunas; se envuelve en hojas de plátano haciendo una forma cuadrada. ​ Criollo : se elaboran de una masa de mote con ají colorado; rellenos con carne de cerdo y envueltos en hojas de plátano. ​ De Supe : Harina de maíz, ají colorado, relleno de pollo, envuelto en hojas de plátano en forma rectangular. ​ En la actualidad, [ ¿cuándo? ] el tamal de Supe es envasado en latas y exportado a Chile. ​ Serrano: Con base en mote de maíz blanco, manteca y sal; se rellena con carne de res y se envuelve con pancas (hojas que envuelven la mazorca de maíz).",
+            "posicion": 5,
+            "puntaje": 0.01429,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 5,
+            "rango_bm25": 19
+          },
+          {
+            "chunk_id": "D025-S0001",
+            "doc_id": "D025",
+            "titulo": "Almojábana",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D025, sec. Introducción, frag. 1]",
+            "texto": "Almojábana almoábana, almohábana, almojábano, almojábena, mojábana, almojaba, almojávena, monjávena ​ ​ ​ ​ almojábana colombiana Tipo dulce , pan , masa enriquecida Consumo Origen gastronomía andalusí Distribución España e Hispanoamérica Datos generales Ingredientes harina , agua , huevos , sal , azúcar u otro endulzante, y según la receta, queso o canela\nAlmojábana es el nombre de varios alimentos que se preparan y consumen en diferentes gastronomías del mundo . Por lo general, es una masa dulce de pequeño tamaño, horneada o frita, y aunque existen numerosas recetas, éstas se dividen principalmente en dos:\nUn pan, fritura o empanadilla que en su relleno contiene queso (que es la original si atenemos a su etimología), más propio del sur de España, Canarias, Marruecos, Colombia, Panamá, Puerto Rico y otros países latinoamericanos; o bien, Una rosquilla o preparación dulce que se hornea, que no contiene queso, aromatizada con canela , y que es más típica del Levante español (Aragón, Comunidad Valenciana y Murcia). Mientras que las recetas españolas usan exclusivamente harina de trigo , en las recetas americanas es más común la harina de maíz .",
+            "posicion": 6,
+            "puntaje": 0.01405,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 12,
+            "rango_bm25": 10
+          }
+        ]
+      },
+      "segundos": 0.03
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D024-S0001",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D024, sec. Introducción, frag. 1]",
+      "texto": "Pandebono a medio hornear\nEl pandebono es un amasijo característico del departamento del Valle del Cauca y que también se prepara en toda Colombia . Su origen es de la región del Valle del Cauca , en la antigua vía que conducía de Cali a Buenaventura . Aunque es llamado pan, no lo es en realidad.",
+      "posicion": 1,
+      "puntaje": 0.01613,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 2,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D024-S0004",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Etimología, frag. 2",
+      "cita": "[D024, sec. Etimología, frag. 2]",
+      "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+      "posicion": 1,
+      "puntaje": 0.01639,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 1,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D009-S0298",
+      "doc_id": "D009",
+      "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+      "localizador": "p. 120",
+      "cita": "[D009, p. 120]",
+      "texto": "120 \nGrupos de \nAlimentos Alimentos Requisitos \nHarina de trigo, cuchuco de maíz, cebada, cuchuco de trigo y cebada \nperlada, harina de maíz: \nDebe estar exenta de excrementos animales, no debe presentar olores ni \nsabores fungosos fermentados, rancios, amargos o cualquier otro olor o \nsabor objetables. Cumplir con el etiquetado según lo establecido en la Resolución 5109 \nde 2005.",
+      "posicion": 2,
+      "puntaje": 0.01504,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 9,
+      "rango_bm25": 3,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D024-S0002",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Introducción, frag. 2",
+      "cita": "[D024, sec. Introducción, frag. 2]",
+      "texto": "Se encuentra en forma redonda y de rosca, si bien el tradicional tiene forma de tira corta. En su preparación no se utiliza harina de trigo, sino fécula de maíz , junto con almidón de yuca fermentado, queso y huevo . Luego de amasarse, se forman pequeñas porciones, usualmente achatadas que posteriormente se hornean. Se utiliza para acompañar desayunos, meriendas en las tardes o en cualquier momento del día.",
+      "posicion": 2,
+      "puntaje": 0.01613,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 2,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D049-S0025",
+      "doc_id": "D049",
+      "titulo": "Manihot esculenta (yuca)",
+      "localizador": "sec. Ecuador, frag. 2",
+      "cita": "[D049, sec. Ecuador, frag. 2]",
+      "texto": "Asimismo, se utiliza el almidón extraído de la yuca para la elaboración del \"pan de yuca\" o \"pan de almidón\", que en Manabí es costumbre como desayuno o merienda acompañado con café, y que suele ser degustado con yogur o aguas aromáticas. En la Amazonia de Ecuador se usa para beber y comer todos los días.[cita requerida]",
+      "posicion": 3,
+      "puntaje": 0.01457,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": 17,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D049-S0040",
+      "doc_id": "D049",
+      "titulo": "Manihot esculenta (yuca)",
+      "localizador": "sec. Harina de yuca, frag. 1",
+      "cita": "[D049, sec. Harina de yuca, frag. 1]",
+      "texto": "La harina de yuca es muy rica en hidratos de carbono y no contiene gluten. Tiene buenas cualidades espesantes por lo que puede ser un recurso en la cocina para espesar salsas. También se puede hacer pirón, farofa o tortillas de yuca, o pan como sustituto de la harina de trigo, galletas, tortas, empanadas, arepas, etc, siempre teniendo en cuenta que la ausencia de gluten nos va a dar masas menos elásticas y esponjosas (por lo cual requiere aditivos como la goma xanthan). En Brasil es tradicional la producción artesanal de la harina de yuca.[cita requerida]\nTiene la particularidad de no poseer gluten lo que la convierte en una alternativa para las personas celiacas, siendo a su vez una harina alternativa a la hora de preparar alimentos en nuestros hogares.​",
+      "posicion": 4,
+      "puntaje": 0.01489,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 12,
+      "rango_bm25": 1,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "En la preparación del pandebono no se utiliza harina de trigo [D024, sec. Introducción, frag. 2]. En su lugar, se emplea fécula de maíz, almidón de yuca fermentado, queso y huevo [D024, sec. Introducción, frag. 2].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D024, sec. Introducción, frag. 2]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D024-S0001",
+    "D024-S0004",
+    "D009-S0298",
+    "D024-S0002",
+    "D049-S0025",
+    "D049-S0040"
+  ],
+  "mapa_citas": {
+    "[D024, sec. Introducción, frag. 1]": [
+      "D024-S0001"
+    ],
+    "[D024, sec. Etimología, frag. 2]": [
+      "D024-S0004"
+    ],
+    "[D009, p. 120]": [
+      "D009-S0298"
+    ],
+    "[D024, sec. Introducción, frag. 2]": [
+      "D024-S0002"
+    ],
+    "[D049, sec. Ecuador, frag. 2]": [
+      "D049-S0025"
+    ],
+    "[D049, sec. Harina de yuca, frag. 1]": [
+      "D049-S0040"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D024, sec. Introducción, frag. 2]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D024, sec. Introducción, frag. 1]": [
+        "D024-S0001"
+      ],
+      "[D024, sec. Etimología, frag. 2]": [
+        "D024-S0004"
+      ],
+      "[D009, p. 120]": [
+        "D009-S0298"
+      ],
+      "[D024, sec. Introducción, frag. 2]": [
+        "D024-S0002"
+      ],
+      "[D049, sec. Ecuador, frag. 2]": [
+        "D049-S0025"
+      ],
+      "[D049, sec. Harina de yuca, frag. 1]": [
+        "D049-S0040"
+      ]
+    },
+    "ids_enviados": [
+      "D024-S0001",
+      "D024-S0004",
+      "D009-S0298",
+      "D024-S0002",
+      "D049-S0025",
+      "D049-S0040"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "En la preparación del pandebono no se utiliza harina de trigo [D024, sec. Introducción, frag. 2]. En su lugar, se emplea fécula de maíz, almidón de yuca fermentado, queso y huevo [D024, sec. Introducción, frag. 2].",
+  "latencia_s": 6.68,
+  "llamadas_llm": 5,
+  "traza_id": "01a25961-277f-705a-869b-98bed361a114",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "pandebono, ¿va con harina de trigo?",
+            "usar_hyde": false
+          },
+          "id": "call_3977944733684761692",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "receta pandebono ingredientes almidón de yuca harina de maíz queso"
+          },
+          "id": "call_7465167290089621738",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La primera búsqueda y la segunda búsqueda complementaria cubren completamente la pregunta. El fragmento D024 explícitamente indica que en la preparación del pandebono \"no se utiliza harina de trigo, sino fécula de maíz, junto con almidón de yuca fermentado, queso y huevo\".",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

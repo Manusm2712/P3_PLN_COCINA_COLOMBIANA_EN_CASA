@@ -1,0 +1,385 @@
+{
+  "consulta": "hogao casero, ¿qué va en el sartén?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta sobre los ingredientes que se deben poner en el sartén para hacer hogao casero, con una sola intención clara.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "hogao casero, ¿qué va en el sartén?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "hogao casero, ¿qué va en el sartén?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D035-S0001",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D035, sec. Introducción, frag. 1]",
+            "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+            "posicion": 1,
+            "puntaje": -2.1306,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D021-S0065",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 2",
+            "cita": "[D021, sec. Variedades, frag. 2]",
+            "texto": "Se cuece envuelto en hojas de bijao , amarrado con pita. Puede ser cuadrado o rectangular, aplanado o abultado. ​ Pastel de arroz : tiene rastros de la influencia de los migrantes del Medio Oriente en la región. Es a base arroz, lleva pollo, cerdo, pimientos, uvas pasas, alcaparras, aceitunas, achiote, arvejas, papas y zanahoria. Se cocina en agua con vinagre y su envuelto es con hoja de bijao. Cesarense : en el departamento del Cesar se denomina pastel o pastel de Navidad. El maíz se pila, la masa se hidrata con vinagre criollo de ají, de piña, de maíz o de panela, lo que le confiere un sabor fuerte. Se rellena de pollo o cerdo y verduras y se envuelve en hojas de plátano. Cordobés : en Córdoba se denomina pastel de maíz. La masa de maíz pilado se rellena con los ingredientes básicos de todo tamal, siendo la carne de pavo o gallina, y entre las verduras, sobresale la berenjena , por influencia libanesa (tamal de berenjena). ​ ​ Una variedad conocida como pastel o, a veces, pastel de arroz, reemplaza la tradicional masa de maíz por arroz. En Pital de Megua , corregimiento de Baranoa , se celebra anualmente el Festival del Pastel. La hayaca y el pastel se consumen todo el año, no únicamente en Navidad. ​ Llanero : típico de los Llanos Orientales . Incluye variedad de carnes entre las que sobresalen la tortuga y el pato. ​ Un plato característico del departamento del Meta es la hayaca de pato ahumado con yopo y cinco especias. ​ Nariñense : propio de la zona andina de Nariño .",
+            "posicion": 2,
+            "puntaje": -3.2667,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D011-S0196",
+            "doc_id": "D011",
+            "titulo": "Manual manipulación de alimentos. Lectura fácil",
+            "localizador": "p. 125",
+            "cita": "[D011, p. 125]",
+            "texto": "Cada alimento se coloca \nen una zona determinada\nsegún la temperatura. ► Huevos, bebidas, salsas, mantequillas y mermeladas\nse colocan en la puerta. ► Alimentos que hemos elaborado y lácteos\nlos ponemos en la parte superior de la nevera. ► Carnes y pescados\ndeben ir en la parte media\nque es la más fría.",
+            "posicion": 3,
+            "puntaje": -4.3336,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D019-S0002",
+            "doc_id": "D019",
+            "titulo": "Arepa de huevo",
+            "localizador": "sec. Preparación, frag. 1",
+            "cita": "[D019, sec. Preparación, frag. 1]",
+            "texto": "Se fríe la masa, luego se saca, se abre, se vierte un huevo de gallina crudo y se termina de freír",
+            "posicion": 4,
+            "puntaje": -4.5838,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D002-S0171",
+            "doc_id": "D002",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Manual para facilitadores",
+            "localizador": "p. 71",
+            "cita": "[D002, p. 71]",
+            "texto": "¡No te vayas! Yo puedo aliviar un poco tu dolor. CORAZÓN ENFERMO: (CON UN HILO DE VOZ, CON DIFICULTAD PARA RESPIRAR) ¿Cómo me puedes \nayudar, si estoy en las últimas? CORAZÓN SANO: (OPTIMISTA) Aún no, tendrás una segunda oportunidad si cambias de vida. Promete no regresar al palacio de las frituras. Prefiere las preparaciones \nguisadas, salteadas, a la plancha, asadas y al vapor... NARRADOR: Vicente despertó en el hospital y días después fue dado de alta. Se marchó \na casa y nunca más se olvidó de cuidar su corazón con una fórmula sencilla: \nconsumir grasas benéficas que están en las nueces, el maní, las almendras \ny el aguacate, y evitar grasas perjudiciales que están en las partes gordas de \nla carne de res y de cerdo, en la piel de las aves, la manteca y la mantequilla, \ny también en la margarina, así esta sea de origen vegetal, y fortalecer el \nconsumo de frutas, verduras y agua, y hacer ejercicio. y Cuando llegue el grupo, solicite que se sienten dando la espalda al equipo que va representar el “relato \nradiofónico” y que pongan mucha atención a la representación. y Una vez terminada la representación, formule las siguientes preguntas generadoras de conversación: \n º ¿Por qué se enfermó el corazón de Vicente López? º ¿Pudo Vicente evitar en algún momento de su vida esta situación? º ¿Creen ustedes que sus corazones o el de algunas personas de sus familias están en riesgo como",
+            "posicion": 5,
+            "puntaje": -4.6606,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          },
+          {
+            "chunk_id": "D021-S0072",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 1",
+            "cita": "[D021, sec. Variedades, frag. 1]",
+            "texto": "Cajamarquino : Harina de maíz, ají colorado amasados con caldo de gallina; se rellenan de carne de cerdo y se envuelven en hojas de maíz o plátano. ​ Chapana : tamal dulce hecho a base de yuca rallada o harina de yuca, que se mezcla con chancaca o azúcar, anís, clavo de olor, pasas y canela. ​ Sur Chico : Harina de maíz blanco molido en batán, ají panca y amarillo, relleno de papada y carne de cerdo además de huevo duro y aceitunas; se envuelve en hojas de plátano haciendo una forma cuadrada. ​ Criollo : se elaboran de una masa de mote con ají colorado; rellenos con carne de cerdo y envueltos en hojas de plátano. ​ De Supe : Harina de maíz, ají colorado, relleno de pollo, envuelto en hojas de plátano en forma rectangular. ​ En la actualidad, [ ¿cuándo? ] el tamal de Supe es envasado en latas y exportado a Chile. ​ Serrano: Con base en mote de maíz blanco, manteca y sal; se rellena con carne de res y se envuelve con pancas (hojas que envuelven la mazorca de maíz).",
+            "posicion": 6,
+            "puntaje": -4.8038,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          }
+        ]
+      },
+      "segundos": 2.92
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "receta hogao colombiano ingredientes preparacion sofrito sartén tomate cebolla"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "receta hogao colombiano ingredientes preparacion sofrito sartén tomate cebolla",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D035-S0001",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D035, sec. Introducción, frag. 1]",
+            "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+            "posicion": 1,
+            "puntaje": 7.2796,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D035-S0002",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Descripción, frag. 1",
+            "cita": "[D035, sec. Descripción, frag. 1]",
+            "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+            "posicion": 2,
+            "puntaje": 5.3123,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D006-S0057",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 30",
+            "cita": "[D006, p. 30]",
+            "texto": "Para el guiso de servir: cebolla larga 43,7g, tomate 108,2g, \npimentón 91,6g, sal 2,4g, aceite 17g. La preparación se sirve caliente, en una bandeja grande, \nacompañada de consomé de pescado, arroz blanco y \nopcionalmente, aguacate. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 3,
+            "puntaje": 3.2495,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 8
+          },
+          {
+            "chunk_id": "D006-S0056",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 30",
+            "cita": "[D006, p. 30]",
+            "texto": "Agregar la cebolla, el tomate, el ajo \ny el cilantro. Cocinar a fuego medio durante 45 minutos, hasta \nque todos los ingredientes ablanden. Preparar un guiso con la \ncebolla, el tomate sin cáscara, el pimentón, la sal y el aceite, y \nreservar. Servir los ingredientes cocinados y cubrir con el guiso. En la región, la preparación tradicionalmente se sirve sobre \nhojas de plátano. En la región también se suele consumir viudo de capaz, que se \nprepara de forma similar al viudo de bocachico. PARA 1 PORCIÓN\nPara el plato principal: agua 1040,8g, bocachico entero 549g, \nplátano hartón verde 161,4g, yuca 145,7g, papa común, sin \ncáscara 87,4g, mazorca 45,4g, ahuyama 51,9g, cebolla larga 34g, \ntomate 76g, ajo 23,1g, cilantro 6g. Para el adobo del pescado: ajo 11,4g, sal 1,1g, pimienta 0,6g.",
+            "posicion": 4,
+            "puntaje": 2.0677,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 17
+          },
+          {
+            "chunk_id": "D006-S0053",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+            "posicion": 5,
+            "puntaje": 1.8835,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 16
+          },
+          {
+            "chunk_id": "D006-S0039",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 18",
+            "cita": "[D006, p. 18]",
+            "texto": "Adicionar el frijol, la \nmazorca desgranada, las arvejas, el haba, la papa partida en \ncuadros y finalmente la papa criolla entera (o en cuadros, con \ncascara) y los tallos o col cortados en tiras. Cocinar a fuego \nmedio hasta que todos los ingredientes ablanden. Sacar la \ncarne y cortarla en trozos pequeños, devolver a la olla. Aparte \ncolocar en la licuadora el maíz porva con agua que lo cubra \nligeramente, licuar y colar. Agregar el líquido obtenido a la \npreparación agitando con movimientos envolventes hasta que \nse mezcle bien y alcance el espeso deseado (puede espesarse \ntambién con harina de maíz porva). Dejar en cocción a fuego \nbajo por unos minutos más, servir caliente. Preparar un picado \nde cebolla larga y cilantro para colocar sobre la sopa durante \nel servido. Puede emplearse mezcla de diferentes tipos de carnes, \ncomo costilla de res, de cerdo y/o menudo o callo. Se sirve \ncomúnmente en vasija de barro. PARA 1 PORCIÓN\nAgua 700ml, carne de res (murillo) 120g, costilla 140g, ajo, \ncebolla larga, condimentos y sal al gusto, aceite 10g, frijol verde \n25g, mazorca desgranada 20g, arveja verde 25g, haba verde 25 \ng, tallos o coles 20g, papa sabanera 100g, papa criolla pequeña \nentera 65g, maiz porva 25g , cilantro, cebolla larga en cantidades \nsuficientes para el picado. Se acompaña con arroz blanco y aguacate o sólo con una tajada \nde aguacate.",
+            "posicion": 6,
+            "puntaje": 1.1423,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          }
+        ]
+      },
+      "segundos": 2.5
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D035-S0001",
+      "doc_id": "D035",
+      "titulo": "Hogao",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D035, sec. Introducción, frag. 1]",
+      "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+      "posicion": 1,
+      "puntaje": -2.1306,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D021-S0065",
+      "doc_id": "D021",
+      "titulo": "Tamal",
+      "localizador": "sec. Variedades, frag. 2",
+      "cita": "[D021, sec. Variedades, frag. 2]",
+      "texto": "Se cuece envuelto en hojas de bijao , amarrado con pita. Puede ser cuadrado o rectangular, aplanado o abultado. ​ Pastel de arroz : tiene rastros de la influencia de los migrantes del Medio Oriente en la región. Es a base arroz, lleva pollo, cerdo, pimientos, uvas pasas, alcaparras, aceitunas, achiote, arvejas, papas y zanahoria. Se cocina en agua con vinagre y su envuelto es con hoja de bijao. Cesarense : en el departamento del Cesar se denomina pastel o pastel de Navidad. El maíz se pila, la masa se hidrata con vinagre criollo de ají, de piña, de maíz o de panela, lo que le confiere un sabor fuerte. Se rellena de pollo o cerdo y verduras y se envuelve en hojas de plátano. Cordobés : en Córdoba se denomina pastel de maíz. La masa de maíz pilado se rellena con los ingredientes básicos de todo tamal, siendo la carne de pavo o gallina, y entre las verduras, sobresale la berenjena , por influencia libanesa (tamal de berenjena). ​ ​ Una variedad conocida como pastel o, a veces, pastel de arroz, reemplaza la tradicional masa de maíz por arroz. En Pital de Megua , corregimiento de Baranoa , se celebra anualmente el Festival del Pastel. La hayaca y el pastel se consumen todo el año, no únicamente en Navidad. ​ Llanero : típico de los Llanos Orientales . Incluye variedad de carnes entre las que sobresalen la tortuga y el pato. ​ Un plato característico del departamento del Meta es la hayaca de pato ahumado con yopo y cinco especias. ​ Nariñense : propio de la zona andina de Nariño .",
+      "posicion": 2,
+      "puntaje": -3.2667,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 4,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D035-S0002",
+      "doc_id": "D035",
+      "titulo": "Hogao",
+      "localizador": "sec. Descripción, frag. 1",
+      "cita": "[D035, sec. Descripción, frag. 1]",
+      "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+      "posicion": 2,
+      "puntaje": 5.3123,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 7,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D011-S0196",
+      "doc_id": "D011",
+      "titulo": "Manual manipulación de alimentos. Lectura fácil",
+      "localizador": "p. 125",
+      "cita": "[D011, p. 125]",
+      "texto": "Cada alimento se coloca \nen una zona determinada\nsegún la temperatura. ► Huevos, bebidas, salsas, mantequillas y mermeladas\nse colocan en la puerta. ► Alimentos que hemos elaborado y lácteos\nlos ponemos en la parte superior de la nevera. ► Carnes y pescados\ndeben ir en la parte media\nque es la más fría.",
+      "posicion": 3,
+      "puntaje": -4.3336,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 7,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D006-S0057",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 30",
+      "cita": "[D006, p. 30]",
+      "texto": "Para el guiso de servir: cebolla larga 43,7g, tomate 108,2g, \npimentón 91,6g, sal 2,4g, aceite 17g. La preparación se sirve caliente, en una bandeja grande, \nacompañada de consomé de pescado, arroz blanco y \nopcionalmente, aguacate. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+      "posicion": 3,
+      "puntaje": 3.2495,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 8,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D019-S0002",
+      "doc_id": "D019",
+      "titulo": "Arepa de huevo",
+      "localizador": "sec. Preparación, frag. 1",
+      "cita": "[D019, sec. Preparación, frag. 1]",
+      "texto": "Se fríe la masa, luego se saca, se abre, se vierte un huevo de gallina crudo y se termina de freír",
+      "posicion": 4,
+      "puntaje": -4.5838,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "Para el hogao se pica cebolla, idealmente larga o junca, y tomate [D035, sec. Descripción, frag. 1]. Sus ingredientes también incluyen ajo, semilla de comino y cilantro [D035, sec. Introducción, frag. 1]. Su preparación consiste en cocinarlos a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios [D035, sec. Descripción, frag. 1].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D035, sec. Descripción, frag. 1]",
+    "[D035, sec. Introducción, frag. 1]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D035-S0001",
+    "D021-S0065",
+    "D035-S0002",
+    "D011-S0196",
+    "D006-S0057",
+    "D019-S0002"
+  ],
+  "mapa_citas": {
+    "[D035, sec. Introducción, frag. 1]": [
+      "D035-S0001"
+    ],
+    "[D021, sec. Variedades, frag. 2]": [
+      "D021-S0065"
+    ],
+    "[D035, sec. Descripción, frag. 1]": [
+      "D035-S0002"
+    ],
+    "[D011, p. 125]": [
+      "D011-S0196"
+    ],
+    "[D006, p. 30]": [
+      "D006-S0057"
+    ],
+    "[D019, sec. Preparación, frag. 1]": [
+      "D019-S0002"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D035, sec. Descripción, frag. 1]",
+      "[D035, sec. Introducción, frag. 1]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D035, sec. Introducción, frag. 1]": [
+        "D035-S0001"
+      ],
+      "[D021, sec. Variedades, frag. 2]": [
+        "D021-S0065"
+      ],
+      "[D035, sec. Descripción, frag. 1]": [
+        "D035-S0002"
+      ],
+      "[D011, p. 125]": [
+        "D011-S0196"
+      ],
+      "[D006, p. 30]": [
+        "D006-S0057"
+      ],
+      "[D019, sec. Preparación, frag. 1]": [
+        "D019-S0002"
+      ]
+    },
+    "ids_enviados": [
+      "D035-S0001",
+      "D021-S0065",
+      "D035-S0002",
+      "D011-S0196",
+      "D006-S0057",
+      "D019-S0002"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Para el hogao se pica cebolla, idealmente larga o junca, y tomate [D035, sec. Descripción, frag. 1]. Sus ingredientes también incluyen ajo, semilla de comino y cilantro [D035, sec. Introducción, frag. 1]. Su preparación consiste en cocinarlos a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios [D035, sec. Descripción, frag. 1].",
+  "latencia_s": 13.21,
+  "llamadas_llm": 5,
+  "traza_id": "01a25960-f3e3-72ad-bfe5-e1aa1a66d166",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "hogao casero, ¿qué va en el sartén?",
+            "usar_hyde": false
+          },
+          "id": "call_6653808022033064412",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "receta hogao colombiano ingredientes preparacion sofrito sartén tomate cebolla"
+          },
+          "id": "call_7261303649294511216",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La búsqueda inicial y la posterior aportaron los ingredientes principales del hogao (tomate, cebolla larga o junca, ajo, comino, cilantro, pimentón, aceite o grasa, sal) y su método de preparación en sartén u olla mediante cocción a fuego lento (sofrito/guiso).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

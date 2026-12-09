@@ -1,0 +1,401 @@
+{
+  "consulta": "¿De qué región es la lechona y con qué se acompaña tradicionalmente en el Tolima?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta consta de dos partes diferenciadas que piden información sobre el origen geográfico y los acompañamientos tradicionales.",
+  "subconsultas": [
+    "¿De qué región es la lechona tradicional?",
+    "¿Con qué se acompaña tradicionalmente la lechona en el Tolima?"
+  ],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿De qué región es la lechona tradicional?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿De qué región es la lechona tradicional?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D020-S0001",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D020, sec. Introducción, frag. 1]",
+            "texto": "Lechona Lechona Datos generales Ingredientes Lechona, arveja, arroz, manteca de cerdo, cebolla larga. La lechona es un plato típico de la región colombiana del Tolima y el Huila , aunque su preparación se ha extendido a otros departamentos como el Valle del Cauca y Cundinamarca. Este plato fuerte está compuesto por carne de cerdo , arvejas y arroz (opcional).",
+            "posicion": 1,
+            "puntaje": 0.01639,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D001-S0439",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 166",
+            "cita": "[D001, p. 166]",
+            "texto": "Otra \nfuente importante de alimentos es el río Magdalena. La gastronomía de la región cuenta con poca influencia foránea a excepción de la \nespañola, aunque por la presencia de la Compañía de Jesús y sus haciendas ganaderas, \nlos colonos provenientes de Boyacá, Cundinamarca y los Santanderes; y los desplazados \npor la violencia política, esta gastronomía cuenta con amplia variedad. Los habitantes de la región cuentan con una predilección por el horneo, reflejada \nen su variada bizcochería y en el asado y la lechona. En estas preparaciones prima \nel sabor más que la presentación y es común el uso de hojas de plátano para servir \nlos alimentos28. Además de lechona, el caldo de pescado, viudo de pescado, caldo \nde cuchas, caldo huilense de pajarilla, envueltos, insulsos y tamales, son importantes \nalimentos horneados como achiras, mantecadas y liberales. y Zona de los Santanderes: comprende los departamentos de Santander y Norte \nde Santander. Cuenta con una amplia variedad de climas, desde el cálido valle del \nMagdalena hasta el frío de las cumbres de la Cordillera Oriental, y diversidad de \necosistemas. La gastronomía de los Santaderes está influenciada por los indígenas originarios \nde la región, por la presencia española y por los inmigrantes alemanes, árabes \ne italianos que arribaron a la zona. La influencia venezolana es evidente en la \nsimilitud de las arepas que en esta región se preparan, pero la presencia de",
+            "posicion": 2,
+            "puntaje": 0.01541,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D020-S0003",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Preparación, frag. 1",
+            "cita": "[D020, sec. Preparación, frag. 1]",
+            "texto": "La lechona varía de tamaño y peso, dependiendo del tamaño del cerdo o la piel de cerdo que se emplee, y la cantidad de carne e ingredientes utilizados en su preparación. Lo primero es limpiar el animal y extraer la carne con cuidado de no romper la piel dejando la cabeza intacta. Para darle mejor sabor a la parte externa de la lechona se le debe aplicar sal, lo que dará como resultado una mejor cocción, color y presentación del plato. La carne que se extrajo es adobada con cebolla larga picada, ajos pelados y triturados, agua, sal, pimienta y comino, también se puede agregar más carne porque a veces solo la carne del animal no es suficiente.",
+            "posicion": 3,
+            "puntaje": 0.01535,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 7
+          },
+          {
+            "chunk_id": "D020-S0007",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Historia, frag. 1",
+            "cita": "[D020, sec. Historia, frag. 1]",
+            "texto": "Su origen es español, teniendo su antecesor en el asado castellano ; allí no se hace con el relleno. Durante la conquista de América, se fue modificando, y adaptándose a la gastronomía local. La lechona ha tenido una gran acogida desde que llegó a Colombia cuando los conquistadores españoles llegaron a tierras suramericanas. Era consumida inicialmente por los ricos de esta época para festejar ocasiones importantes y vísperas navideñas como sinónimo de compañía.",
+            "posicion": 4,
+            "puntaje": 0.01481,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 18
+          },
+          {
+            "chunk_id": "D033-S0009",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Gran Tolima (Huila y Tolima), frag. 1",
+            "cita": "[D033, sec. Gran Tolima (Huila y Tolima), frag. 1]",
+            "texto": "Lechona. Tamal tolimense. Envuelto de mazorca. La gastronomía de Tolima Grande abarca los departamentos de Tolima y Huila, es rica en platos típicos como la lechona , el tamal tolimense y huilense. ​\nTambién se destacan los amasijos como las achiras , elaborados a partir de harina de Canna indica . Platos fuertes Lechona Asado huilense Atollado o guiso saperopo Fríjoles verdes con costilla Viudo de bocachico o capaz Tamal ​ de biao \"bijao\" Arepa orejiperro Mojarra frita Morcilla de choclo \"chocolo\" Envuelto Caldos y sopas Caldo de costilla Caldo de trucha Caldo de pajarilla Sopa de cuchuco de maíz añejo Sopa de sancocho de pataló Sopa de cuajada Sopa de mazorca biche Dulces, postres y bebidas Insulso María luisa Cucas Envueltos de choclo con queso o pastel de choclo Envuelto de plátano maduro o de estaca Bizcochuelo Suspiros Panderos Rosquete Mistela Bebidas Chicha Cacao (bebida a base de chocolate con adiciones como canela, clavos, nuez moscada) Guarrús Dulce de guayaba Nochebuena (preparado generalmente para época de fin de año) Coladas Jugo boxeador Candíl Bizcocho de achira Bizcocho de cuajada o de manteca Almojábana Pan de esponja Pan de yuca Pojongos Sevillana",
+            "posicion": 5,
+            "puntaje": 0.01472,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 6,
+            "rango_bm25": 11
+          },
+          {
+            "chunk_id": "D020-S0004",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Preparación, frag. 2",
+            "cita": "[D020, sec. Preparación, frag. 2]",
+            "texto": "Vale la pena agregar que la carne de las costillas no se debe separar ya que será parte fundamental de la estructura final del plato, es decir se corta con todo y huesos de las costillas, esta debe ser igualmente adobada. Una vez la carne este adobada se procede a la preparación del relleno, que consta de: arveja, manteca de cerdo , arroz y cebolla finamente picada. Todo esto se fríe en una paila (olla) agregando la carne picada y adobada. Se rellena la lechona teniendo en cuenta que se debe poner una capa de carne y hueso de costilla, seguida del relleno, previamente preparado, repitiendo este procedimiento hasta llenar completamente la piel del cerdo, se debe rellenar de esta manera para que la estructura de la lechona se mantenga. Se debe coser la lechona en punto de cruz y se lleva al horno en una parrilla con huecos. Cuando la lechona ya este en el horno se debe bañar con jugo de naranja agria o limón para que su parte externa tueste adecuadamente y quede crocante, se debe cubrir para que se cocine sin quemarse, se puede cubrir con hojas de plátano, guineo o similares, y si no se tienen de estas hojas entonces se cubre con aluminio. Plato de Lechona",
+            "posicion": 6,
+            "puntaje": 0.01449,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 12,
+            "rango_bm25": 5
+          }
+        ]
+      },
+      "segundos": 0.03
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Con qué se acompaña tradicionalmente la lechona en el Tolima?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Con qué se acompaña tradicionalmente la lechona en el Tolima?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D020-S0001",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D020, sec. Introducción, frag. 1]",
+            "texto": "Lechona Lechona Datos generales Ingredientes Lechona, arveja, arroz, manteca de cerdo, cebolla larga. La lechona es un plato típico de la región colombiana del Tolima y el Huila , aunque su preparación se ha extendido a otros departamentos como el Valle del Cauca y Cundinamarca. Este plato fuerte está compuesto por carne de cerdo , arvejas y arroz (opcional).",
+            "posicion": 1,
+            "puntaje": 0.01639,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D020-S0008",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Historia, frag. 2",
+            "cita": "[D020, sec. Historia, frag. 2]",
+            "texto": "Con el paso del tiempo este plato fue adoptado por muchos hogares Colombianos, lo que le dio sutiles diferencias en la preparación y la manera en que se acompaña el plato final, haciéndolo parte de las comidas típicas del país. Una de esas diferencias es que en algunos lugares lleva arroz y en su mayoría carne pulpa y en otros lleva más arveja y además, de la carne, lleva huesos de cerdo. En 2004 la Alcaldía del municipio de Espinal , Tolima mediante resolución del 29 de junio declaró ese día como el Nacional de la Lechona. ​",
+            "posicion": 2,
+            "puntaje": 0.01598,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 3,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D033-S0009",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Gran Tolima (Huila y Tolima), frag. 1",
+            "cita": "[D033, sec. Gran Tolima (Huila y Tolima), frag. 1]",
+            "texto": "Lechona. Tamal tolimense. Envuelto de mazorca. La gastronomía de Tolima Grande abarca los departamentos de Tolima y Huila, es rica en platos típicos como la lechona , el tamal tolimense y huilense. ​\nTambién se destacan los amasijos como las achiras , elaborados a partir de harina de Canna indica . Platos fuertes Lechona Asado huilense Atollado o guiso saperopo Fríjoles verdes con costilla Viudo de bocachico o capaz Tamal ​ de biao \"bijao\" Arepa orejiperro Mojarra frita Morcilla de choclo \"chocolo\" Envuelto Caldos y sopas Caldo de costilla Caldo de trucha Caldo de pajarilla Sopa de cuchuco de maíz añejo Sopa de sancocho de pataló Sopa de cuajada Sopa de mazorca biche Dulces, postres y bebidas Insulso María luisa Cucas Envueltos de choclo con queso o pastel de choclo Envuelto de plátano maduro o de estaca Bizcochuelo Suspiros Panderos Rosquete Mistela Bebidas Chicha Cacao (bebida a base de chocolate con adiciones como canela, clavos, nuez moscada) Guarrús Dulce de guayaba Nochebuena (preparado generalmente para época de fin de año) Coladas Jugo boxeador Candíl Bizcocho de achira Bizcocho de cuajada o de manteca Almojábana Pan de esponja Pan de yuca Pojongos Sevillana",
+            "posicion": 3,
+            "puntaje": 0.01593,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 4
+          },
+          {
+            "chunk_id": "D021-S0068",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 5",
+            "cita": "[D021, sec. Variedades, frag. 5]",
+            "texto": "Tamal tolimense. Tolimense : típico del Tolima Grande , compuesto por masa de maíz, arroz y arvejas, relleno de huevo cocido, zanahoria, tocino, carne de cerdo y pollo, sazonado ligeramente con sal y pimienta; todo lo cual se cocina envuelto en una hoja de plátano, generalmente se sirve acompañado de arepa , bizcochos, almojábanas , pan y chocolate . También se sirve con lechona, combinación conocida como «copete» (tamal, lechona encima y cuero tostado). ​ También se prepara con maíz molido y cocido relleno de costilla y carne de cerdo, tocino, papas, arvejas, cebolla y ajo, envuelto en hoja de plátano o achira. ​ El tamal es una de las insignias gastronómicas del Tolima, especialmente durante las festividades de San Juan y San Pedro. ​ Vallunos : en la zona andina del Valle del Cauca se caracteriza por el gran tamaño de las presas de pollo o cerdo y se acompaña con arepa. ​ Sobresale la variedad denominada \"El resplandor\" del municipio de Jamundí , rellena de un guiso denominado gigote . ​ Otros ingredientes utilizados en distintas variedades son la tortuga de río, el pescado de mar del área de Buenaventura (mero, sierra, sábalo, róbalo), la leche de coco y la masa de plátano. Tamal de piangua : propio de las comunidades afrodescendientes del Pacífico colombiano , a base de masa de plátano y piangua, molusco que habita en los manglares de la región. ​",
+            "posicion": 4,
+            "puntaje": 0.01572,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 3
+          },
+          {
+            "chunk_id": "D020-S0007",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Historia, frag. 1",
+            "cita": "[D020, sec. Historia, frag. 1]",
+            "texto": "Su origen es español, teniendo su antecesor en el asado castellano ; allí no se hace con el relleno. Durante la conquista de América, se fue modificando, y adaptándose a la gastronomía local. La lechona ha tenido una gran acogida desde que llegó a Colombia cuando los conquistadores españoles llegaron a tierras suramericanas. Era consumida inicialmente por los ricos de esta época para festejar ocasiones importantes y vísperas navideñas como sinónimo de compañía.",
+            "posicion": 5,
+            "puntaje": 0.01423,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 5,
+            "rango_bm25": 20
+          },
+          {
+            "chunk_id": "D020-S0002",
+            "doc_id": "D020",
+            "titulo": "Lechona",
+            "localizador": "sec. Introducción, frag. 2",
+            "cita": "[D020, sec. Introducción, frag. 2]",
+            "texto": "Es servido con arepas de maíz blanco y en la región del Tolima con una variedad de natilla que localmente se conoce como \"insulso\".",
+            "posicion": 6,
+            "puntaje": 0.01398,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 10,
+            "rango_bm25": 14
+          }
+        ]
+      },
+      "segundos": 0.03
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D020-S0001",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D020, sec. Introducción, frag. 1]",
+      "texto": "Lechona Lechona Datos generales Ingredientes Lechona, arveja, arroz, manteca de cerdo, cebolla larga. La lechona es un plato típico de la región colombiana del Tolima y el Huila , aunque su preparación se ha extendido a otros departamentos como el Valle del Cauca y Cundinamarca. Este plato fuerte está compuesto por carne de cerdo , arvejas y arroz (opcional).",
+      "posicion": 1,
+      "puntaje": 0.01639,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D001-S0439",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 166",
+      "cita": "[D001, p. 166]",
+      "texto": "Otra \nfuente importante de alimentos es el río Magdalena. La gastronomía de la región cuenta con poca influencia foránea a excepción de la \nespañola, aunque por la presencia de la Compañía de Jesús y sus haciendas ganaderas, \nlos colonos provenientes de Boyacá, Cundinamarca y los Santanderes; y los desplazados \npor la violencia política, esta gastronomía cuenta con amplia variedad. Los habitantes de la región cuentan con una predilección por el horneo, reflejada \nen su variada bizcochería y en el asado y la lechona. En estas preparaciones prima \nel sabor más que la presentación y es común el uso de hojas de plátano para servir \nlos alimentos28. Además de lechona, el caldo de pescado, viudo de pescado, caldo \nde cuchas, caldo huilense de pajarilla, envueltos, insulsos y tamales, son importantes \nalimentos horneados como achiras, mantecadas y liberales. y Zona de los Santanderes: comprende los departamentos de Santander y Norte \nde Santander. Cuenta con una amplia variedad de climas, desde el cálido valle del \nMagdalena hasta el frío de las cumbres de la Cordillera Oriental, y diversidad de \necosistemas. La gastronomía de los Santaderes está influenciada por los indígenas originarios \nde la región, por la presencia española y por los inmigrantes alemanes, árabes \ne italianos que arribaron a la zona. La influencia venezolana es evidente en la \nsimilitud de las arepas que en esta región se preparan, pero la presencia de",
+      "posicion": 2,
+      "puntaje": 0.01541,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 7,
+      "rango_bm25": 2,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D020-S0008",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Historia, frag. 2",
+      "cita": "[D020, sec. Historia, frag. 2]",
+      "texto": "Con el paso del tiempo este plato fue adoptado por muchos hogares Colombianos, lo que le dio sutiles diferencias en la preparación y la manera en que se acompaña el plato final, haciéndolo parte de las comidas típicas del país. Una de esas diferencias es que en algunos lugares lleva arroz y en su mayoría carne pulpa y en otros lleva más arveja y además, de la carne, lleva huesos de cerdo. En 2004 la Alcaldía del municipio de Espinal , Tolima mediante resolución del 29 de junio declaró ese día como el Nacional de la Lechona. ​",
+      "posicion": 2,
+      "puntaje": 0.01598,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 3,
+      "rango_bm25": 2,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D020-S0003",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Preparación, frag. 1",
+      "cita": "[D020, sec. Preparación, frag. 1]",
+      "texto": "La lechona varía de tamaño y peso, dependiendo del tamaño del cerdo o la piel de cerdo que se emplee, y la cantidad de carne e ingredientes utilizados en su preparación. Lo primero es limpiar el animal y extraer la carne con cuidado de no romper la piel dejando la cabeza intacta. Para darle mejor sabor a la parte externa de la lechona se le debe aplicar sal, lo que dará como resultado una mejor cocción, color y presentación del plato. La carne que se extrajo es adobada con cebolla larga picada, ajos pelados y triturados, agua, sal, pimienta y comino, también se puede agregar más carne porque a veces solo la carne del animal no es suficiente.",
+      "posicion": 3,
+      "puntaje": 0.01535,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": 7,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D033-S0009",
+      "doc_id": "D033",
+      "titulo": "Gastronomía de Colombia",
+      "localizador": "sec. Gran Tolima (Huila y Tolima), frag. 1",
+      "cita": "[D033, sec. Gran Tolima (Huila y Tolima), frag. 1]",
+      "texto": "Lechona. Tamal tolimense. Envuelto de mazorca. La gastronomía de Tolima Grande abarca los departamentos de Tolima y Huila, es rica en platos típicos como la lechona , el tamal tolimense y huilense. ​\nTambién se destacan los amasijos como las achiras , elaborados a partir de harina de Canna indica . Platos fuertes Lechona Asado huilense Atollado o guiso saperopo Fríjoles verdes con costilla Viudo de bocachico o capaz Tamal ​ de biao \"bijao\" Arepa orejiperro Mojarra frita Morcilla de choclo \"chocolo\" Envuelto Caldos y sopas Caldo de costilla Caldo de trucha Caldo de pajarilla Sopa de cuchuco de maíz añejo Sopa de sancocho de pataló Sopa de cuajada Sopa de mazorca biche Dulces, postres y bebidas Insulso María luisa Cucas Envueltos de choclo con queso o pastel de choclo Envuelto de plátano maduro o de estaca Bizcochuelo Suspiros Panderos Rosquete Mistela Bebidas Chicha Cacao (bebida a base de chocolate con adiciones como canela, clavos, nuez moscada) Guarrús Dulce de guayaba Nochebuena (preparado generalmente para época de fin de año) Coladas Jugo boxeador Candíl Bizcocho de achira Bizcocho de cuajada o de manteca Almojábana Pan de esponja Pan de yuca Pojongos Sevillana",
+      "posicion": 3,
+      "puntaje": 0.01593,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 4,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D020-S0007",
+      "doc_id": "D020",
+      "titulo": "Lechona",
+      "localizador": "sec. Historia, frag. 1",
+      "cita": "[D020, sec. Historia, frag. 1]",
+      "texto": "Su origen es español, teniendo su antecesor en el asado castellano ; allí no se hace con el relleno. Durante la conquista de América, se fue modificando, y adaptándose a la gastronomía local. La lechona ha tenido una gran acogida desde que llegó a Colombia cuando los conquistadores españoles llegaron a tierras suramericanas. Era consumida inicialmente por los ricos de esta época para festejar ocasiones importantes y vísperas navideñas como sinónimo de compañía.",
+      "posicion": 4,
+      "puntaje": 0.01481,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 18,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "parcial",
+  "respuesta": "La lechona es un plato típico de la región colombiana del Tolima y el Huila [D020, sec. Introducción, frag. 1].\nSin evidencia suficiente: con qué se acompaña tradicionalmente en el Tolima",
+  "partes_sin_evidencia": [
+    "con qué se acompaña tradicionalmente en el Tolima"
+  ],
+  "citas_usadas": [
+    "[D020, sec. Introducción, frag. 1]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D020-S0001",
+    "D001-S0439",
+    "D020-S0008",
+    "D020-S0003",
+    "D033-S0009",
+    "D020-S0007"
+  ],
+  "mapa_citas": {
+    "[D020, sec. Introducción, frag. 1]": [
+      "D020-S0001"
+    ],
+    "[D001, p. 166]": [
+      "D001-S0439"
+    ],
+    "[D020, sec. Historia, frag. 2]": [
+      "D020-S0008"
+    ],
+    "[D020, sec. Preparación, frag. 1]": [
+      "D020-S0003"
+    ],
+    "[D033, sec. Gran Tolima (Huila y Tolima), frag. 1]": [
+      "D033-S0009"
+    ],
+    "[D020, sec. Historia, frag. 1]": [
+      "D020-S0007"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D020, sec. Introducción, frag. 1]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D020, sec. Introducción, frag. 1]": [
+        "D020-S0001"
+      ],
+      "[D001, p. 166]": [
+        "D001-S0439"
+      ],
+      "[D020, sec. Historia, frag. 2]": [
+        "D020-S0008"
+      ],
+      "[D020, sec. Preparación, frag. 1]": [
+        "D020-S0003"
+      ],
+      "[D033, sec. Gran Tolima (Huila y Tolima), frag. 1]": [
+        "D033-S0009"
+      ],
+      "[D020, sec. Historia, frag. 1]": [
+        "D020-S0007"
+      ]
+    },
+    "ids_enviados": [
+      "D020-S0001",
+      "D001-S0439",
+      "D020-S0008",
+      "D020-S0003",
+      "D033-S0009",
+      "D020-S0007"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "La lechona es un plato típico de la región colombiana del Tolima y el Huila [D020, sec. Introducción, frag. 1].",
+  "latencia_s": 4.91,
+  "llamadas_llm": 4,
+  "traza_id": "01a25962-2f71-7cee-bfcf-afbebd8c82d2",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿De qué región es la lechona tradicional?",
+            "usar_hyde": false
+          },
+          "id": "call_6326032737708279477",
+          "type": "tool_call"
+        },
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Con qué se acompaña tradicionalmente la lechona en el Tolima?"
+          },
+          "id": "call_6326032737708277988",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA INCOMPLETA: La primera búsqueda identifica claramente que la lechona es un plato típico de la región del Tolima y el Huila (Tolima Grande). La segunda búsqueda proporciona información sobre acompañamientos como la arepa de maíz blanco, el insulso (variedad de natilla) y la combinación con tamal tolimense (\"copete\"), pero falta verificar si existe algún otro acompañamiento tradicional específico adicional en el Tolima según el corpus.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

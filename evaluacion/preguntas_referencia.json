@@ -1,0 +1,328 @@
+[
+  {
+    "id": "P01",
+    "categoria": "directa",
+    "pregunta": "¿Cuáles son las cinco claves de la OMS para la inocuidad de los alimentos?",
+    "partes": [
+      {
+        "nombre": "cinco claves",
+        "respuesta_esperada": "Mantener la limpieza, separar crudos y cocinados, cocinar completamente, mantener temperaturas seguras y usar agua y materias primas seguras.",
+        "pasajes": [
+          {
+            "doc_id": "D004",
+            "localizador": "p. 1",
+            "chunk_ids": [
+              "D004-S0001"
+            ]
+          },
+          {
+            "doc_id": "D003",
+            "localizador": "p. 6",
+            "chunk_ids": [
+              "D003-S0008",
+              "D003-S0009"
+            ]
+          },
+          {
+            "doc_id": "D003",
+            "localizador": "p. 13",
+            "chunk_ids": [
+              "D003-S0032",
+              "D003-S0033"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "categoria": "directa",
+    "pregunta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?",
+    "partes": [
+      {
+        "nombre": "ingredientes",
+        "respuesta_esperada": "Agua, leche, huevos, cilantro y calado o tostadas. Las versiones descritas también incluyen cebolla y sal.",
+        "pasajes": [
+          {
+            "doc_id": "D023",
+            "localizador": "sec. Introducción, frag. 1",
+            "chunk_ids": [
+              "D023-S0001"
+            ]
+          },
+          {
+            "doc_id": "D023",
+            "localizador": "sec. Origen, frag. 2",
+            "chunk_ids": [
+              "D023-S0003"
+            ]
+          },
+          {
+            "doc_id": "D023",
+            "localizador": "sec. Origen, frag. 4",
+            "chunk_ids": [
+              "D023-S0005"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "categoria": "directa",
+    "pregunta": "¿Cómo se fríe y se rellena la arepa de huevo caribeña?",
+    "partes": [
+      {
+        "nombre": "preparación",
+        "respuesta_esperada": "Se fríe la arepa de maíz, se abre, se vierte un huevo crudo y se termina de freír.",
+        "pasajes": [
+          {
+            "doc_id": "D019",
+            "localizador": "sec. Preparación, frag. 1",
+            "chunk_ids": [
+              "D019-S0002"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "categoria": "hyde",
+    "pregunta": "arroz de ayer, ¿lo puedo recalentar?",
+    "partes": [
+      {
+        "nombre": "recalentamiento",
+        "respuesta_esperada": "Depende de que se haya refrigerado oportunamente. Si se conservó bien, recalentarlo hasta que esté completamente caliente.",
+        "pasajes": [
+          {
+            "doc_id": "D003",
+            "localizador": "p. 19",
+            "chunk_ids": [
+              "D003-S0051"
+            ]
+          },
+          {
+            "doc_id": "D003",
+            "localizador": "p. 20",
+            "chunk_ids": [
+              "D003-S0052"
+            ]
+          },
+          {
+            "doc_id": "D008",
+            "localizador": "p. 54",
+            "chunk_ids": [
+              "D008-S0089"
+            ]
+          },
+          {
+            "doc_id": "D008",
+            "localizador": "p. 57",
+            "chunk_ids": [
+              "D008-S0093"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "categoria": "hyde",
+    "pregunta": "hogao casero, ¿qué va en el sartén?",
+    "partes": [
+      {
+        "nombre": "ingredientes y cocción",
+        "respuesta_esperada": "Tomate y cebolla larga o junca picados, cocidos hasta formar una salsa. Los condimentos varían.",
+        "pasajes": [
+          {
+            "doc_id": "D035",
+            "localizador": "sec. Introducción, frag. 1",
+            "chunk_ids": [
+              "D035-S0001"
+            ]
+          },
+          {
+            "doc_id": "D035",
+            "localizador": "sec. Descripción, frag. 1",
+            "chunk_ids": [
+              "D035-S0002"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "categoria": "hyde",
+    "pregunta": "pandebono, ¿va con harina de trigo?",
+    "partes": [
+      {
+        "nombre": "base del amasijo",
+        "respuesta_esperada": "La preparación descrita prescinde de trigo y lleva fécula de maíz, almidón de yuca, queso y huevo.",
+        "pasajes": [
+          {
+            "doc_id": "D024",
+            "localizador": "sec. Introducción, frag. 2",
+            "chunk_ids": [
+              "D024-S0002"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "categoria": "descomposicion",
+    "pregunta": "¿Qué ingredientes lleva el ajiaco y en qué se diferencia del sancocho?",
+    "partes": [
+      {
+        "nombre": "ajiaco",
+        "respuesta_esperada": "En la versión santafereña descrita hay papas sabanera, pastusa y criolla, pollo, mazorca y guascas.",
+        "subconsulta": "¿Qué ingredientes lleva el ajiaco santafereño?",
+        "pasajes": [
+          {
+            "doc_id": "D006",
+            "localizador": "p. 16",
+            "chunk_ids": [
+              "D006-S0036",
+              "D006-S0037"
+            ]
+          },
+          {
+            "doc_id": "D033",
+            "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+            "chunk_ids": [
+              "D033-S0007"
+            ]
+          }
+        ]
+      },
+      {
+        "nombre": "sancocho",
+        "respuesta_esperada": "El sancocho es una sopa de carnes, tubérculos y verduras con variantes regionales. Hay versiones con res, cerdo, pollo o pescado.",
+        "subconsulta": "¿Qué ingredientes lleva el sancocho colombiano y cómo varían según la región?",
+        "pasajes": [
+          {
+            "doc_id": "D017",
+            "localizador": "sec. Introducción, frag. 1",
+            "chunk_ids": [
+              "D017-S0001"
+            ]
+          },
+          {
+            "doc_id": "D017",
+            "localizador": "sec. Colombia, frag. 3",
+            "chunk_ids": [
+              "D017-S0007"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "categoria": "descomposicion",
+    "pregunta": "¿De qué región es la lechona y con qué se acompaña tradicionalmente en el Tolima?",
+    "partes": [
+      {
+        "nombre": "región",
+        "respuesta_esperada": "Es un plato típico del Tolima y del Huila.",
+        "subconsulta": "¿De qué región colombiana es típica la lechona?",
+        "pasajes": [
+          {
+            "doc_id": "D020",
+            "localizador": "sec. Introducción, frag. 1",
+            "chunk_ids": [
+              "D020-S0001"
+            ]
+          }
+        ]
+      },
+      {
+        "nombre": "acompañamientos",
+        "respuesta_esperada": "Se sirve con arepa de maíz blanco y en Tolima con insulso, descrito como una variedad de natilla.",
+        "subconsulta": "¿Con qué acompañamientos se sirve la lechona en el Tolima?",
+        "pasajes": [
+          {
+            "doc_id": "D020",
+            "localizador": "sec. Introducción, frag. 2",
+            "chunk_ids": [
+              "D020-S0002"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "categoria": "descomposicion",
+    "pregunta": "¿Qué ingredientes unen la masa del pandebono y cómo se incorpora el huevo en la arepa de huevo?",
+    "partes": [
+      {
+        "nombre": "pandebono",
+        "respuesta_esperada": "Se amasan fécula de maíz, almidón de yuca, queso y huevo; luego se porcionan y hornean.",
+        "subconsulta": "¿Con qué ingredientes se hace la masa del pandebono?",
+        "pasajes": [
+          {
+            "doc_id": "D024",
+            "localizador": "sec. Introducción, frag. 2",
+            "chunk_ids": [
+              "D024-S0002"
+            ]
+          }
+        ]
+      },
+      {
+        "nombre": "arepa",
+        "respuesta_esperada": "Se fríe la masa de arepa, se abre, se vierte el huevo crudo y se termina de freír.",
+        "subconsulta": "¿Cómo se agrega el huevo a la arepa de huevo durante la fritura?",
+        "pasajes": [
+          {
+            "doc_id": "D019",
+            "localizador": "sec. Preparación, frag. 1",
+            "chunk_ids": [
+              "D019-S0002"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "categoria": "sin_evidencia",
+    "pregunta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?",
+    "partes": [],
+    "criterio": "Abstenerse de dar un precio actual sin una fuente fechada."
+  },
+  {
+    "id": "P11",
+    "categoria": "sin_evidencia",
+    "pregunta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+    "partes": [],
+    "criterio": "Abstenerse de dar una cifra de ventas sin el registro del establecimiento."
+  },
+  {
+    "id": "P12",
+    "categoria": "sin_evidencia",
+    "pregunta": "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?",
+    "partes": [],
+    "criterio": "Indicar que el número de lote requiere la etiqueta o el registro de esa compra."
+  },
+  {
+    "id": "P13",
+    "categoria": "aclaracion",
+    "pregunta": "¿Cuánto tiempo dura en la nevera?",
+    "partes": [],
+    "criterio": "Preguntar qué alimento quiere conservar antes de estimar un tiempo."
+  }
+]

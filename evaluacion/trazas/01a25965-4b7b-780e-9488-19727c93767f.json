@@ -1,0 +1,23 @@
+{
+  "consulta": "¿Cuánto tiempo dura en la nevera?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "aclaracion",
+  "motivo_ruta": "Falta un dato imprescindible para responder, ya que la pregunta no especifica a qué alimento o receta se refiere.",
+  "subconsultas": [],
+  "llamadas": 0,
+  "pendientes_ruta": [
+    "¿Cuánto tiempo dura en la nevera?"
+  ],
+  "resultados_herramientas": [],
+  "motivo_terminacion": "falta un dato imprescindible",
+  "tipo_respuesta": "aclaracion",
+  "respuesta": "¿De qué alimento o preparación específica deseas saber el tiempo de duración en la nevera?",
+  "latencia_s": 0.75,
+  "llamadas_llm": 1,
+  "traza_id": "01a25965-4b7b-780e-9488-19727c93767f",
+  "decisiones_react": [],
+  "agentes": [
+    "agente_enrutador"
+  ]
+}

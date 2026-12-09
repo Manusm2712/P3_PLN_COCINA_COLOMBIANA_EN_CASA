@@ -1,0 +1,388 @@
+{
+  "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "hyde",
+  "motivo_ruta": "La pregunta es breve y coloquial, pidiendo inferir la intención sobre si es seguro y cómo recalentar arroz cocinado previamente.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "usar_hyde": true
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+        "texto_hyde": "¡Claro que sí, mijo! El arroz del día anterior es un tesoro en nuestra cocina tradicional y se puede recalentar sin problema para consentir a la familia con una rica preparación. Lo importante es que lo guardes bien tapado en la nevera desde el mismo momento en que se enfrió y que, al momento de usarlo, le agregues un chorrito de agua o un toque de mantequilla para que recupere su humedad original. Puedes llevarlo a la sartén a fuego medio, revolviendo con paciencia hasta que tome calor parejo, o darle unos minuticos en el microondas bien cubierto. Así evitas que te quede reseco y te queda listo para acompañar un buen guiso o, mejor aún, para transformarlo en un delicioso arroz calentado con su hogao bien sazonado.",
+        "items": [
+          {
+            "chunk_id": "D002-S0110",
+            "doc_id": "D002",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Manual para facilitadores",
+            "localizador": "p. 47",
+            "cita": "[D002, p. 47]",
+            "texto": "32 322\n2\n47\nPara resaltar el sabor de sus ensaladas, aprenda \na preparar una rica y saludable vinagreta: \nLa clave está en agregar los ingredientes e ir probando hasta encontrar el punto que se \najusta a su paladar. Ingredientes básicos: dos (2) cucharadas de zumo de limón o vinagre, seis (6) \ncucharadas de aceite vegetal, una pizca de sal y una de pimenta. Preparación: en un recipiente mezcle el zumo de limón o vinagre, la pimienta y la sal. Luego añada el aceite y bata hasta que espese y la mezcla quede homogénea. Agréguele otros ingredientes a su gusto. Pruebe con mostaza, ajo, perejil, tomate, \npepinillos, cebolla, pimentón o cilantro, todos finamente picados. La vinagreta puede \nser refrigerada por varios días. Utilice vinagre de sidra, de jerez o balsámico si cuenta \ncon él.",
+            "posicion": 1,
+            "puntaje": -4.1381,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          },
+          {
+            "chunk_id": "D006-S0050",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 26",
+            "cita": "[D006, p. 26]",
+            "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+            "posicion": 2,
+            "puntaje": -4.1491,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D003-S0051",
+            "doc_id": "D003",
+            "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+            "localizador": "p. 19",
+            "cita": "[D003, p. 19]",
+            "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+            "posicion": 3,
+            "puntaje": -4.5302,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D017-S0018",
+            "doc_id": "D017",
+            "titulo": "Sancocho",
+            "localizador": "sec. Puerto Rico, frag. 2",
+            "cita": "[D017, sec. Puerto Rico, frag. 2]",
+            "texto": "Suele acompañarse con un poco de arroz blanco. En principio se preparaba con los ingredientes que sobraban o estaban a disposición para alimentar a muchas personas.",
+            "posicion": 4,
+            "puntaje": -4.7817,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 17
+          },
+          {
+            "chunk_id": "D008-S0089",
+            "doc_id": "D008",
+            "titulo": "Manual las 5 claves para mantener los alimentos seguros",
+            "localizador": "p. 54",
+            "cita": "[D008, p. 54]",
+            "texto": "Por \nello, es sumamente importante \nque se cocine perfectamente bien \ntodas las partes de este tipo de \nalimentos. • En el caso de sopas, recados y \nguisos, lleve a punto de hervor \nlos alimentos y que se mantenga \nhirviendo durante cinco minu-\ntos. • En el caso del huevo, cocinar \nhasta que tanto la clara como \nla yema estén bien cocidas. • Recaliente la comida cocinada \nhasta que esté bien caliente o \nhirviendo, por lo menos durante \n5 minutos. Ir a actividad no.",
+            "posicion": 5,
+            "puntaje": -4.8046,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D006-S0053",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+            "posicion": 6,
+            "puntaje": -4.8432,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          }
+        ]
+      },
+      "segundos": 3.98
+    },
+    {
+      "n": 2,
+      "herramienta": "consultar_conservacion",
+      "argumentos": {
+        "alimento": "arroz cocido"
+      },
+      "resultado": {
+        "tipo": "conservacion",
+        "items": [
+          {
+            "chunk_id": "FK-178",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 178",
+            "cita": "[FoodKeeper, ID 178]",
+            "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+            "puntaje": 1.0,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-23",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 23",
+            "cita": "[FoodKeeper, ID 23]",
+            "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          },
+          {
+            "chunk_id": "FK-83",
+            "doc_id": "FoodKeeper",
+            "localizador": "ID 83",
+            "cita": "[FoodKeeper, ID 83]",
+            "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+            "puntaje": 0.5,
+            "tipo_puntaje": "coincidencia de términos"
+          }
+        ]
+      },
+      "segundos": 0.01
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D002-S0110",
+      "doc_id": "D002",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Manual para facilitadores",
+      "localizador": "p. 47",
+      "cita": "[D002, p. 47]",
+      "texto": "32 322\n2\n47\nPara resaltar el sabor de sus ensaladas, aprenda \na preparar una rica y saludable vinagreta: \nLa clave está en agregar los ingredientes e ir probando hasta encontrar el punto que se \najusta a su paladar. Ingredientes básicos: dos (2) cucharadas de zumo de limón o vinagre, seis (6) \ncucharadas de aceite vegetal, una pizca de sal y una de pimenta. Preparación: en un recipiente mezcle el zumo de limón o vinagre, la pimienta y la sal. Luego añada el aceite y bata hasta que espese y la mezcla quede homogénea. Agréguele otros ingredientes a su gusto. Pruebe con mostaza, ajo, perejil, tomate, \npepinillos, cebolla, pimentón o cilantro, todos finamente picados. La vinagreta puede \nser refrigerada por varios días. Utilice vinagre de sidra, de jerez o balsámico si cuenta \ncon él.",
+      "posicion": 1,
+      "puntaje": -4.1381,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 18,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D006-S0050",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 26",
+      "cita": "[D006, p. 26]",
+      "texto": "Cocinar la arveja y el arroz \npor separado, y una vez cocidos, mezclar para formar un guiso. Rellenar el cuero de cerdo con una parte de carne adobada, y \nencima una parte de guiso. Repetir este procedimiento, hasta \nacumular cuatro capas de carne y cuatro capas de guiso, y \ncoser con aguja e hilo en la parte superior. Girar el lechón \nrelleno y colocar sobre una vasija para facilitar el escape de \nagua. Agregar sobre el cuero el zumo de naranja agria antes \nde hornear; también se pueden agregar gotas de agua fría para \nque tueste mejor. Hornear durante 8 horas a calor máximo, y \ndurante 2 horas a calor medio, preferiblemente utilizando horno \nde barro y ladrillo; si se usa horno eléctrico, hornear a 400°C, por \n3 horas y a 200°C por 2 horas. Porcionar y servir.",
+      "posicion": 2,
+      "puntaje": -4.1491,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D003-S0051",
+      "doc_id": "D003",
+      "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+      "localizador": "p. 19",
+      "cita": "[D003, p. 19]",
+      "texto": "A temperaturas \nmás bajas se precisa más tiempo de cocción. Recaliente los alimentos cocinados hasta que estén \ncompletamente calientes.",
+      "posicion": 3,
+      "puntaje": -4.5302,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 5,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D017-S0018",
+      "doc_id": "D017",
+      "titulo": "Sancocho",
+      "localizador": "sec. Puerto Rico, frag. 2",
+      "cita": "[D017, sec. Puerto Rico, frag. 2]",
+      "texto": "Suele acompañarse con un poco de arroz blanco. En principio se preparaba con los ingredientes que sobraban o estaban a disposición para alimentar a muchas personas.",
+      "posicion": 4,
+      "puntaje": -4.7817,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 17,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D008-S0089",
+      "doc_id": "D008",
+      "titulo": "Manual las 5 claves para mantener los alimentos seguros",
+      "localizador": "p. 54",
+      "cita": "[D008, p. 54]",
+      "texto": "Por \nello, es sumamente importante \nque se cocine perfectamente bien \ntodas las partes de este tipo de \nalimentos. • En el caso de sopas, recados y \nguisos, lleve a punto de hervor \nlos alimentos y que se mantenga \nhirviendo durante cinco minu-\ntos. • En el caso del huevo, cocinar \nhasta que tanto la clara como \nla yema estén bien cocidas. • Recaliente la comida cocinada \nhasta que esté bien caliente o \nhirviendo, por lo menos durante \n5 minutos. Ir a actividad no.",
+      "posicion": 5,
+      "puntaje": -4.8046,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D006-S0053",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 28",
+      "cita": "[D006, p. 28]",
+      "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+      "posicion": 6,
+      "puntaje": -4.8432,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 10,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [
+    {
+      "chunk_id": "FK-178",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 178",
+      "cita": "[FoodKeeper, ID 178]",
+      "texto": "Arroz cocido. Nevera: 4–6 días; Congelador: 6 meses",
+      "puntaje": 1.0,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-23",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 23",
+      "cita": "[FoodKeeper, ID 23]",
+      "texto": "Huevos Duros hervidos cocidos. Nevera: 1 semanas",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    },
+    {
+      "chunk_id": "FK-83",
+      "doc_id": "FoodKeeper",
+      "localizador": "ID 83",
+      "cita": "[FoodKeeper, ID 83]",
+      "texto": "Jamón Cocido, con hueso, entero. Nevera (desde la fecha de compra): 1 semanas; Congelador (desde la fecha de compra): 1–2 meses",
+      "puntaje": 0.5,
+      "tipo_puntaje": "coincidencia de términos"
+    }
+  ],
+  "tipo_respuesta": "completa",
+  "respuesta": "Sí, puede recalentar la comida cocinada hasta que esté bien caliente o hirviendo, por lo menos durante 5 minutos [D008, p. 54]. Además, el arroz cocido se puede conservar en la nevera de 4 a 6 días [FoodKeeper, ID 178].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D008, p. 54]",
+    "[FoodKeeper, ID 178]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D002-S0110",
+    "D006-S0050",
+    "D003-S0051",
+    "D017-S0018",
+    "D008-S0089",
+    "D006-S0053",
+    "FK-178",
+    "FK-23",
+    "FK-83"
+  ],
+  "mapa_citas": {
+    "[D002, p. 47]": [
+      "D002-S0110"
+    ],
+    "[D006, p. 26]": [
+      "D006-S0050"
+    ],
+    "[D003, p. 19]": [
+      "D003-S0051"
+    ],
+    "[D017, sec. Puerto Rico, frag. 2]": [
+      "D017-S0018"
+    ],
+    "[D008, p. 54]": [
+      "D008-S0089"
+    ],
+    "[D006, p. 28]": [
+      "D006-S0053"
+    ],
+    "[FoodKeeper, ID 178]": [
+      "FK-178"
+    ],
+    "[FoodKeeper, ID 23]": [
+      "FK-23"
+    ],
+    "[FoodKeeper, ID 83]": [
+      "FK-83"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D008, p. 54]",
+      "[FoodKeeper, ID 178]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D002, p. 47]": [
+        "D002-S0110"
+      ],
+      "[D006, p. 26]": [
+        "D006-S0050"
+      ],
+      "[D003, p. 19]": [
+        "D003-S0051"
+      ],
+      "[D017, sec. Puerto Rico, frag. 2]": [
+        "D017-S0018"
+      ],
+      "[D008, p. 54]": [
+        "D008-S0089"
+      ],
+      "[D006, p. 28]": [
+        "D006-S0053"
+      ],
+      "[FoodKeeper, ID 178]": [
+        "FK-178"
+      ],
+      "[FoodKeeper, ID 23]": [
+        "FK-23"
+      ],
+      "[FoodKeeper, ID 83]": [
+        "FK-83"
+      ]
+    },
+    "ids_enviados": [
+      "D002-S0110",
+      "D006-S0050",
+      "D003-S0051",
+      "D017-S0018",
+      "D008-S0089",
+      "D006-S0053",
+      "FK-178",
+      "FK-23",
+      "FK-83"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Sí, puede recalentar la comida cocinada hasta que esté bien caliente o hirviendo, por lo menos durante 5 minutos [D008, p. 54]. Además, el arroz cocido se puede conservar en la nevera de 4 a 6 días [FoodKeeper, ID 178].",
+  "latencia_s": 9.06,
+  "llamadas_llm": 6,
+  "traza_id": "01a25960-8b09-7dab-b257-af65f0b7c16d",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "arroz de ayer, ¿lo puedo recalentar?",
+            "usar_hyde": true
+          },
+          "id": "call_7993369955641340049",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "consultar_conservacion",
+          "args": {
+            "alimento": "arroz cocido"
+          },
+          "id": "call_15285522945798527488",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: El fragmento de inocuidad indica que los alimentos cocinados se pueden recalentar siempre que alcancen una temperatura completamente caliente o hirviendo (por lo menos 5 minutos, según buenas prácticas de manipulación), y el registro FoodKeeper confirma que el arroz cocido se conserva de 4 a 6 días en la nevera, por lo que el \"arroz de ayer\" almacenado adecuadamente es seguro para recalentar.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

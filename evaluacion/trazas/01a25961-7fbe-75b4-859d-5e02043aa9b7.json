@@ -1,0 +1,385 @@
+{
+  "consulta": "¿Qué ingredientes lleva el ajiaco y en qué se diferencia del sancocho?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta tiene dos partes: pide los ingredientes del ajiaco y además una comparación con el sancocho.",
+  "subconsultas": [
+    "¿Qué ingredientes lleva el ajiaco santafereño?",
+    "¿En qué se diferencia el ajiaco del sancocho colombiano?"
+  ],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "¿Qué ingredientes lleva el ajiaco santafereño?",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Qué ingredientes lleva el ajiaco santafereño?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D033-S0007",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+            "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+            "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+            "posicion": 1,
+            "puntaje": 5.8713,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D006-S0035",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 14",
+            "cita": "[D006, p. 14]",
+            "texto": "El arroz sigue siendo el elemento básico de la dieta regional, \ngracias al sistema de riego industrializado, seguido por la yuca y el \nplátano; la cocina tradicional históricamente ha empleado más los \nquesos frescos que la leche, como estrategia para comercializarla \ny evitar su pérdida. Constituyen sus platos populares lechona, \nasado huilense, viudo de capaz y de bocachico, bagre sudado, \nsancocho, insulso y tamal tolimense, entre otros. Finalmente, la base alimentaria del Valle del Cauca está \nconformada por papa, maíz, plátano, carnes de vacuno, cerdo y \ngallina. Algunos de sus preparaciones culinarias populares son: \nsancocho valluno de res, de gallina o de guineo, tamales de pipián, \nsopa de carantanta y arroz atollado, entre otras. Nombre de la Preparación Región Sub-región Tipo de Preparación\nAjiaco santafereño Andina Altiplano Cundiboyacense Sopas\nMazamorra chiquita Andina Altiplano Cundiboyacense Sopas\nBandeja paisa Andina Antioquia y Viejo Caldas Preparaciones Mixtas\nCuy asado Andina Nariño Carnes\nMute santandereano Andina Santanderes Sopas\nLechona tolimense Andina Tolima y Huila Preparaciones Mixtas\nTamal tolimense Andina Tolima y Huila Preparaciones Mixtas\nViudo de bocachico Andina Tolima y Huila Preparaciones Mixtas\nArroz atollado Andina Valle del Cauca Arroces\nSancocho valluno de gallina Andina Valle del Cauca Sopas\nTota - Boyaca. Foto propiedad ICBF",
+            "posicion": 2,
+            "puntaje": 1.6948,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          },
+          {
+            "chunk_id": "D021-S0067",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 4",
+            "cita": "[D021, sec. Variedades, frag. 4]",
+            "texto": "​ Santandereano : propio del departamento de Santander . De característica forma cilíndrica, es de maíz con tocino, costilla de cerdo, gallina y garbanzos, condimentado con vinagre, cilantro y alcaparras, todo sellado en una hoja de plátano.",
+            "posicion": 3,
+            "puntaje": 1.0298,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 15
+          },
+          {
+            "chunk_id": "D021-S0066",
+            "doc_id": "D021",
+            "titulo": "Tamal",
+            "localizador": "sec. Variedades, frag. 3",
+            "cita": "[D021, sec. Variedades, frag. 3]",
+            "texto": "Cambia la masa de maíz por arroz blanco cocido y molido, más queso blanco rallado, huevos batidos, polvo de hornear, mantequilla, sal y pimienta, y su relleno es de pollo o cerdo. ​ ​ ​ Paisa, antioqueño o del arriero : se prepara en la región antioqueña y el Eje cafetero . A base de maíz blanco trillado, cocido y molido, coloreado con azafrán , relleno con costillas y pulpa de cerdo, tocino, papas, arvejas, zanahoria y verduras como cebolla, ajo, entre otras. Se encierra en hojas de plátano así como de bijao y se acompaña con arepa blanca sin sal. ​ Región amazónica : se preparan tamales del fruto de la palma de chisgua , así como de maíz. Entre los rellenos se encuentran la carne del sábalo, del bocachico o de la sierra. ​ Santafereño : típico de Bogotá y Cundinamarca , también se le conoce como de calabaza, pues se le añade esta baya. Sobresalen ingredientes como la carne de vacuno salada y las salchichas.",
+            "posicion": 4,
+            "puntaje": -0.9757,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D006-S0037",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 16",
+            "cita": "[D006, p. 16]",
+            "texto": "Retirar las guascas y la cebolla. Puede ajustarse el espesor con caldo o agua caliente. Servir el \najiaco caliente y adicionar el pollo deshilachado. Pollo: Generalmente pechuga. Opcional pierna o pernil. Puede \nagregarse deshilachado al ajiaco 5 minutos antes de servir o \ncolocarlo durante el servido\nPARA 1 PORCIÓN\n450 ml de agua, 125 gramos de papa sabanera, 125 gramos de \npapa pastusa, 200 gramos de papa criolla, 150 g de pollo (presa \ncon hueso), mazorca en trozo 120 g, cebolla larga y guascas al \ngusto. Las alcaparras y la crema de leche pueden ser incorporadas \na la preparación o colocarlas en recipientes individuales. El \naguacate en tajada y el arroz blanco acompañan la preparación \nen plato separado. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 5,
+            "puntaje": -1.1681,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 11
+          },
+          {
+            "chunk_id": "D017-S0015",
+            "doc_id": "D017",
+            "titulo": "Sancocho",
+            "localizador": "sec. Panamá, frag. 2",
+            "cita": "[D017, sec. Panamá, frag. 2]",
+            "texto": "Tiene como ingredientes imprescindibles el ñame y el culantro tropical y se condimenta además con cebolla, ajo, sal, pimienta en grano, ají y orégano. Variantes",
+            "posicion": 6,
+            "puntaje": -1.6609,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 8
+          }
+        ]
+      },
+      "segundos": 2.7
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿En qué se diferencia el ajiaco del sancocho colombiano?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿En qué se diferencia el ajiaco del sancocho colombiano?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D017-S0001",
+            "doc_id": "D017",
+            "titulo": "Sancocho",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D017, sec. Introducción, frag. 1]",
+            "texto": "Sancocho Sancocho Sancocho colombiano Tipo Sopa Consumo Origen Hispanoamérica Distribución Norte de Sudamérica, Sur de América Central y el Caribe Datos generales Ingredientes Agua, verduras, tubérculos, carnes, pescados\nEl sancocho es una sopa elaborada con carnes, tubérculos , verduras y condimentos, típico de varios países hispanoamericanos , especialmente de aquellos que pertenecieron al antiguo Virreinato de Nueva Granada ( Colombia , Ecuador , Panamá y Venezuela ), así como en las islas del Caribe hispano ( Cuba , República Dominicana y Puerto Rico ). Entre sus orígenes se ha intentado relacionarlo con el ajiaco taíno, el cocido español, la olla podrida española, y los estofados corso, irlandés, danés, alemán, italiano y francés.",
+            "posicion": 1,
+            "puntaje": 0.5934,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D055-S0008",
+            "doc_id": "D055",
+            "titulo": "Arracacia xanthorrhiza (arracacha)",
+            "localizador": "sec. Usos, frag. 2",
+            "cita": "[D055, sec. Usos, frag. 2]",
+            "texto": "Los tallos y las hojas se usan como alimento para animales y las hojas, que tienen un alto contenido de oxidantes, también se usan en muchas aplicaciones medicinales tradicionales. La arracacha generalmente se comercializa en estado fresco para preparaciones caseras de sopas, purés, pasteles y dulces, pero en Colombia y Brasil a partir de ésta se han desarrollado algunos productos transformados como harina, arracacha frita, chicha de arracacha, arracacha precocida, sopas instantáneas y alimentos infantiles; se produce un dulce típico denominado “rallado de arracacha”, el cual es elaborado con miel de caña. En Venezuela se emplea mayormente en los sancochos de res, pollo, gallina o mondongo y se le denomina apio (no confundir con el apio, llamado apio España en este país). En Costa Rica, donde se le conoce como 'arracache', se utiliza principalmente para picadillos y en el comercio se vende en bolsas ya procesado para cocinar. En Colombia, es parte fundamental de la gastronomía cundiboyacense, donde se usa principalmente para espesar sancochos y el famoso ajiaco sopa típica de Bogotá,​ a su vez es usada en la región llanera como complemento a pescados y como materia prima para la chicha de arracacha y las arepas dulces.",
+            "posicion": 2,
+            "puntaje": 0.3692,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 19
+          },
+          {
+            "chunk_id": "D016-S0001",
+            "doc_id": "D016",
+            "titulo": "Ajiaco",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D016, sec. Introducción, frag. 1]",
+            "texto": "Ajiaco hace referencia a:\nEl ajiaco , caldo típico de Chile que se prepara con carne asada , papas , zanahorias , cebolla , huevo , orégano y comino . El ajiaco , sopa típica de la región de Bogotá, Colombia. El ajiaco criollo , sopa típica de Cuba. El ajiaco , guiso peruano.",
+            "posicion": 3,
+            "puntaje": -0.7349,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D017-S0005",
+            "doc_id": "D017",
+            "titulo": "Sancocho",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D017, sec. Colombia, frag. 1]",
+            "texto": "Ingredientes de un sancocho de gallina en Barranquilla , Colombia. Sancocho de gallina en preparación. El sancocho es uno de los platos típicos más populares de la gastronomía colombiana y ha sido propuesto en distintas ocasiones como plato nacional. En 2006, el sancocho fue nominado como símbolo cultural de Colombia en la encuesta organizada por la revista Semana con el apoyo de Caracol TV, el Ministerio de Cultura y Colombia es pasión. ​ ​ Según el Atlas etnográfico-lingüístico del Instituto Caro y Cuervo se prepara en más de 193 localidades del país. ​ En Colombia , en general, el sancocho corresponde a un caldo o sopa a base de alguna carne (por ejemplo pollo, gallina, pescado, res, etc., carne que, según se seleccione, le da el nombre final al sancocho), al cual se agregan verduras y tubérculos como ñame, plátano, mazorca, papa y yuca. ​ Por ejemplo, según la región y la parte del animal usada, el sancocho preparado con carne de res se llama \"sancocho de costilla\", \"de hueso\", \"de rabo\", \"de carne\" o \"entero\". ​ ​ ​\nJuan de Santa Gertrudis en su obra Maravillas de la Naturaleza lo define así: \"Sancocho llaman al tasajo con plátanos o yucas cocidas\". También son descritas sus preparaciones.",
+            "posicion": 4,
+            "puntaje": -0.826,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D017-S0006",
+            "doc_id": "D017",
+            "titulo": "Sancocho",
+            "localizador": "sec. Colombia, frag. 2",
+            "cita": "[D017, sec. Colombia, frag. 2]",
+            "texto": "La primera muy parecida al plato cordobés v iudo de carne salada : \"La una es: ponen en una olla tres dedos de agua. Sobre ella ponen unos palitos que hagan parrilla. Porque después del tasajo, y sobre él los plátanos o yucas o uno y otro. Tapan la olla con un pedazo de hoja de plátano o achira, y a fuego lento con el vapor del agua se cuece. La segunda preparación se asemeja al actual sancocho: \"destrozan a mano los plátanos verdes, o las yucas, tajados con cuchillo no, porque se ponen colchosas las tajadas; métenlo en la olla con trozos de tasajo, meten agua y algunos ajíes, y así con caldo, tapada de la misma suerte la olla lo cuecen\". ​\nSe consume principalmente a la hora del almuerzo a manera de plato fuerte y también en fiestas, paseos y celebraciones populares. Entre los ingredientes más usuales del sancocho colombiano están: carnes (pollo, gallina, cerdo, pescado, vaca, costilla, rabo, hígado, chivo, pavo, pato, entre otros), mazorca, zanahoria, plátano verde, plátano maduro, ñame, yuca, papa, ahuyama, malanga, guineo verde, arracacha, condimentos (pimienta, comino), legumbres (fríjoles, lentejas, arvejas, fríjol cabecita negra , guandú) y verduras (cebolla, ajo, cilantro, apio, ají dulce, entre otros). Sopa o sancocho de mondongo o mondongo .",
+            "posicion": 5,
+            "puntaje": -1.0051,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D022-S0009",
+            "doc_id": "D022",
+            "titulo": "Mondongo",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D022, sec. Colombia, frag. 1]",
+            "texto": "Sancocho de mondongo colombiano. El mondongo , sancocho de mondongo o sopa de mondongo es una sopa típica de la cocina colombiana, muy extendida en los departamentos del Caribe Colombiano , Santander , Huila , Altiplano Cundiboyacense y Antioquia . En el Caribe Colombiano se prepara cocinando en agua trozos de panza de res (callos) cortados en cuadrados, pata de res, mazorca , papa , yuca , ñame , arvejas , zanahoria, comino, cilantro y cebolla en rama. En ciertas zonas de Colombia como la región Andina se le conoce como callo, donde se agrega a diferentes preparaciones, como son las arvejas con callo. En otras regiones incluye patas de cochino blandas también en trocitos, diversos vegetales y verduras , todo cocinado por largo tiempo y acompañado de aliños y especias. Existen variedades como el mondongo de tres carnes.",
+            "posicion": 6,
+            "puntaje": -1.0635,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          }
+        ]
+      },
+      "segundos": 2.6
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D033-S0007",
+      "doc_id": "D033",
+      "titulo": "Gastronomía de Colombia",
+      "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+      "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+      "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+      "posicion": 1,
+      "puntaje": 5.8713,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D017-S0001",
+      "doc_id": "D017",
+      "titulo": "Sancocho",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D017, sec. Introducción, frag. 1]",
+      "texto": "Sancocho Sancocho Sancocho colombiano Tipo Sopa Consumo Origen Hispanoamérica Distribución Norte de Sudamérica, Sur de América Central y el Caribe Datos generales Ingredientes Agua, verduras, tubérculos, carnes, pescados\nEl sancocho es una sopa elaborada con carnes, tubérculos , verduras y condimentos, típico de varios países hispanoamericanos , especialmente de aquellos que pertenecieron al antiguo Virreinato de Nueva Granada ( Colombia , Ecuador , Panamá y Venezuela ), así como en las islas del Caribe hispano ( Cuba , República Dominicana y Puerto Rico ). Entre sus orígenes se ha intentado relacionarlo con el ajiaco taíno, el cocido español, la olla podrida española, y los estofados corso, irlandés, danés, alemán, italiano y francés.",
+      "posicion": 1,
+      "puntaje": 0.5934,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D006-S0035",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 14",
+      "cita": "[D006, p. 14]",
+      "texto": "El arroz sigue siendo el elemento básico de la dieta regional, \ngracias al sistema de riego industrializado, seguido por la yuca y el \nplátano; la cocina tradicional históricamente ha empleado más los \nquesos frescos que la leche, como estrategia para comercializarla \ny evitar su pérdida. Constituyen sus platos populares lechona, \nasado huilense, viudo de capaz y de bocachico, bagre sudado, \nsancocho, insulso y tamal tolimense, entre otros. Finalmente, la base alimentaria del Valle del Cauca está \nconformada por papa, maíz, plátano, carnes de vacuno, cerdo y \ngallina. Algunos de sus preparaciones culinarias populares son: \nsancocho valluno de res, de gallina o de guineo, tamales de pipián, \nsopa de carantanta y arroz atollado, entre otras. Nombre de la Preparación Región Sub-región Tipo de Preparación\nAjiaco santafereño Andina Altiplano Cundiboyacense Sopas\nMazamorra chiquita Andina Altiplano Cundiboyacense Sopas\nBandeja paisa Andina Antioquia y Viejo Caldas Preparaciones Mixtas\nCuy asado Andina Nariño Carnes\nMute santandereano Andina Santanderes Sopas\nLechona tolimense Andina Tolima y Huila Preparaciones Mixtas\nTamal tolimense Andina Tolima y Huila Preparaciones Mixtas\nViudo de bocachico Andina Tolima y Huila Preparaciones Mixtas\nArroz atollado Andina Valle del Cauca Arroces\nSancocho valluno de gallina Andina Valle del Cauca Sopas\nTota - Boyaca. Foto propiedad ICBF",
+      "posicion": 2,
+      "puntaje": 1.6948,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 6,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D055-S0008",
+      "doc_id": "D055",
+      "titulo": "Arracacia xanthorrhiza (arracacha)",
+      "localizador": "sec. Usos, frag. 2",
+      "cita": "[D055, sec. Usos, frag. 2]",
+      "texto": "Los tallos y las hojas se usan como alimento para animales y las hojas, que tienen un alto contenido de oxidantes, también se usan en muchas aplicaciones medicinales tradicionales. La arracacha generalmente se comercializa en estado fresco para preparaciones caseras de sopas, purés, pasteles y dulces, pero en Colombia y Brasil a partir de ésta se han desarrollado algunos productos transformados como harina, arracacha frita, chicha de arracacha, arracacha precocida, sopas instantáneas y alimentos infantiles; se produce un dulce típico denominado “rallado de arracacha”, el cual es elaborado con miel de caña. En Venezuela se emplea mayormente en los sancochos de res, pollo, gallina o mondongo y se le denomina apio (no confundir con el apio, llamado apio España en este país). En Costa Rica, donde se le conoce como 'arracache', se utiliza principalmente para picadillos y en el comercio se vende en bolsas ya procesado para cocinar. En Colombia, es parte fundamental de la gastronomía cundiboyacense, donde se usa principalmente para espesar sancochos y el famoso ajiaco sopa típica de Bogotá,​ a su vez es usada en la región llanera como complemento a pescados y como materia prima para la chicha de arracacha y las arepas dulces.",
+      "posicion": 2,
+      "puntaje": 0.3692,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 19,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D021-S0067",
+      "doc_id": "D021",
+      "titulo": "Tamal",
+      "localizador": "sec. Variedades, frag. 4",
+      "cita": "[D021, sec. Variedades, frag. 4]",
+      "texto": "​ Santandereano : propio del departamento de Santander . De característica forma cilíndrica, es de maíz con tocino, costilla de cerdo, gallina y garbanzos, condimentado con vinagre, cilantro y alcaparras, todo sellado en una hoja de plátano.",
+      "posicion": 3,
+      "puntaje": 1.0298,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 15,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D016-S0001",
+      "doc_id": "D016",
+      "titulo": "Ajiaco",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D016, sec. Introducción, frag. 1]",
+      "texto": "Ajiaco hace referencia a:\nEl ajiaco , caldo típico de Chile que se prepara con carne asada , papas , zanahorias , cebolla , huevo , orégano y comino . El ajiaco , sopa típica de la región de Bogotá, Colombia. El ajiaco criollo , sopa típica de Cuba. El ajiaco , guiso peruano.",
+      "posicion": 3,
+      "puntaje": -0.7349,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 4,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "insuficiente",
+  "respuesta": "No puedo ofrecer una respuesta con citas verificables.\nSin evidencia suficiente: ¿Qué ingredientes lleva el ajiaco y en qué se diferencia del sancocho?",
+  "partes_sin_evidencia": [
+    "¿Qué ingredientes lleva el ajiaco y en qué se diferencia del sancocho?"
+  ],
+  "citas_usadas": [],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D033-S0007",
+    "D017-S0001",
+    "D006-S0035",
+    "D055-S0008",
+    "D021-S0067",
+    "D016-S0001"
+  ],
+  "mapa_citas": {
+    "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+      "D033-S0007"
+    ],
+    "[D017, sec. Introducción, frag. 1]": [
+      "D017-S0001"
+    ],
+    "[D006, p. 14]": [
+      "D006-S0035"
+    ],
+    "[D055, sec. Usos, frag. 2]": [
+      "D055-S0008"
+    ],
+    "[D021, sec. Variedades, frag. 4]": [
+      "D021-S0067"
+    ],
+    "[D016, sec. Introducción, frag. 1]": [
+      "D016-S0001"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+      "[D055, sec. Usos, frag. 2]",
+      "[D017-S0001, sec. Introducción, frag. 1]"
+    ],
+    "citas_invalidas": [
+      "[D017-S0001, sec. Introducción, frag. 1]"
+    ],
+    "mapa_citas": {
+      "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+        "D033-S0007"
+      ],
+      "[D017, sec. Introducción, frag. 1]": [
+        "D017-S0001"
+      ],
+      "[D006, p. 14]": [
+        "D006-S0035"
+      ],
+      "[D055, sec. Usos, frag. 2]": [
+        "D055-S0008"
+      ],
+      "[D021, sec. Variedades, frag. 4]": [
+        "D021-S0067"
+      ],
+      "[D016, sec. Introducción, frag. 1]": [
+        "D016-S0001"
+      ]
+    },
+    "ids_enviados": [
+      "D033-S0007",
+      "D017-S0001",
+      "D006-S0035",
+      "D055-S0008",
+      "D021-S0067",
+      "D016-S0001"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "El ajiaco cuenta con tres tipos de papa diferentes [D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1], guascas [D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1], pollo [D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1] y arracacha [D055, sec. Usos, frag. 2]. Por su parte, el sancocho es una sopa elaborada con agua, verduras, tubérculos, carnes y pescados [D017-S0001, sec. Introducción, frag. 1].",
+  "latencia_s": 44.97,
+  "llamadas_llm": 4,
+  "traza_id": "01a25961-7fbe-75b4-859d-5e02043aa9b7",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "¿Qué ingredientes lleva el ajiaco santafereño?",
+            "usar_hyde": false
+          },
+          "id": "call_12768817274667594981",
+          "type": "tool_call"
+        },
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿En qué se diferencia el ajiaco del sancocho colombiano?"
+          },
+          "id": "call_12768817274667594178",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La primera búsqueda aportó los ingredientes exactos del ajiaco santafereño (tres tipos de papa: sabanera, pastusa y criolla, pollo, mazorca, guascas, cebolla, alcaparras y crema de leche). La segunda búsqueda, combinada con la primera, explica la naturaleza de ambos platos: el ajiaco es una sopa espesa a base de tres tipos de papa y guascas, mientras que el sancocho es una sopa más general elaborada con carnes, tubérculos (como yuca, plátano, ñame) y verduras, variando según la región del país.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

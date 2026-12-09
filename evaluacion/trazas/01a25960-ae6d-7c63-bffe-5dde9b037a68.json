@@ -1,0 +1,399 @@
+{
+  "consulta": "hogao casero, ¿qué va en el sartén?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "hyde",
+  "motivo_ruta": "La consulta es breve y coloquial sobre los ingredientes que se usan en el sartén para preparar hogao casero.",
+  "subconsultas": [],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "hogao casero, ¿qué va en el sartén?",
+        "usar_hyde": true
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "hogao casero, ¿qué va en el sartén?",
+        "texto_hyde": "Para preparar un auténtico hogao colombiano, el secreto está en llevar al sartén la cebolla larga y el tomate maduro finamente picados, base indiscutible de nuestra cocina tradicional. Se debe sofreír todo a fuego medio con un buen toque de aceite de achiote o vegetal, permitiendo que los vegetales suelten sus jugos lentamente. A continuación, se incorporan los ajos machacados junto con una pizca generosa de sal, comino y pimienta al gusto para realzar los sabores criollos. Finalmente, se deja sofreír la mezcla revolviendo ocasionalmente hasta que el tomate se deshaga por completo y obtenga esa textura espesa y homógenea que tanto nos encanta.",
+        "items": [
+          {
+            "chunk_id": "D035-S0002",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Descripción, frag. 1",
+            "cita": "[D035, sec. Descripción, frag. 1]",
+            "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+            "posicion": 1,
+            "puntaje": 0.01629,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D035-S0001",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D035, sec. Introducción, frag. 1]",
+            "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+            "posicion": 2,
+            "puntaje": 0.01593,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 4
+          },
+          {
+            "chunk_id": "D006-S0056",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 30",
+            "cita": "[D006, p. 30]",
+            "texto": "Agregar la cebolla, el tomate, el ajo \ny el cilantro. Cocinar a fuego medio durante 45 minutos, hasta \nque todos los ingredientes ablanden. Preparar un guiso con la \ncebolla, el tomate sin cáscara, el pimentón, la sal y el aceite, y \nreservar. Servir los ingredientes cocinados y cubrir con el guiso. En la región, la preparación tradicionalmente se sirve sobre \nhojas de plátano. En la región también se suele consumir viudo de capaz, que se \nprepara de forma similar al viudo de bocachico. PARA 1 PORCIÓN\nPara el plato principal: agua 1040,8g, bocachico entero 549g, \nplátano hartón verde 161,4g, yuca 145,7g, papa común, sin \ncáscara 87,4g, mazorca 45,4g, ahuyama 51,9g, cebolla larga 34g, \ntomate 76g, ajo 23,1g, cilantro 6g. Para el adobo del pescado: ajo 11,4g, sal 1,1g, pimienta 0,6g.",
+            "posicion": 3,
+            "puntaje": 0.01535,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 7
+          },
+          {
+            "chunk_id": "D006-S0042",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 20",
+            "cita": "[D006, p. 20]",
+            "texto": "Para la carne molida asada, calentar el aceite; sofreír la carne \ndurante 10 minutos y reservar. Para el chicharrón, lavar muy \nbien el tocino, frotar con el bicarbonato de sodio y dejar reposar \ndurante 15 minutos; lavar nuevamente y subdividir en trozos de \n8 cm de largo por 2 o 3 cm de alto en forma de flecos; cocinar \nen una sartén a fuego bajo con el agua y la sal, volteando \nocasionalmente; cuando se evapore el agua, dejar freír en \nsu propia grasa hasta que tueste, y reservar. Para el plátano \nmaduro en tajadas, subdividir el plátano en tajadas; sofreír en \nel aceite caliente y voltear hasta que las tajadas doren; retirar \ndel fuego y reservar. Para la rellena asada, calentar el aceite; \nsofreír la rellena durante 10 minutos y reservar. Para el chorizo \nasado, calentar el aceite; sofreír el chorizo durante 10 minutos \ny reservar. Para el huevo frito, calentar el aceite, fritar el huevo \ndurante 5 minutos y reservar. Servir todos los componentes \ncalientes, en una bandeja grande.",
+            "posicion": 4,
+            "puntaje": 0.01511,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 5
+          },
+          {
+            "chunk_id": "D006-S0029",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 12",
+            "cita": "[D006, p. 12]",
+            "texto": "Pasar los cubos \npor el apanado preparado, cubrir con huevo batido (el huevo \nse encuentra sazonado con sal, pimienta y color), pasar \nnuevamente por el apanado preparado. Fritar el pescado \nen aceite a una temperatura media, entre 75°C a 90°C por 3 \na 4 minutos, volteando suavemente, hasta que se obtenga \nun dorado homogéneo en su superficie. Sáquelos del aceite, \ndéjelos escurrir y colóquelos sobre papel absorbente, dejar \nreposar por 30 seg a 1 min. Sírvalos calientes en una bandeja \ncon sus acompañantes. Ocasionalmente se sirve sobre hoja de plátano, acompañado \ncon ensalada. PARA 1 PORCIÓN \nFiletes de Pirarucu 400g , 1 huevo batido, apanado 100g (harina \nde trigo 70g, almidón de maíz 30g), sal, pimienta al gusto, aceite \nen cantidad suficiente. Patacones de plátano verde, papa a la francesa, salsa tártara o \nvinagreta o salsa casera (Perejil, mayonesa, cebolla cabezona \nroja, limón y sal) y cascos de limón. Opcionalmente puede \ntambién ser acompañado el plato con tomate en cascos, cebolla \ncabezona y lechuga. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 5,
+            "puntaje": 0.01449,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 9,
+            "rango_bm25": 9
+          },
+          {
+            "chunk_id": "D006-S0039",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 18",
+            "cita": "[D006, p. 18]",
+            "texto": "Adicionar el frijol, la \nmazorca desgranada, las arvejas, el haba, la papa partida en \ncuadros y finalmente la papa criolla entera (o en cuadros, con \ncascara) y los tallos o col cortados en tiras. Cocinar a fuego \nmedio hasta que todos los ingredientes ablanden. Sacar la \ncarne y cortarla en trozos pequeños, devolver a la olla. Aparte \ncolocar en la licuadora el maíz porva con agua que lo cubra \nligeramente, licuar y colar. Agregar el líquido obtenido a la \npreparación agitando con movimientos envolventes hasta que \nse mezcle bien y alcance el espeso deseado (puede espesarse \ntambién con harina de maíz porva). Dejar en cocción a fuego \nbajo por unos minutos más, servir caliente. Preparar un picado \nde cebolla larga y cilantro para colocar sobre la sopa durante \nel servido. Puede emplearse mezcla de diferentes tipos de carnes, \ncomo costilla de res, de cerdo y/o menudo o callo. Se sirve \ncomúnmente en vasija de barro. PARA 1 PORCIÓN\nAgua 700ml, carne de res (murillo) 120g, costilla 140g, ajo, \ncebolla larga, condimentos y sal al gusto, aceite 10g, frijol verde \n25g, mazorca desgranada 20g, arveja verde 25g, haba verde 25 \ng, tallos o coles 20g, papa sabanera 100g, papa criolla pequeña \nentera 65g, maiz porva 25g , cilantro, cebolla larga en cantidades \nsuficientes para el picado. Se acompaña con arroz blanco y aguacate o sólo con una tajada \nde aguacate.",
+            "posicion": 6,
+            "puntaje": 0.01436,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 5,
+            "rango_bm25": 18
+          }
+        ]
+      },
+      "segundos": 1.61
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "receta hogao ingredientes sofrito cebolla tomate ajo comino aceite sartén"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "receta hogao ingredientes sofrito cebolla tomate ajo comino aceite sartén",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D035-S0001",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D035, sec. Introducción, frag. 1]",
+            "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+            "posicion": 1,
+            "puntaje": 0.01639,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D035-S0002",
+            "doc_id": "D035",
+            "titulo": "Hogao",
+            "localizador": "sec. Descripción, frag. 1",
+            "cita": "[D035, sec. Descripción, frag. 1]",
+            "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+            "posicion": 2,
+            "puntaje": 0.01583,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D006-S0057",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 30",
+            "cita": "[D006, p. 30]",
+            "texto": "Para el guiso de servir: cebolla larga 43,7g, tomate 108,2g, \npimentón 91,6g, sal 2,4g, aceite 17g. La preparación se sirve caliente, en una bandeja grande, \nacompañada de consomé de pescado, arroz blanco y \nopcionalmente, aguacate. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 3,
+            "puntaje": 0.01508,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 14
+          },
+          {
+            "chunk_id": "D006-S0056",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 30",
+            "cita": "[D006, p. 30]",
+            "texto": "Agregar la cebolla, el tomate, el ajo \ny el cilantro. Cocinar a fuego medio durante 45 minutos, hasta \nque todos los ingredientes ablanden. Preparar un guiso con la \ncebolla, el tomate sin cáscara, el pimentón, la sal y el aceite, y \nreservar. Servir los ingredientes cocinados y cubrir con el guiso. En la región, la preparación tradicionalmente se sirve sobre \nhojas de plátano. En la región también se suele consumir viudo de capaz, que se \nprepara de forma similar al viudo de bocachico. PARA 1 PORCIÓN\nPara el plato principal: agua 1040,8g, bocachico entero 549g, \nplátano hartón verde 161,4g, yuca 145,7g, papa común, sin \ncáscara 87,4g, mazorca 45,4g, ahuyama 51,9g, cebolla larga 34g, \ntomate 76g, ajo 23,1g, cilantro 6g. Para el adobo del pescado: ajo 11,4g, sal 1,1g, pimienta 0,6g.",
+            "posicion": 4,
+            "puntaje": 0.01492,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 10,
+            "rango_bm25": 3
+          },
+          {
+            "chunk_id": "D006-S0084",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 52",
+            "cita": "[D006, p. 52]",
+            "texto": "Cocinar el bagre en \nel agua a fuego alto, y dejar hervir por 10 minutos. Sofreír \nlas cebollas, el tomate, el pepino cohombro, el pimentón, el ajo \ny la sal en el aceite, durante 10 minutos. Agregar el guiso, la bija \ny la papa al bagre en cocción, tapar y cocinar a fuego medio \ndurante 10 minutos. Incorporar el zumo de limón, la albahaca y \nel cilantro cimarrón, y cocinar a fuego medio durante 5 minutos \nmás. Agregar el queso, mezclar y cocinar a fuego medio durante \n5 minutos. Servir caliente. La preparación puede servirse como plato único o como la \nentrada de un plato de bagre frito, cocido o a la plancha. PARA 1 PORCIÓN \nCebolla larga 18,5g, tomate 38,4g, cebolla cabezona roja 36g, \npepino cohombro 23,5g, pimentón 17,5g, bagre sin cabeza \n247,7g, ajo 9,5g, bija 2,1g, papa común 69g, aceite 8,9g, queso \ncosteño 45,5g, zumo de limón 3g, albahaca 2g, cilantro cimarrón \n2,3g, agua 117g, sal 0,5g. La preparación puede ser acompañada de plátano hartón verde \nfrito en patacón y arroz de coco.",
+            "posicion": 5,
+            "puntaje": 0.01449,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 5,
+            "rango_bm25": 16
+          },
+          {
+            "chunk_id": "D006-S0043",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 20",
+            "cita": "[D006, p. 20]",
+            "texto": "Los fríjoles se pueden servir en un recipiente aparte, o como \nparte de la bandeja. PARA 1 PORCIÓN\nPara los fríjoles: fríjol rojo 88,2g, agua 588g, plátano hartón \nverde 106,2g, sal 0,3g, pimienta 0,1g, comino 0,1g, tomate \n130,7g, cebolla larga 16,5g, aceite 2,6g. Para el arroz blanco: \narroz blanco 62,2g, agua 248,8g, cebolla larga 10,9g, aceite \n4,1g, sal 1,2g. Para la carne molida: carne de res molida 135,9g, \naceite 9,5g, sal 1,4g. Para el chicharrón: tocino de cerdo 212,4g, \nbicarbonato de sodio 0,3g, agua 135,9,sal 0,3g. Para el plátano \nmaduro frito: plátano hartón maduro 58,5g, aceite 6,5g. Para la \nrellena asada: rellena precocida 84g, aceite 1,18g. Para el huevo \nfrito: huevo de gallina 35g, aceite 4,2g. La preparación se sirve acompañada de arepa de maíz blanco \npre-cocida y aguacate. También se puede acompañar de peto \ndulce o claro de maíz. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+            "posicion": 6,
+            "puntaje": 0.01363,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 15,
+            "rango_bm25": 11
+          }
+        ]
+      },
+      "segundos": 0.04
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D035-S0002",
+      "doc_id": "D035",
+      "titulo": "Hogao",
+      "localizador": "sec. Descripción, frag. 1",
+      "cita": "[D035, sec. Descripción, frag. 1]",
+      "texto": "Su preparación consiste en picar cebolla (idealmente larga o junca) y tomate , en una proporción aproximada de tres partes de tomate por una de cebolla, y cocinarlos hasta que la mezcla adquiera la condición de salsa, aunque existen variedades dependiendo de la zona pero que conservan su naturaleza esencial de tomate y cebolla. Se puede enriquecer con especias como orégano , azafrán o achiote o comino . Contrario a lo que se suele creer, su nombre no proviene de ‘ahogar’, sino de ‘fuego, refogar ’, que hace referencia a la cocción a fuego lento hasta mezclar uniformemente la grasa con los ingredientes necesarios. En Colombia el hogao es una base de condimento y un aderezo principal en muchos platos, en especial la bandeja paisa . La arepa y los patacones también se pueden complementar con el hogao.",
+      "posicion": 1,
+      "puntaje": 0.01629,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 2,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D035-S0001",
+      "doc_id": "D035",
+      "titulo": "Hogao",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D035, sec. Introducción, frag. 1]",
+      "texto": "Hogao Patacones con hogao Origen Colombia Ingredientes tomate , cebolla, ajo, semilla de comino y cilantro\nEl hogao es una salsa salada hecha a base de tomate y cebolla junca, cuyo origen está vinculado a la «salsa ata» de la cocina del pueblo africano yorùbá . ​ Es tradicional en la gastronomía de Colombia . ​",
+      "posicion": 1,
+      "puntaje": 0.01639,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 1,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D006-S0056",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 30",
+      "cita": "[D006, p. 30]",
+      "texto": "Agregar la cebolla, el tomate, el ajo \ny el cilantro. Cocinar a fuego medio durante 45 minutos, hasta \nque todos los ingredientes ablanden. Preparar un guiso con la \ncebolla, el tomate sin cáscara, el pimentón, la sal y el aceite, y \nreservar. Servir los ingredientes cocinados y cubrir con el guiso. En la región, la preparación tradicionalmente se sirve sobre \nhojas de plátano. En la región también se suele consumir viudo de capaz, que se \nprepara de forma similar al viudo de bocachico. PARA 1 PORCIÓN\nPara el plato principal: agua 1040,8g, bocachico entero 549g, \nplátano hartón verde 161,4g, yuca 145,7g, papa común, sin \ncáscara 87,4g, mazorca 45,4g, ahuyama 51,9g, cebolla larga 34g, \ntomate 76g, ajo 23,1g, cilantro 6g. Para el adobo del pescado: ajo 11,4g, sal 1,1g, pimienta 0,6g.",
+      "posicion": 3,
+      "puntaje": 0.01535,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": 7,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D006-S0057",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 30",
+      "cita": "[D006, p. 30]",
+      "texto": "Para el guiso de servir: cebolla larga 43,7g, tomate 108,2g, \npimentón 91,6g, sal 2,4g, aceite 17g. La preparación se sirve caliente, en una bandeja grande, \nacompañada de consomé de pescado, arroz blanco y \nopcionalmente, aguacate. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos*\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+      "posicion": 3,
+      "puntaje": 0.01508,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 14,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D006-S0042",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 20",
+      "cita": "[D006, p. 20]",
+      "texto": "Para la carne molida asada, calentar el aceite; sofreír la carne \ndurante 10 minutos y reservar. Para el chicharrón, lavar muy \nbien el tocino, frotar con el bicarbonato de sodio y dejar reposar \ndurante 15 minutos; lavar nuevamente y subdividir en trozos de \n8 cm de largo por 2 o 3 cm de alto en forma de flecos; cocinar \nen una sartén a fuego bajo con el agua y la sal, volteando \nocasionalmente; cuando se evapore el agua, dejar freír en \nsu propia grasa hasta que tueste, y reservar. Para el plátano \nmaduro en tajadas, subdividir el plátano en tajadas; sofreír en \nel aceite caliente y voltear hasta que las tajadas doren; retirar \ndel fuego y reservar. Para la rellena asada, calentar el aceite; \nsofreír la rellena durante 10 minutos y reservar. Para el chorizo \nasado, calentar el aceite; sofreír el chorizo durante 10 minutos \ny reservar. Para el huevo frito, calentar el aceite, fritar el huevo \ndurante 5 minutos y reservar. Servir todos los componentes \ncalientes, en una bandeja grande.",
+      "posicion": 4,
+      "puntaje": 0.01511,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 7,
+      "rango_bm25": 5,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D006-S0029",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 12",
+      "cita": "[D006, p. 12]",
+      "texto": "Pasar los cubos \npor el apanado preparado, cubrir con huevo batido (el huevo \nse encuentra sazonado con sal, pimienta y color), pasar \nnuevamente por el apanado preparado. Fritar el pescado \nen aceite a una temperatura media, entre 75°C a 90°C por 3 \na 4 minutos, volteando suavemente, hasta que se obtenga \nun dorado homogéneo en su superficie. Sáquelos del aceite, \ndéjelos escurrir y colóquelos sobre papel absorbente, dejar \nreposar por 30 seg a 1 min. Sírvalos calientes en una bandeja \ncon sus acompañantes. Ocasionalmente se sirve sobre hoja de plátano, acompañado \ncon ensalada. PARA 1 PORCIÓN \nFiletes de Pirarucu 400g , 1 huevo batido, apanado 100g (harina \nde trigo 70g, almidón de maíz 30g), sal, pimienta al gusto, aceite \nen cantidad suficiente. Patacones de plátano verde, papa a la francesa, salsa tártara o \nvinagreta o salsa casera (Perejil, mayonesa, cebolla cabezona \nroja, limón y sal) y cascos de limón. Opcionalmente puede \ntambién ser acompañado el plato con tomate en cascos, cebolla \ncabezona y lechuga. Preparación Ingredientes\nOpciones de servido\nOpciones acompañamientos\n* Las opciones de acompañamiento no están incluidas en el aporte nutricional.",
+      "posicion": 5,
+      "puntaje": 0.01449,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 9,
+      "rango_bm25": 9,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "Para preparar hogao se pica cebolla (idealmente larga o junca) y tomate [D035, sec. Descripción, frag. 1], además de ajo, semilla de comino y cilantro [D035, sec. Introducción, frag. 1]. También se puede enriquecer con especias como orégano, azafrán, achiote o comino [D035, sec. Descripción, frag. 1]. Se cocinan los ingredientes hasta que la mezcla adquiera la condición de salsa [D035, sec. Descripción, frag. 1].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D035, sec. Descripción, frag. 1]",
+    "[D035, sec. Introducción, frag. 1]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D035-S0002",
+    "D035-S0001",
+    "D006-S0056",
+    "D006-S0057",
+    "D006-S0042",
+    "D006-S0029"
+  ],
+  "mapa_citas": {
+    "[D035, sec. Descripción, frag. 1]": [
+      "D035-S0002"
+    ],
+    "[D035, sec. Introducción, frag. 1]": [
+      "D035-S0001"
+    ],
+    "[D006, p. 30]": [
+      "D006-S0056",
+      "D006-S0057"
+    ],
+    "[D006, p. 20]": [
+      "D006-S0042"
+    ],
+    "[D006, p. 12]": [
+      "D006-S0029"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D035, sec. Descripción, frag. 1]",
+      "[D035, sec. Introducción, frag. 1]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D035, sec. Descripción, frag. 1]": [
+        "D035-S0002"
+      ],
+      "[D035, sec. Introducción, frag. 1]": [
+        "D035-S0001"
+      ],
+      "[D006, p. 30]": [
+        "D006-S0056",
+        "D006-S0057"
+      ],
+      "[D006, p. 20]": [
+        "D006-S0042"
+      ],
+      "[D006, p. 12]": [
+        "D006-S0029"
+      ]
+    },
+    "ids_enviados": [
+      "D035-S0002",
+      "D035-S0001",
+      "D006-S0056",
+      "D006-S0057",
+      "D006-S0042",
+      "D006-S0029"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Para preparar hogao se pica cebolla (idealmente larga o junca) y tomate [D035, sec. Descripción, frag. 1], además de ajo, semilla de comino y cilantro [D035, sec. Introducción, frag. 1]. También se puede enriquecer con especias como orégano, azafrán, achiote o comino [D035, sec. Descripción, frag. 1]. Se cocinan los ingredientes hasta que la mezcla adquiera la condición de salsa [D035, sec. Descripción, frag. 1].",
+  "latencia_s": 17.78,
+  "llamadas_llm": 6,
+  "traza_id": "01a25960-ae6d-7c63-bffe-5dde9b037a68",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "hogao casero, ¿qué va en el sartén?",
+            "usar_hyde": true
+          },
+          "id": "call_8256618936587628535",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "receta hogao ingredientes sofrito cebolla tomate ajo comino aceite sartén"
+          },
+          "id": "call_7854859448232189422",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La primera búsqueda detalla los ingredientes esenciales del hogao casero (tomate, cebolla larga o junca, ajo, pimentón, aceite o grasa, sal y especias como comino) y la segunda confirma las proporciones y la base del sofrito para llevar al sartén a fuego lento.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

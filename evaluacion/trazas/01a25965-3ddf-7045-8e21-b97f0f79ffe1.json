@@ -1,0 +1,23 @@
+{
+  "consulta": "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "aclaracion",
+  "motivo_ruta": "Falta un dato imprescindible, ya que el asistente no tiene acceso al historial de compras personales del usuario en una tienda de barrio.",
+  "subconsultas": [],
+  "llamadas": 0,
+  "pendientes_ruta": [
+    "¿Cuál es el número de lote del queso que compré ayer en la tienda de mi barrio?"
+  ],
+  "resultados_herramientas": [],
+  "motivo_terminacion": "falta un dato imprescindible",
+  "tipo_respuesta": "aclaracion",
+  "respuesta": "¿De qué marca o tipo específico de queso estás hablando?",
+  "latencia_s": 3.48,
+  "llamadas_llm": 1,
+  "traza_id": "01a25965-3ddf-7045-8e21-b97f0f79ffe1",
+  "decisiones_react": [],
+  "agentes": [
+    "agente_enrutador"
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "consulta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta con una sola intención sobre los ingredientes de un plato específico.",
+  "subconsultas": [],
+  "llamadas": 1,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D023-S0001",
+            "doc_id": "D023",
+            "titulo": "Changua",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D023, sec. Introducción, frag. 1]",
+            "texto": "Changua Tipo Caldo Consumo Origen Altiplano cundiboyacense Distribución Colombia Datos generales Ingredientes Huevos , leche de vaca, calado , agua , hojas de cilantro picadas.\nLa changua es un caldo de la gastronomía de Colombia , del altiplano cundiboyacense .",
+            "posicion": 1,
+            "puntaje": 8.0528,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D023-S0002",
+            "doc_id": "D023",
+            "titulo": "Changua",
+            "localizador": "sec. Origen, frag. 1",
+            "cita": "[D023, sec. Origen, frag. 1]",
+            "texto": "Es un plato de origen mestizo, mezcla de cocina indígena, dado que muchos de los ingredientes de este caldo fueron introducidos por los españoles durante el reinado de Isabel de Castilla y del rey Fernando de Aragón, ​ ​ como el cilantro, el pan de trigo, la cebolla, la leche también, dado que no había ganado vacuno, etc. Al tener esos ingredientes los indígenas mezclaron el agua con la leche, la cebolla, el cilantro y la sal, logrando 'una infusión de sabores'. Este mestizaje culinario es igualmente considerado por Óscar Vega y Francy López ​ que apunta, al respecto, \"La base de la alimentación está en la papa, sopas hechas con cereales, como son los cuchucos. Como fuente de proteína se tiene la carne de res, cordero y otras especies menores, como el conejo y la gallina. La gastronomía del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían una especie de sopa espesa, conocida actualmente como mazamorra, a base de maíz con adición de papa, como alimentos tradicionales condimentados con guasca (Galinsoga parviflora) para dar el sabor picante. Con la llegada de europeos se adicionó el pollo y otros condimentos que transformaron las mazamorras en pucheros, y luego desarrollaron diferentes tipos de platos y sopas populares, como el ajiaco, el sancocho, la mazamorra, el mondongo, entre otros (15).\"",
+            "posicion": 2,
+            "puntaje": 2.4338,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 7
+          },
+          {
+            "chunk_id": "D033-S0007",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+            "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+            "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+            "posicion": 3,
+            "puntaje": 0.0391,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 11
+          },
+          {
+            "chunk_id": "D031-S0009",
+            "doc_id": "D031",
+            "titulo": "Mazamorra",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D031, sec. Colombia, frag. 1]",
+            "texto": "Región cundiboyacense\nEn el altiplano cundiboyacense , existen otros dos tipos de mazamorra; una dulce preparada con azúcar , ocasionalmente puede agregársele panela que usualmente es usada en la preparación de chicha , así como también de merienda; y una salada que es una sopa espesa que resulta de mezclar una masa hecha con harina de maíz, cebolla, cilantro y ajo, a la que se añade el resultado de cocer habas, fríjoles verdes, papas, y una planta llamada \"tallos\" ( Brassica oleracea var. ramosa ).",
+            "posicion": 4,
+            "puntaje": -0.6435,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D006-S0031",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 13",
+            "cita": "[D006, p. 13]",
+            "texto": "Dentro de las carnes \nse destacan los vacunos, cerdos, aves, caprinos y productos de \nla pesca fluvial. También se resalta dentro de la alimentación \nla leche y el queso y entre las frutas los cítricos, banano, papaya, \nmango durazno, curuba, guanábana, maracuyá y lulo. Por su gran \ndiversidad climática y cultural se divide en subregiones: Altiplano \nCundiboyacense, Antioquia y Viejo Caldas, Nariño, Santanderes, \nTolima y Huila; y Valle del Cauca. El altiplano cundiboyacense se encuentra dentro de la Cordillera \nOriental, y está conformado por mesetas y valles situados entre \nlos 2600 y 2800 m.s.n.m.. Sus suelos, la ausencia de estaciones y la \npresencia de períodos lluviosos y secos, favorecen la producción \nagrícola.",
+            "posicion": 5,
+            "puntaje": -0.7438,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D023-S0003",
+            "doc_id": "D023",
+            "titulo": "Changua",
+            "localizador": "sec. Origen, frag. 2",
+            "cita": "[D023, sec. Origen, frag. 2]",
+            "texto": "La changua (de las palabras muiscas , xie y nygua ​) se prepara fácilmente usando pocos ingredientes: leche , huevos , cebolla , sal , tostadas , mantequilla y cilantro . Es de destacar que existen variaciones de la changua, por ejemplo, en Santander se hace con leche cruda.",
+            "posicion": 6,
+            "puntaje": -0.8604,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          }
+        ]
+      },
+      "segundos": 3.06
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D023-S0001",
+      "doc_id": "D023",
+      "titulo": "Changua",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D023, sec. Introducción, frag. 1]",
+      "texto": "Changua Tipo Caldo Consumo Origen Altiplano cundiboyacense Distribución Colombia Datos generales Ingredientes Huevos , leche de vaca, calado , agua , hojas de cilantro picadas.\nLa changua es un caldo de la gastronomía de Colombia , del altiplano cundiboyacense .",
+      "posicion": 1,
+      "puntaje": 8.0528,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D023-S0002",
+      "doc_id": "D023",
+      "titulo": "Changua",
+      "localizador": "sec. Origen, frag. 1",
+      "cita": "[D023, sec. Origen, frag. 1]",
+      "texto": "Es un plato de origen mestizo, mezcla de cocina indígena, dado que muchos de los ingredientes de este caldo fueron introducidos por los españoles durante el reinado de Isabel de Castilla y del rey Fernando de Aragón, ​ ​ como el cilantro, el pan de trigo, la cebolla, la leche también, dado que no había ganado vacuno, etc. Al tener esos ingredientes los indígenas mezclaron el agua con la leche, la cebolla, el cilantro y la sal, logrando 'una infusión de sabores'. Este mestizaje culinario es igualmente considerado por Óscar Vega y Francy López ​ que apunta, al respecto, \"La base de la alimentación está en la papa, sopas hechas con cereales, como son los cuchucos. Como fuente de proteína se tiene la carne de res, cordero y otras especies menores, como el conejo y la gallina. La gastronomía del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían una especie de sopa espesa, conocida actualmente como mazamorra, a base de maíz con adición de papa, como alimentos tradicionales condimentados con guasca (Galinsoga parviflora) para dar el sabor picante. Con la llegada de europeos se adicionó el pollo y otros condimentos que transformaron las mazamorras en pucheros, y luego desarrollaron diferentes tipos de platos y sopas populares, como el ajiaco, el sancocho, la mazamorra, el mondongo, entre otros (15).\"",
+      "posicion": 2,
+      "puntaje": 2.4338,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 7,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D033-S0007",
+      "doc_id": "D033",
+      "titulo": "Gastronomía de Colombia",
+      "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+      "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+      "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+      "posicion": 3,
+      "puntaje": 0.0391,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 11,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D031-S0009",
+      "doc_id": "D031",
+      "titulo": "Mazamorra",
+      "localizador": "sec. Colombia, frag. 1",
+      "cita": "[D031, sec. Colombia, frag. 1]",
+      "texto": "Región cundiboyacense\nEn el altiplano cundiboyacense , existen otros dos tipos de mazamorra; una dulce preparada con azúcar , ocasionalmente puede agregársele panela que usualmente es usada en la preparación de chicha , así como también de merienda; y una salada que es una sopa espesa que resulta de mezclar una masa hecha con harina de maíz, cebolla, cilantro y ajo, a la que se añade el resultado de cocer habas, fríjoles verdes, papas, y una planta llamada \"tallos\" ( Brassica oleracea var. ramosa ).",
+      "posicion": 4,
+      "puntaje": -0.6435,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 5,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D006-S0031",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 13",
+      "cita": "[D006, p. 13]",
+      "texto": "Dentro de las carnes \nse destacan los vacunos, cerdos, aves, caprinos y productos de \nla pesca fluvial. También se resalta dentro de la alimentación \nla leche y el queso y entre las frutas los cítricos, banano, papaya, \nmango durazno, curuba, guanábana, maracuyá y lulo. Por su gran \ndiversidad climática y cultural se divide en subregiones: Altiplano \nCundiboyacense, Antioquia y Viejo Caldas, Nariño, Santanderes, \nTolima y Huila; y Valle del Cauca. El altiplano cundiboyacense se encuentra dentro de la Cordillera \nOriental, y está conformado por mesetas y valles situados entre \nlos 2600 y 2800 m.s.n.m.. Sus suelos, la ausencia de estaciones y la \npresencia de períodos lluviosos y secos, favorecen la producción \nagrícola.",
+      "posicion": 5,
+      "puntaje": -0.7438,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D023-S0003",
+      "doc_id": "D023",
+      "titulo": "Changua",
+      "localizador": "sec. Origen, frag. 2",
+      "cita": "[D023, sec. Origen, frag. 2]",
+      "texto": "La changua (de las palabras muiscas , xie y nygua ​) se prepara fácilmente usando pocos ingredientes: leche , huevos , cebolla , sal , tostadas , mantequilla y cilantro . Es de destacar que existen variaciones de la changua, por ejemplo, en Santander se hace con leche cruda.",
+      "posicion": 6,
+      "puntaje": -0.8604,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "Los ingredientes de la changua son huevos, leche de vaca, calado, agua y hojas de cilantro picadas [D023, sec. Introducción, frag. 1]. También se puede preparar usando leche, huevos, cebolla, sal, tostadas, mantequilla y cilantro [D023, sec. Origen, frag. 2].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D023, sec. Introducción, frag. 1]",
+    "[D023, sec. Origen, frag. 2]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D023-S0001",
+    "D023-S0002",
+    "D033-S0007",
+    "D031-S0009",
+    "D006-S0031",
+    "D023-S0003"
+  ],
+  "mapa_citas": {
+    "[D023, sec. Introducción, frag. 1]": [
+      "D023-S0001"
+    ],
+    "[D023, sec. Origen, frag. 1]": [
+      "D023-S0002"
+    ],
+    "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+      "D033-S0007"
+    ],
+    "[D031, sec. Colombia, frag. 1]": [
+      "D031-S0009"
+    ],
+    "[D006, p. 13]": [
+      "D006-S0031"
+    ],
+    "[D023, sec. Origen, frag. 2]": [
+      "D023-S0003"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D023, sec. Introducción, frag. 1]",
+      "[D023, sec. Origen, frag. 2]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D023, sec. Introducción, frag. 1]": [
+        "D023-S0001"
+      ],
+      "[D023, sec. Origen, frag. 1]": [
+        "D023-S0002"
+      ],
+      "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+        "D033-S0007"
+      ],
+      "[D031, sec. Colombia, frag. 1]": [
+        "D031-S0009"
+      ],
+      "[D006, p. 13]": [
+        "D006-S0031"
+      ],
+      "[D023, sec. Origen, frag. 2]": [
+        "D023-S0003"
+      ]
+    },
+    "ids_enviados": [
+      "D023-S0001",
+      "D023-S0002",
+      "D033-S0007",
+      "D031-S0009",
+      "D006-S0031",
+      "D023-S0003"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "Los ingredientes de la changua son huevos, leche de vaca, calado, agua y hojas de cilantro picadas [D023, sec. Introducción, frag. 1]. También se puede preparar usando leche, huevos, cebolla, sal, tostadas, mantequilla y cilantro [D023, sec. Origen, frag. 2].",
+  "latencia_s": 6.56,
+  "llamadas_llm": 4,
+  "traza_id": "01a2595f-935e-740a-b0f0-2b3cb54c8d7e",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Cuáles son los ingredientes principales de la changua del altiplano cundiboyacense?"
+          },
+          "id": "call_1661568170470979620",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: La evidencia obtenida detalla claramente los ingredientes principales de la changua del altiplano cundiboyacense (huevos, leche, agua, calado o tostadas, cebolla, cilantro, sal y mantequilla).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

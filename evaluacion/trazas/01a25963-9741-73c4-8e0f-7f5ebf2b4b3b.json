@@ -1,0 +1,514 @@
+{
+  "consulta": "¿Qué ingredientes unen la masa del pandebono y cómo se incorpora el huevo en la arepa de huevo?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta tiene dos partes independientes sobre recetas distintas de la cocina colombiana.",
+  "subconsultas": [
+    "¿Qué ingredientes unen la masa del pandebono?",
+    "¿Cómo se incorpora el huevo en la arepa de huevo?"
+  ],
+  "llamadas": 3,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Qué ingredientes unen la masa del pandebono?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Qué ingredientes unen la masa del pandebono?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D024-S0001",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D024, sec. Introducción, frag. 1]",
+            "texto": "Pandebono a medio hornear\nEl pandebono es un amasijo característico del departamento del Valle del Cauca y que también se prepara en toda Colombia . Su origen es de la región del Valle del Cauca , en la antigua vía que conducía de Cali a Buenaventura . Aunque es llamado pan, no lo es en realidad.",
+            "posicion": 1,
+            "puntaje": 0.01623,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 2,
+            "puntaje": 0.01563,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 9
+          },
+          {
+            "chunk_id": "D026-S0030",
+            "doc_id": "D026",
+            "titulo": "Buñuelo",
+            "localizador": "sec. Venezuela, frag. 2",
+            "cita": "[D026, sec. Venezuela, frag. 2]",
+            "texto": "En paralelo, se prepara un melado de azúcar o preferiblemente de papelón, pero la mayoría lo acompañan con miel. También consisten en una pasta de harina mezclada con huevo , leche y levadura , que se fríe en abundante aceite y puede ir acompañada de otros ingredientes. Hay distintas clases de buñuelos: de viento (sin ingredientes adicionales, con tan solo la masa), de bacalao , calabaza , manzana , piña , queso y yuca .",
+            "posicion": 3,
+            "puntaje": 0.01541,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 2
+          },
+          {
+            "chunk_id": "D022-S0022",
+            "doc_id": "D022",
+            "titulo": "Mondongo",
+            "localizador": "sec. Venezuela, frag. 1",
+            "cita": "[D022, sec. Venezuela, frag. 1]",
+            "texto": "El mondongo o sopa de mondongo es básicamente una sopa o hervido cuyo ingrediente principal es la panza de res (callos), la cual es previamente limpiada y picada en pequeños cuadros, de unos 2 centímetros de lado, y cocinados en olla junto con diversos ingredientes como: papas , garbanzos, ñame , ocumo , yuca , zanahoria o bolitas de masa de harina de maíz precocida. Incluso se suele también agregar plátano maduro (principalmente en Oriente).",
+            "posicion": 4,
+            "puntaje": 0.01292,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 17,
+            "rango_bm25": 18
+          },
+          {
+            "chunk_id": "D022-S0016",
+            "doc_id": "D022",
+            "titulo": "Mondongo",
+            "localizador": "sec. Panamá, frag. 1",
+            "cita": "[D022, sec. Panamá, frag. 1]",
+            "texto": "El mondongo en Panamá se cocina con cebolla , ajo , sal , pimienta negra , salsa de tomate, culantro , guisantes ; normalmente se acompaña con arroz blanco. En Panamá es muy común que todas las comidas estén muy condimentas con culantro en los platos típicos de este país.",
+            "posicion": 5,
+            "puntaje": 0.00952,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 3,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D018-S0030",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Otros ingredientes, frag. 2",
+            "cita": "[D018, sec. Otros ingredientes, frag. 2]",
+            "texto": "Mantequilla o Aceite : su adición mejora la textura y el sabor de la masa. También se emplean para engrasar la plancha o sartén donde se cocinan las arepas. Azúcar o panela : utilizadas en la preparación de arepas dulces, especialmente como acompañamiento del café o chocolate caliente. Huevo : al mezclarse con la masa, aporta cohesión y un sabor más intenso. Chicharrón : en ciertas regiones se incorpora chicharrón a la masa, lo que le confiere sabor salado y textura crujiente. Plátano maduro : en algunas zonas se mezcla plátano maduro con la masa para producir arepas dulces con notas afrutadas.",
+            "posicion": 6,
+            "puntaje": 0.00937,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": null
+          }
+        ]
+      },
+      "segundos": 0.03
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D019-S0001",
+            "doc_id": "D019",
+            "titulo": "Arepa de huevo",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D019, sec. Introducción, frag. 1]",
+            "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+            "posicion": 1,
+            "puntaje": 0.01639,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D018-S0033",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Rellenos, frag. 3",
+            "cita": "[D018, sec. Rellenos, frag. 3]",
+            "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+            "posicion": 2,
+            "puntaje": 0.01587,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 3,
+            "rango_bm25": 3
+          },
+          {
+            "chunk_id": "D018-S0038",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 2",
+            "cita": "[D018, sec. Colombia, frag. 2]",
+            "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+            "posicion": 3,
+            "puntaje": 0.01574,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": 6
+          },
+          {
+            "chunk_id": "D018-S0046",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Valor nutricional, frag. 2",
+            "cita": "[D018, sec. Valor nutricional, frag. 2]",
+            "texto": "​ ​ ​ Aunque en menor proporción, aporta proteínas , un macronutriente esencial para diversos procesos metabólicos. ​ Además, suministra minerales como calcio , hierro , sodio , potasio , magnesio y yodo , así como vitaminas A , B 1 , B 6 , E , K y folato . ​ ​\nEl contenido nutricional varía según el tipo de arepa y sus ingredientes. Por ejemplo, la arepa tela de la región paisa de Colombia, en su forma básica, contiene alrededor de 170 kilocalorías y 30 gramos de carbohidratos por porción. ​ La arepa de huevo, al incluir huevo y prepararse mediante fritura, puede alcanzar las 300 kilocalorías por cada 100 gramos. ​ La arepa boyacense, elaborada con harina de trigo, queso y panela, puede aportar cerca de 250 kilocalorías por cada 100 gramos. ​ En términos generales, una arepa asada de tamaño mediano (100 g) aporta aproximadamente 168 kilocalorías, 3,8 g de proteínas, 0,6 g de grasas, 40,5 g de carbohidratos y 3,6 g de fibra. ​ Comparada con el pan blanco, la arepa de maíz puede contener menos calorías. ​",
+            "posicion": 4,
+            "puntaje": 0.01535,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 7
+          },
+          {
+            "chunk_id": "D018-S0030",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Otros ingredientes, frag. 2",
+            "cita": "[D018, sec. Otros ingredientes, frag. 2]",
+            "texto": "Mantequilla o Aceite : su adición mejora la textura y el sabor de la masa. También se emplean para engrasar la plancha o sartén donde se cocinan las arepas. Azúcar o panela : utilizadas en la preparación de arepas dulces, especialmente como acompañamiento del café o chocolate caliente. Huevo : al mezclarse con la masa, aporta cohesión y un sabor más intenso. Chicharrón : en ciertas regiones se incorpora chicharrón a la masa, lo que le confiere sabor salado y textura crujiente. Plátano maduro : en algunas zonas se mezcla plátano maduro con la masa para producir arepas dulces con notas afrutadas.",
+            "posicion": 5,
+            "puntaje": 0.01489,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 6,
+            "rango_bm25": 9
+          },
+          {
+            "chunk_id": "D018-S0037",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D018, sec. Colombia, frag. 1]",
+            "texto": "Véase también: Anexo:Preparaciones regionales de arepa en Colombia\nArepa de huevo tradicional de la costa Caribe ​. La arepa en Colombia se manifiesta en una amplia diversidad de formas, sabores y texturas, reflejando la riqueza cultural y geográfica del país. Cada región ha desarrollado su propia versión, adaptándola a los ingredientes y las tradiciones locales. La arepa tela, originaria de la región paisa , es quizás la más emblemática. Se caracteriza por ser delgada, generalmente sin sal, y se consume a cualquier hora del día, a menudo acompañada de mantequilla y queso. Su importancia cultural es tal que en Medellín se celebra anualmente la feria La arepa invita . ​\nLa arepa boyacense , proveniente de la región de Boyacá , es notablemente diferente. Es una arepa gruesa y dulce, elaborada con harina de maíz amarillo y queso, y a menudo horneada.",
+            "posicion": 6,
+            "puntaje": 0.01484,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 8
+          }
+        ]
+      },
+      "segundos": 0.03
+    },
+    {
+      "n": 3,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "pandebono almidón de yuca queso costeño cuajada ingredientes masa",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "pandebono almidón de yuca queso costeño cuajada ingredientes masa",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D024-S0004",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Etimología, frag. 2",
+            "cita": "[D024, sec. Etimología, frag. 2]",
+            "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+            "posicion": 1,
+            "puntaje": 0.01609,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": 4
+          },
+          {
+            "chunk_id": "D001-S0653",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 236",
+            "cita": "[D001, p. 236]",
+            "texto": "De manera generalizada, la población identifica la mayoría de alimentos representados en \nel ícono. Sin embargo, algunos alimentos generan incertidumbre y no son nombrados y otros \nson nombrados de diferentes maneras. Por cada división los alimentos identificados son: \n y División amarilla:\nAlimentos identificados por su nombre: papa, yuca, plátano, maíz, pan tajado, \narepa. Alimentos identificados con varios nombres: \n• Cubios, arracacha, apio, papa, batata, jengibre. • Ñame, yuca, malanga, batata, remolacha, arracacha, apio. Alimentos no identificados: \nAlimento en forma cilíndrica y alargada sobre un plato rojo. Alimento en tonos negros y blancos dispuesto irregularmente sobre un plato. y División azul\nAlimentos identificados por su nombre: kumis/yogurt y leche. Alimentos identificados con varios nombres: \n• Torta de queso, queso “navideño”, queso crema, queso fundido, queso holandés, \nqueso parmesano, queso mozzarella, queso cheddar y queso amarillo. • Barra de mantequilla, queso en bloque/prensado, queso “chicludo”, queso \ncosteño, queso blanco y torta. • Mantequilla, queso mozzarella, queso sánduche, queso doble crema, “lonchitas”, \ngalletas, galletas con mantequilla, “panelitas” de leche. • Queso costeño, queso chocoano, queso campesino y cuajada. Alimentos no identificados: Ninguno. y División roja: \nAlimentos identificados por su nombre: pescado, carne de res, pollo y huevos. Alimentos identificados con varios nombres:",
+            "posicion": 2,
+            "puntaje": 0.01572,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 3
+          },
+          {
+            "chunk_id": "D024-S0002",
+            "doc_id": "D024",
+            "titulo": "Pandebono",
+            "localizador": "sec. Introducción, frag. 2",
+            "cita": "[D024, sec. Introducción, frag. 2]",
+            "texto": "Se encuentra en forma redonda y de rosca, si bien el tradicional tiene forma de tira corta. En su preparación no se utiliza harina de trigo, sino fécula de maíz , junto con almidón de yuca fermentado, queso y huevo . Luego de amasarse, se forman pequeñas porciones, usualmente achatadas que posteriormente se hornean. Se utiliza para acompañar desayunos, meriendas en las tardes o en cualquier momento del día.",
+            "posicion": 3,
+            "puntaje": 0.01415,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 7,
+            "rango_bm25": 17
+          },
+          {
+            "chunk_id": "D028-S0026",
+            "doc_id": "D028",
+            "titulo": "Empanada",
+            "localizador": "sec. América, frag. 14",
+            "cita": "[D028, sec. América, frag. 14]",
+            "texto": "En la Costa Atlántica , las empanadas se hacen con masa de maíz amarillo o blanco o de harina de maíz. Se rellenan con queso costeño , carne molida o pollo y se fríen en aceite. Se consumen tanto en el desayuno como la cena y también se venden como comida rápida. La venta callejera de empanadas caseras constituye una fuente de ingresos para muchas familias. Los pastelitos son un tipo de empanadas que se hacen con masa de hojaldre o de harina de trigo. Están rellenos con pollo, queso o carne y pueden tener forma de media luna, circular o rectangular. En el departamento de Santander , las empanadas se caracterizan por estar hechas con masa de harina de trigo. El relleno tradicional es arroz, carne picada, cilantro y, a veces, huevo duro picado. Otras variedades son arroz y pollo, pollo, \"hawaianas\" (piña, queso y jamón), queso y champiñones, \"contemporánea\" (queso cheddar, aceitunas y cordero), rancheras (salchicha, jalapeños y queso), marinera (pulpo, queso parmesano y salsa marinera) y queso azul. Hay también empanadas hechas con masa de yuca , rellenadas tradicionalmente con arroz y carne picada o con arroz, pollo y huevo duro picado. En el departamento de Cauca , particularmente en la ciudad de Popayán , se elaboran empanadas de pipián , un guiso hecho con papas coloradas, hogao , maní tostado, huevos duros y achiote . ​",
+            "posicion": 4,
+            "puntaje": 0.01356,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 20,
+            "rango_bm25": 6
+          },
+          {
+            "chunk_id": "D049-S0025",
+            "doc_id": "D049",
+            "titulo": "Manihot esculenta (yuca)",
+            "localizador": "sec. Ecuador, frag. 2",
+            "cita": "[D049, sec. Ecuador, frag. 2]",
+            "texto": "Asimismo, se utiliza el almidón extraído de la yuca para la elaboración del \"pan de yuca\" o \"pan de almidón\", que en Manabí es costumbre como desayuno o merienda acompañado con café, y que suele ser degustado con yogur o aguas aromáticas. En la Amazonia de Ecuador se usa para beber y comer todos los días.[cita requerida]",
+            "posicion": 5,
+            "puntaje": 0.01335,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 17,
+            "rango_bm25": 12
+          },
+          {
+            "chunk_id": "D049-S0024",
+            "doc_id": "D049",
+            "titulo": "Manihot esculenta (yuca)",
+            "localizador": "sec. Ecuador, frag. 1",
+            "cita": "[D049, sec. Ecuador, frag. 1]",
+            "texto": "La yuca es muy típica en platos costeños, de los cuales destaca el \"encebollado\", del que la yuca es el elemento principal, se acompaña con pescado (albacora, bonito o atún) en un caldo especial, y también se acompaña con plátano verde frito (chifles), limón, aceite, ají y pan. También se la utiliza para la elaboración de \"muchines\", que son un tipo de bollos fritos elaborados con yuca rallada o hervida (Manabí), rellenos de queso fresco.",
+            "posicion": 6,
+            "puntaje": 0.00968,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": null
+          }
+        ]
+      },
+      "segundos": 0.03
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D024-S0001",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D024, sec. Introducción, frag. 1]",
+      "texto": "Pandebono a medio hornear\nEl pandebono es un amasijo característico del departamento del Valle del Cauca y que también se prepara en toda Colombia . Su origen es de la región del Valle del Cauca , en la antigua vía que conducía de Cali a Buenaventura . Aunque es llamado pan, no lo es en realidad.",
+      "posicion": 1,
+      "puntaje": 0.01623,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D019-S0001",
+      "doc_id": "D019",
+      "titulo": "Arepa de huevo",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D019, sec. Introducción, frag. 1]",
+      "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+      "posicion": 1,
+      "puntaje": 0.01639,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 1,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D024-S0004",
+      "doc_id": "D024",
+      "titulo": "Pandebono",
+      "localizador": "sec. Etimología, frag. 2",
+      "cita": "[D024, sec. Etimología, frag. 2]",
+      "texto": "La tradición oral unió los términos para popularizarlo como ‘el pandebono’. \"El único comestible que se encuentra en las escasas viviendas junto al camino Dagua, es una especie de torta de maíz amasada con huevos, llamada por los arrieros Pan de Bono\" ​\n\"Era consumido por todos, la gente que venía de trabajar compraba para tomar con café, porque en esos tiempos fue en los que se empezaba a sembrar mucho café por acá. Todo se bajaba con café.\"\nLos registros históricos con algo de validez apuntan a que fue Genoveva, la matrona-cocinera de la hacienda el Bono, que buscando darle mayor valor alimenticio y sensorial al pan tradicional, le agregó almidón de yuca, luego maíz, y queso. Además, para los jornaleros, el pandebono representaba un alimento de mayor consistencia, a mitad de camino entre un entremés y una comida, capaz de aguantar en el morral todo un día.",
+      "posicion": 1,
+      "puntaje": 0.01609,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": 4,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D018-S0033",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Rellenos, frag. 3",
+      "cita": "[D018, sec. Rellenos, frag. 3]",
+      "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+      "posicion": 2,
+      "puntaje": 0.01587,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 3,
+      "rango_bm25": 3,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D001-S0653",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 236",
+      "cita": "[D001, p. 236]",
+      "texto": "De manera generalizada, la población identifica la mayoría de alimentos representados en \nel ícono. Sin embargo, algunos alimentos generan incertidumbre y no son nombrados y otros \nson nombrados de diferentes maneras. Por cada división los alimentos identificados son: \n y División amarilla:\nAlimentos identificados por su nombre: papa, yuca, plátano, maíz, pan tajado, \narepa. Alimentos identificados con varios nombres: \n• Cubios, arracacha, apio, papa, batata, jengibre. • Ñame, yuca, malanga, batata, remolacha, arracacha, apio. Alimentos no identificados: \nAlimento en forma cilíndrica y alargada sobre un plato rojo. Alimento en tonos negros y blancos dispuesto irregularmente sobre un plato. y División azul\nAlimentos identificados por su nombre: kumis/yogurt y leche. Alimentos identificados con varios nombres: \n• Torta de queso, queso “navideño”, queso crema, queso fundido, queso holandés, \nqueso parmesano, queso mozzarella, queso cheddar y queso amarillo. • Barra de mantequilla, queso en bloque/prensado, queso “chicludo”, queso \ncosteño, queso blanco y torta. • Mantequilla, queso mozzarella, queso sánduche, queso doble crema, “lonchitas”, \ngalletas, galletas con mantequilla, “panelitas” de leche. • Queso costeño, queso chocoano, queso campesino y cuajada. Alimentos no identificados: Ninguno. y División roja: \nAlimentos identificados por su nombre: pescado, carne de res, pollo y huevos. Alimentos identificados con varios nombres:",
+      "posicion": 2,
+      "puntaje": 0.01572,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": 3,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D026-S0030",
+      "doc_id": "D026",
+      "titulo": "Buñuelo",
+      "localizador": "sec. Venezuela, frag. 2",
+      "cita": "[D026, sec. Venezuela, frag. 2]",
+      "texto": "En paralelo, se prepara un melado de azúcar o preferiblemente de papelón, pero la mayoría lo acompañan con miel. También consisten en una pasta de harina mezclada con huevo , leche y levadura , que se fríe en abundante aceite y puede ir acompañada de otros ingredientes. Hay distintas clases de buñuelos: de viento (sin ingredientes adicionales, con tan solo la masa), de bacalao , calabaza , manzana , piña , queso y yuca .",
+      "posicion": 3,
+      "puntaje": 0.01541,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 7,
+      "rango_bm25": 2,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "parcial",
+  "respuesta": "La masa del pandebono se amasa con huevos [D024, sec. Etimología, frag. 2], además de almidón de yuca, maíz y queso [D024, sec. Etimología, frag. 2]. No hay evidencia disponible en el texto sobre cómo se incorpora el huevo en la arepa de huevo.\nSin evidencia suficiente: Cómo se incorpora el huevo en la arepa de huevo",
+  "partes_sin_evidencia": [
+    "Cómo se incorpora el huevo en la arepa de huevo"
+  ],
+  "citas_usadas": [
+    "[D024, sec. Etimología, frag. 2]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D024-S0001",
+    "D019-S0001",
+    "D024-S0004",
+    "D018-S0033",
+    "D001-S0653",
+    "D026-S0030"
+  ],
+  "mapa_citas": {
+    "[D024, sec. Introducción, frag. 1]": [
+      "D024-S0001"
+    ],
+    "[D019, sec. Introducción, frag. 1]": [
+      "D019-S0001"
+    ],
+    "[D024, sec. Etimología, frag. 2]": [
+      "D024-S0004"
+    ],
+    "[D018, sec. Rellenos, frag. 3]": [
+      "D018-S0033"
+    ],
+    "[D001, p. 236]": [
+      "D001-S0653"
+    ],
+    "[D026, sec. Venezuela, frag. 2]": [
+      "D026-S0030"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D024, sec. Etimología, frag. 2]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D024, sec. Introducción, frag. 1]": [
+        "D024-S0001"
+      ],
+      "[D019, sec. Introducción, frag. 1]": [
+        "D019-S0001"
+      ],
+      "[D024, sec. Etimología, frag. 2]": [
+        "D024-S0004"
+      ],
+      "[D018, sec. Rellenos, frag. 3]": [
+        "D018-S0033"
+      ],
+      "[D001, p. 236]": [
+        "D001-S0653"
+      ],
+      "[D026, sec. Venezuela, frag. 2]": [
+        "D026-S0030"
+      ]
+    },
+    "ids_enviados": [
+      "D024-S0001",
+      "D019-S0001",
+      "D024-S0004",
+      "D018-S0033",
+      "D001-S0653",
+      "D026-S0030"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "La masa del pandebono se amasa con huevos [D024, sec. Etimología, frag. 2], además de almidón de yuca, maíz y queso [D024, sec. Etimología, frag. 2]. No hay evidencia disponible en el texto sobre cómo se incorpora el huevo en la arepa de huevo.",
+  "latencia_s": 8.97,
+  "llamadas_llm": 6,
+  "traza_id": "01a25963-9741-73c4-8e0f-7f5ebf2b4b3b",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Qué ingredientes unen la masa del pandebono?"
+          },
+          "id": "call_6325268975870197114",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Cómo se incorpora el huevo en la arepa de huevo?"
+          },
+          "id": "call_11328113478890700449",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "pandebono almidón de yuca queso costeño cuajada ingredientes masa",
+            "usar_hyde": false
+          },
+          "id": "call_7677717467140986301",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA SUFICIENTE: \n- Ingredientes que unen la masa del pandebono: fécula de maíz, almidón de yuca fermentado, queso y huevo (D024).\n- Cómo se incorpora el huevo en la arepa de huevo: durante la fritura se le introduce un huevo crudo a la arepa de maíz para que se cocine en su interior (D018).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

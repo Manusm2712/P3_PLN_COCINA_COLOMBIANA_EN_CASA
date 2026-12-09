@@ -136,9 +136,9 @@ Fuente: [FSIS FoodKeeper Data](https://catalog.data.gov/dataset/fsis-foodkeeper-
 RECONSTRUIR_INDICES = False
 ```
 
-Los índices FAISS se encuentran incluidos en el repositorio, lo que permite reutilizar los embeddings existentes y conservar los identificadores de los fragmentos.
+Los índices FAISS y sus fragmentos se incluyen en la entrega. Contienen los embeddings del corpus y conservan los identificadores usados en las citas y en la evaluación. Para reproducir la práctica, ejecutar el cuaderno desde la raíz del repositorio con ambos índices completos. Si falta un archivo del índice, el cuaderno se detiene e indica cuál recuperar.
 
-Durante la primera ejecución pueden descargarse los modelos de embeddings y reranking. Esta descarga no implica reconstruir los índices del corpus.
+El cuaderno utiliza `intfloat/multilingual-e5-small` para convertir las nuevas consultas en vectores y `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1` para reordenar los candidatos. Los pesos de estos modelos se reutilizan desde la caché de Hugging Face si ya están disponibles. Si faltan en el equipo, la primera ejecución requiere acceso a Hugging Face para obtenerlos. Los vectores de los documentos se siguen cargando desde FAISS.
 
 En caso de necesitar reconstruir los índices, establecer explícitamente `RECONSTRUIR_INDICES = True`. La construcción puede tardar varios minutos.
 
@@ -270,4 +270,18 @@ Las capturas de las instrucciones y las respuestas antes y después se encuentra
 
 ## Evaluación del sistema
 
-El protocolo de evaluación se desarrolla en la Parte B del cuaderno `practica3.ipynb`. Los conjuntos de preguntas, resultados y métricas de recuperación y generación se organizan en la carpeta `evaluacion/`.
+La Parte B de `practica3.ipynb` compara búsqueda híbrida y reranking sobre el mismo índice semántico. El conjunto de referencia incluye nueve preguntas con evidencia (tres por ruta de recuperación), tres casos de evidencia insuficiente y un caso de aclaración. Para las preguntas compuestas se anotaron respuestas esperadas y pasajes por cada parte.
+
+| Evidencia | Contenido |
+| --- | --- |
+| `evaluacion/preguntas_referencia.json` | Preguntas, respuestas esperadas e identificadores de documento, localizador y fragmento. |
+| `evaluacion/trazas/` | Trazas locales y capturas de la Parte A. La sección B.3 comenta cuatro de estos casos. |
+| `evaluacion/resultados/<firma>/` | Salida que genera la Parte B. Incluye las consultas fijas, resultados por pregunta, métricas de recuperación, respuestas, juicios y costos de ejecución. |
+
+### Reproducción de la evaluación
+
+1. Seleccionar el kernel `.venv` en Visual Studio Code y ejecutar el cuaderno en orden con `RECONSTRUIR_INDICES = False` y `EJECUTAR_PARTE_B = True`.
+2. Consultar los CSV de la carpeta de resultados. La prueba controlada compara las listas devueltas para las mismas consultas. La prueba de extremo a extremo evalúa la evidencia final elegida por el agente y la respuesta que recibe el usuario.
+3. Revisar las tres respuestas de `muestra_revision_manual.csv`, registrar los puntajes y observaciones en `revision_manual.csv` y ejecutar de nuevo B.2.4 para ver la diferencia con el juez automático.
+
+Volver a ejecutar con la misma configuración permite retomar un lote incompleto. Cambiar `REPLICA_B` inicia una medición independiente. El juez utiliza una instancia separada y por defecto comparte el modelo del generador. Las variables `JUEZ_PROVIDER` y `JUEZ_MODEL` permiten seleccionar otro modelo mediante el archivo `.env`.

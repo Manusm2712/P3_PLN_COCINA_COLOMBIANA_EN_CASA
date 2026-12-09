@@ -1,0 +1,23 @@
+{
+  "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "aclaracion",
+  "motivo_ruta": "La pregunta pide un dato operativo y de ventas en tiempo real de un establecimiento específico que no pertenece al recetario o conocimiento general de cocina.",
+  "subconsultas": [],
+  "llamadas": 0,
+  "pendientes_ruta": [
+    "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?"
+  ],
+  "resultados_herramientas": [],
+  "motivo_terminacion": "falta un dato imprescindible",
+  "tipo_respuesta": "aclaracion",
+  "respuesta": "¿Te refieres a los datos internos de ventas del restaurante o buscas una estimación general de porciones por receta?",
+  "latencia_s": 2.25,
+  "llamadas_llm": 1,
+  "traza_id": "01a25964-472d-7d5f-9c62-661418ccf457",
+  "decisiones_react": [],
+  "agentes": [
+    "agente_enrutador"
+  ]
+}

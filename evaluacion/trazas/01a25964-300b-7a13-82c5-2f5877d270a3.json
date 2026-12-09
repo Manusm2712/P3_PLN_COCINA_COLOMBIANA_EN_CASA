@@ -1,0 +1,291 @@
+{
+  "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+  "indice": "semantico",
+  "estrategia": "hibrida",
+  "ruta": "directa",
+  "motivo_ruta": "La pregunta es específica sobre un dato puntual y concreto de un restaurante, por lo que una búsqueda directa es adecuada.",
+  "subconsultas": [],
+  "llamadas": 1,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D016-S0001",
+            "doc_id": "D016",
+            "titulo": "Ajiaco",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D016, sec. Introducción, frag. 1]",
+            "texto": "Ajiaco hace referencia a:\nEl ajiaco , caldo típico de Chile que se prepara con carne asada , papas , zanahorias , cebolla , huevo , orégano y comino . El ajiaco , sopa típica de la región de Bogotá, Colombia. El ajiaco criollo , sopa típica de Cuba. El ajiaco , guiso peruano.",
+            "posicion": 1,
+            "puntaje": 0.01538,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 8,
+            "rango_bm25": 1
+          },
+          {
+            "chunk_id": "D033-S0007",
+            "doc_id": "D033",
+            "titulo": "Gastronomía de Colombia",
+            "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+            "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+            "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+            "posicion": 2,
+            "puntaje": 0.01464,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 4,
+            "rango_bm25": 16
+          },
+          {
+            "chunk_id": "D006-S0089",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 56",
+            "cita": "[D006, p. 56]",
+            "texto": "55\n• Casa Editorial El Tiempo. (2008). Así sabe el Caribe. Bogotá, Colombia: \nCasa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben Antioquia y el Eje Cafetero. Bogotá, Colombia: Casa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben Huila y Tolima. Bogotá, \nColombia: Casa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben los Santanderes. Bogotá, \nColombia: Casa Editorial El Tiempo. • Hoyos L. (2008). Alimentos Autóctonos y Recetas Amazónicas. Bogotá, \nColombia: Naturaleza y Vida. • Ministerio de Cultura – Fundación ACUA.",
+            "posicion": 3,
+            "puntaje": 0.01397,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 12,
+            "rango_bm25": 11
+          },
+          {
+            "chunk_id": "D001-S0289",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 109",
+            "cita": "[D001, p. 109]",
+            "texto": "Carnes, huevos, \nleguminosas secas, \nfrutos secos y semillas\nCarnes\n y Rojas y blancas\n y Pescado y frutos de mar\n y Vísceras (todos los \nanimales) Incluye mezclas vegetales\nHuevos\nLeguminosas secas y mezclas \nvegetales\nFrutos secos y semillas\nV. Grasas\nPoliinsaturadas\nEste grupo incluye coco, aguacate, \nmantequilla, crema de leche, chocolate \namargo, tocino y tocineta\nMonoinsaturadas\nSaturadas\nVI. Azúcares\nAzúcares simples Este grupo incluye confites, chocolatinas, \nchocolate con azúcar, postres, helados, \nmermeladas, bebidas azucaradas, panadería \ndulce. Dulces y postres\nPara la elaboración del ícono se contó con el apoyo de una empresa de diseño gráfico que \npresentó varias propuestas al CTNGA, las cuales se fueron corrigiendo y mejorando con los \naportes de los miembros del mismo. Finalmente, el CTNGA decidió que el ícono que mejor representaba el mensaje de las GABA \npara Colombia era el “plato” que se presenta a continuación, el cual, junto con los mensajes, \nfue validado en las pruebas de campo.",
+            "posicion": 4,
+            "puntaje": 0.00984,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 1,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D001-S0698",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 252",
+            "cita": "[D001, p. 252]",
+            "texto": "32 322\n2\n252\nGuías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años\nMensajes\nDe la misma manera que con el ícono, se realizó el proceso de validación de los mensajes. A continuación se presentan los resultados y se incorporan las categorías de beneficios y \ncomunicabilidad. Para cada mensaje se analizarán las categorías relacionadas a continuación: Comprensión, \naceptabilidad, aproximación a la conducta, factibilidad de implementarlo, beneficios, \nsugerencias y comunicabilidad. Mensaje 1: \nConsuma alimentos naturales y variados como lo indica \nel \"Plato Colombiano Saludable\"\nComprensión\nSe comprendió que el mensaje dice que no es necesario suprimir ningún tipo de alimento, \npero que es mejor variarlos y medir las proporciones en que se consumen. No se \ncomprendió la idea de “Plato Colombiano Saludable”, como una referencia directa al ícono \nque acompaña los mensajes. Este nombre se relacionó con platos típicos como bandeja \npaisa, tamal, lechona y ajiaco, y en segundo lugar con la variedad de productos que se \nconsiguen en Colombia:\n“Donde quiera que nosotros estemos, los colombianos tenemos productos \ndistintos pero reconocibles; o sea que la persona donde quiera que esté \nfuera de Colombia, vea el plato arreglado en la mesa y diga: Ah! Este \nplato es colombiano porque está el arroz que no falta, que la sopa como \nel ajiaco o la bandeja paisa... seleccionando las características que tiene”.",
+            "posicion": 5,
+            "puntaje": 0.00968,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 2,
+            "rango_bm25": null
+          },
+          {
+            "chunk_id": "D001-S0383",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 149",
+            "cita": "[D001, p. 149]",
+            "texto": "Dicha estrategia debe abordar cinco entornos prioritarios para la alimentación de la \npoblación colombiana mayor de dos años: familiar, educativo, laboral, universitario y espacio \npúblico (restaurantes y ventas callejeras de alimentos). Además, debe tener en cuenta \notros públicos directamente relacionados con la alimentación tales como nutricionistas \ndietistas, médicos, enfermeras, ingenieros de alimentos y personas vinculadas al sector de \nla gastronomía como dueños de restaurantes y cocineros o chefs. La estrategia inicialmente \nabordará el escenario familiar, por ser este en el cual convergen personas de diversos \ngrupos de edad es la base para forjar hábitos y estilos de vida saludables. Un análisis de \neste escenario en términos de las categorías del mercadeo social, realizado por el CTNGA, \narrojó el siguiente resultado:\nProducto \nEl Plato saludable de la Familia Colombiana y sus nueve mensajes de las GABA. Precio\nLos costos asociados al producto tienen que ver con adquisición de información, desarrollo \nde destrezas, tiempo y dinero para la selección, compra, preparación y consumo de alimentos \nsaludables; además del costo de dejar de consumir o reducir el consumo de alimentos que \nentregan satisfacción, ahorro de tiempo y esfuerzo, pero que no son saludables. Por su parte, \nlos beneficios están asociados al autocuidado y el cuidado: “si usted y su familia consumen \nalimentos frescos y variados, en las proporciones diarias que indica el Plato saludable de la",
+            "posicion": 6,
+            "puntaje": 0.00952,
+            "tipo_puntaje": "RRF ponderado",
+            "rango_denso": 3,
+            "rango_bm25": null
+          }
+        ]
+      },
+      "segundos": 0.04
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D016-S0001",
+      "doc_id": "D016",
+      "titulo": "Ajiaco",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D016, sec. Introducción, frag. 1]",
+      "texto": "Ajiaco hace referencia a:\nEl ajiaco , caldo típico de Chile que se prepara con carne asada , papas , zanahorias , cebolla , huevo , orégano y comino . El ajiaco , sopa típica de la región de Bogotá, Colombia. El ajiaco criollo , sopa típica de Cuba. El ajiaco , guiso peruano.",
+      "posicion": 1,
+      "puntaje": 0.01538,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 8,
+      "rango_bm25": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D033-S0007",
+      "doc_id": "D033",
+      "titulo": "Gastronomía de Colombia",
+      "localizador": "sec. Bogotá y el Altiplano Cundiboyacense, frag. 1",
+      "cita": "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]",
+      "texto": "Plato tradicional de la gastronomía regional santafereña, el ajiaco cuenta con tres tipos de papa diferentes. La gastronomía bogotana y del altiplano cundiboyacense surge de los indígenas muiscas y las tradiciones europeas. Los muiscas consumían mazamorras de maíz y mazamorras de papa como alimentos tradicionales condimentados con guascas para darle un sabor especial. Con la llegada de europeos, se adicionó el pollo y otros condimentos que hicieron transformar las mazamorras en pucheros y luego desarrollaron diferentes tipos de platos y sopas populares como el ajiaco, sancocho, la mazamorra, mondongo, etc. La papa y la guasca son ingredientes autóctonos de la región Andina y específicamente de la zona comprendida hoy por Cundinamarca, Boyacá y parte de los Santanderes. ​ ​\nPlatos fuertes Ajiaco Lomo al trapo Sopa de arroz con mondongo (callos) Carne Oreada Crema de choclo Mute Boyacense Puchero Bogotano Caldo de pajarilla Tamal con chocolate Sobrebarriga con papas chorreadas Sopa de cuchuco de trigo, maíz o cebada Picada boyacense Cocido boyacense Indios (Tipo de envuelto propio de pueblos de Sotaquirá , Tuta en Boyacá ) Bebidas Jugo de feijoa Jugo de lulo Sorbete de curuba Masato Chicha Canelazo Chucula Chocolate santafereño con queso.",
+      "posicion": 2,
+      "puntaje": 0.01464,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 4,
+      "rango_bm25": 16,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D006-S0089",
+      "doc_id": "D006",
+      "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+      "localizador": "p. 56",
+      "cita": "[D006, p. 56]",
+      "texto": "55\n• Casa Editorial El Tiempo. (2008). Así sabe el Caribe. Bogotá, Colombia: \nCasa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben Antioquia y el Eje Cafetero. Bogotá, Colombia: Casa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben Huila y Tolima. Bogotá, \nColombia: Casa Editorial El Tiempo. • Casa Editorial El Tiempo. (2008). Así saben los Santanderes. Bogotá, \nColombia: Casa Editorial El Tiempo. • Hoyos L. (2008). Alimentos Autóctonos y Recetas Amazónicas. Bogotá, \nColombia: Naturaleza y Vida. • Ministerio de Cultura – Fundación ACUA.",
+      "posicion": 3,
+      "puntaje": 0.01397,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 12,
+      "rango_bm25": 11,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D001-S0289",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 109",
+      "cita": "[D001, p. 109]",
+      "texto": "Carnes, huevos, \nleguminosas secas, \nfrutos secos y semillas\nCarnes\n y Rojas y blancas\n y Pescado y frutos de mar\n y Vísceras (todos los \nanimales) Incluye mezclas vegetales\nHuevos\nLeguminosas secas y mezclas \nvegetales\nFrutos secos y semillas\nV. Grasas\nPoliinsaturadas\nEste grupo incluye coco, aguacate, \nmantequilla, crema de leche, chocolate \namargo, tocino y tocineta\nMonoinsaturadas\nSaturadas\nVI. Azúcares\nAzúcares simples Este grupo incluye confites, chocolatinas, \nchocolate con azúcar, postres, helados, \nmermeladas, bebidas azucaradas, panadería \ndulce. Dulces y postres\nPara la elaboración del ícono se contó con el apoyo de una empresa de diseño gráfico que \npresentó varias propuestas al CTNGA, las cuales se fueron corrigiendo y mejorando con los \naportes de los miembros del mismo. Finalmente, el CTNGA decidió que el ícono que mejor representaba el mensaje de las GABA \npara Colombia era el “plato” que se presenta a continuación, el cual, junto con los mensajes, \nfue validado en las pruebas de campo.",
+      "posicion": 4,
+      "puntaje": 0.00984,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 1,
+      "rango_bm25": null,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D001-S0698",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 252",
+      "cita": "[D001, p. 252]",
+      "texto": "32 322\n2\n252\nGuías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años\nMensajes\nDe la misma manera que con el ícono, se realizó el proceso de validación de los mensajes. A continuación se presentan los resultados y se incorporan las categorías de beneficios y \ncomunicabilidad. Para cada mensaje se analizarán las categorías relacionadas a continuación: Comprensión, \naceptabilidad, aproximación a la conducta, factibilidad de implementarlo, beneficios, \nsugerencias y comunicabilidad. Mensaje 1: \nConsuma alimentos naturales y variados como lo indica \nel \"Plato Colombiano Saludable\"\nComprensión\nSe comprendió que el mensaje dice que no es necesario suprimir ningún tipo de alimento, \npero que es mejor variarlos y medir las proporciones en que se consumen. No se \ncomprendió la idea de “Plato Colombiano Saludable”, como una referencia directa al ícono \nque acompaña los mensajes. Este nombre se relacionó con platos típicos como bandeja \npaisa, tamal, lechona y ajiaco, y en segundo lugar con la variedad de productos que se \nconsiguen en Colombia:\n“Donde quiera que nosotros estemos, los colombianos tenemos productos \ndistintos pero reconocibles; o sea que la persona donde quiera que esté \nfuera de Colombia, vea el plato arreglado en la mesa y diga: Ah! Este \nplato es colombiano porque está el arroz que no falta, que la sopa como \nel ajiaco o la bandeja paisa... seleccionando las características que tiene”.",
+      "posicion": 5,
+      "puntaje": 0.00968,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 2,
+      "rango_bm25": null,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D001-S0383",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 149",
+      "cita": "[D001, p. 149]",
+      "texto": "Dicha estrategia debe abordar cinco entornos prioritarios para la alimentación de la \npoblación colombiana mayor de dos años: familiar, educativo, laboral, universitario y espacio \npúblico (restaurantes y ventas callejeras de alimentos). Además, debe tener en cuenta \notros públicos directamente relacionados con la alimentación tales como nutricionistas \ndietistas, médicos, enfermeras, ingenieros de alimentos y personas vinculadas al sector de \nla gastronomía como dueños de restaurantes y cocineros o chefs. La estrategia inicialmente \nabordará el escenario familiar, por ser este en el cual convergen personas de diversos \ngrupos de edad es la base para forjar hábitos y estilos de vida saludables. Un análisis de \neste escenario en términos de las categorías del mercadeo social, realizado por el CTNGA, \narrojó el siguiente resultado:\nProducto \nEl Plato saludable de la Familia Colombiana y sus nueve mensajes de las GABA. Precio\nLos costos asociados al producto tienen que ver con adquisición de información, desarrollo \nde destrezas, tiempo y dinero para la selección, compra, preparación y consumo de alimentos \nsaludables; además del costo de dejar de consumir o reducir el consumo de alimentos que \nentregan satisfacción, ahorro de tiempo y esfuerzo, pero que no son saludables. Por su parte, \nlos beneficios están asociados al autocuidado y el cuidado: “si usted y su familia consumen \nalimentos frescos y variados, en las proporciones diarias que indica el Plato saludable de la",
+      "posicion": 6,
+      "puntaje": 0.00952,
+      "tipo_puntaje": "RRF ponderado",
+      "rango_denso": 3,
+      "rango_bm25": null,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "insuficiente",
+  "respuesta": "Lo siento, la evidencia disponible no contiene información sobre cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá.\nSin evidencia suficiente: ¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?",
+  "partes_sin_evidencia": [
+    "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?"
+  ],
+  "citas_usadas": [],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D016-S0001",
+    "D033-S0007",
+    "D006-S0089",
+    "D001-S0289",
+    "D001-S0698",
+    "D001-S0383"
+  ],
+  "mapa_citas": {
+    "[D016, sec. Introducción, frag. 1]": [
+      "D016-S0001"
+    ],
+    "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+      "D033-S0007"
+    ],
+    "[D006, p. 56]": [
+      "D006-S0089"
+    ],
+    "[D001, p. 109]": [
+      "D001-S0289"
+    ],
+    "[D001, p. 252]": [
+      "D001-S0698"
+    ],
+    "[D001, p. 149]": [
+      "D001-S0383"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D016, sec. Introducción, frag. 1]": [
+        "D016-S0001"
+      ],
+      "[D033, sec. Bogotá y el Altiplano Cundiboyacense, frag. 1]": [
+        "D033-S0007"
+      ],
+      "[D006, p. 56]": [
+        "D006-S0089"
+      ],
+      "[D001, p. 109]": [
+        "D001-S0289"
+      ],
+      "[D001, p. 252]": [
+        "D001-S0698"
+      ],
+      "[D001, p. 149]": [
+        "D001-S0383"
+      ]
+    },
+    "ids_enviados": [
+      "D016-S0001",
+      "D033-S0007",
+      "D006-S0089",
+      "D001-S0289",
+      "D001-S0698",
+      "D001-S0383"
+    ],
+    "sin_citas": true
+  },
+  "respuesta_original": "Lo siento, la evidencia disponible no contiene información sobre cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá.",
+  "latencia_s": 5.91,
+  "llamadas_llm": 4,
+  "traza_id": "01a25964-300b-7a13-82c5-2f5877d270a3",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Cuántas porciones de ajiaco vendió ayer el restaurante La Puerta Falsa de Bogotá?"
+          },
+          "id": "call_8841304827318593049",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA INCOMPLETA: El corpus documenta qué es el ajiaco y su origen tradicional en Bogotá, pero no contiene datos en tiempo real sobre las ventas diarias de un restaurante específico como La Puerta Falsa.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

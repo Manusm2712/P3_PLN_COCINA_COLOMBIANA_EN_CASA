@@ -1,0 +1,279 @@
+{
+  "consulta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "directa",
+  "motivo_ruta": "Es una pregunta concreta sobre el precio actual de un ingrediente específico en una ciudad.",
+  "subconsultas": [],
+  "llamadas": 1,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D001-S0779",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 282",
+            "cita": "[D001, p. 282]",
+            "texto": "Por otra parte, consideraron como facilidad para reducir el consumo de las comidas rápidas \ny productos de paquete, su alto costo en comparación con la comida que se prepara en la \ncasa. “Depende, la perra que yo me como vale $5.500, más el envío, $7.500, más \nla gaseosa, sale como por $10.000… Con esa plata se compra una libra de \ncarne.” NPGIRGF01. Otra facilidad identificada correspondió a las recomendaciones médicas sobre la salud. “A mí el médico me prohibió el huevo, los fritos, entonces yo cocino todo y \nno como nada de papitas ni de gaseosas.” NPPACGF01. Otra participante manifestó que prefiere consumir jugos naturales en vez de jugos en polvo \no gaseosas, ya que considera que para sus hijos son mejores los jugos, así en ocasiones \nla fruta sea más costosa. “La fruta es más carita pero uno hace el esfuercito y la compra.” NPMEDEN01. Por otra parte, aunque todas las personas participantes expresaron estar dispuestas a \nreducir el consumo de estos productos, manifestaron que la gran oferta de restaurantes de",
+            "posicion": 1,
+            "puntaje": -2.8334,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 10
+          },
+          {
+            "chunk_id": "D009-S0285",
+            "doc_id": "D009",
+            "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+            "localizador": "p. 114",
+            "cita": "[D009, p. 114]",
+            "texto": "114 \nGrupo Subgrupo Alimento \nTamaño de \nporción en \ngramos \nMedida casera \nProductos \nlácteos grasa \nentera \nYogur 150 1 vaso pequeño \nQueso campesino 20 1 tajada pequeña \nQueso parmesano \nrallado \n18 2 cdas soperas \ncolmadas \nLácteos con \nreducción de \ngrasa \nLeche baja en grasa 200 1 vaso mediano \nIV Carnes, huevos, \nleguminosas secas, \nfrutos secos y \nsemillas \nCarnes magras \ncrudas \nAtun enlatado en aceite 40 1/3 lata mediana \nCarne de res 60 1/8 de libra \nMuslo de pollo sin hueso \ny sin piel \n60 1 unidad mediana \nJamon 84 4 tajadas \nProductos altos \nen grasas \nsaturadas y \ncolesterol \nAlas de pollo 56 1 unidad grande \nLengua de res 83 1/6 de libra \nCallo o panza o \nmondongo \n100 1/5 de libra \nHuevos Huevo de gallina crudo 50 1 unidad pequeña \nLeguminosas \ncocidas y \nmezclas \nvegetales \ncocidas \nFrijol caraota con guiso 70 ½ cucharon \nLenteja con guiso 70 ½ cucharon \nNueces y \nsemillas secas \nAlmendra tostada sin sal 9 3 unidades medianas \nManí sin sal 10 1 cda sopera colmada \nV Grasas Grasas \npoliinsaturadas \nAceite de girasol 5 1 cda sopera \nAceite de soya 5 1 cda sopera \nGrasas \nmonoinsaturadas \nAceite de oliva 5 1 cda sopera \nAguacate 30 1/8 unidad \nCrema de leche entera 20 1 cda sopera alta",
+            "posicion": 2,
+            "puntaje": -5.3441,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 19
+          },
+          {
+            "chunk_id": "D001-S0133",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 55",
+            "cita": "[D001, p. 55]",
+            "texto": "Porcentaje de hogares por departamento que presentaron doble carga \nnutricional, medida como aquellos hogares cuyos miembros presentaron en un \nmismo hogar al menos una niña o un niño menor de cinco años con desnutrición \ncrónica y al menos un adulto con exceso de peso, ENSIN 2010. Doble carga Proporción doble carga\nIntervalo de confianza \n (95%) Coeficiente de \nvariaciónLímite inferior Límite superior\nVaupés 23,39% 18,80% 27,98% 10,01%\nGuainía 18,57% 13,48% 23,65% 13,97%\nLa Guajira 17,62% 13,90% 21,33% 10,75%\nAmazonas 16,23% 12,77% 19,69% 10,87%\nNariño 13,53% 10,11% 16,95% 12,90%\nVichada 13,25% 9,72% 16,78% 13,58%\nMagdalena 11,42% 8,45% 14,39% 13,25%\nArauca 11,32% 7,38% 15,26% 17,77%\nChocó 11,31% 8,11% 14,52% 14,46%\nCauca 11,19% 7,39% 14,99% 17,32%\nCaldas 9,43% 6,22% 12,64% 17,37%\nAtlántico 9,33% 6,11% 12,54% 17,57%\nCundinamarca 8,98% 5,88% 12,07% 17,59%\nBoyacá 8,85% 6,17% 11,52% 15,42%\nCórdoba 8,79% 5,91% 11,67% 16,69%\nHuila 8,77% 5,66% 11,87% 18,07%\nBogotá 8,72% 6,92% 10,52% 10,53%\nCesar 8,53% 5,94% 11,13% 15,50%\nCasanare 7,62% 4,93% 10,32% 18,03%\nRisaralda 7,51% 5,01% 10,01% 16,96%\nSucre 7,44% 4,00% 10,88% 23,59%",
+            "posicion": 3,
+            "puntaje": -6.5885,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          },
+          {
+            "chunk_id": "D001-S0181",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 70",
+            "cita": "[D001, p. 70]",
+            "texto": "32 322\n2\n70\nGuías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años\nCódigo \nprovisional \nICBF 2005\nAlimento Gramos consumidos Energía aportada/Kcal % personas que lo consumen Energía/ persona/ día/Kcal\n227 Papa 230,8 207,7 54,5 113,2\n266 Plátano 202,7 312,1 43,4 135,4\n292 Yuca 83,2 127,3 19,3 24,5\n184 Cebolla cabezona 31,8 11,7 30,1 3,5\n186 Cebolla común 6,7 2,2 21,7 0,4\n315 Banano 113,1 114,2 7,8 8,9\n369 Guayaba 102,2 84,8 7,7 6,5\n393 Limón 45,6 18,7 11,7 2,1\n403 Mango 174,7 117,0 8,7 10,1\n418 Moras 61,6 17,8 6,0 1,0\n423 Naranja 308,3 101,7 6, 9 7,0\n462 Tomate de árbol 66,6 7,99 7,0 0,5\n651 Carne de res 58,0 89,9 41,9 37,6\n689 Carne frías 48,6 142,4 10,1 14,3\n683 Víscera 70,0 112,7 7,9 8,9\n850 Pollo 68,0 107,4 23,3 25,0\n591 Pescado 95,1 91,3 9,9 9,04\n850 Huevo de gallina 64,8 102,3 36,5 37,3\n1060 Arveja 48,9 168,7 16,9 28,5\n1082 Fríjol 30,1 98,1 15,0 14,7",
+            "posicion": 4,
+            "puntaje": -7.0017,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D001-S0431",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 164",
+            "cita": "[D001, p. 164]",
+            "texto": "Los platos \nmás representativos son: rondón, sopa de cangrejo, empanadas de cangrejo, arroz con \nauyama o pumpkin rice, arroz con coco, pescado frito con patacón de plátano verde, fruta \nde pan (frita o cocinada), fritters de banano y harina fritos, dulce de coco, dulce de ñame, \nplantain tart (empanadas de harina de trigo con relleno de plátano maduro), budines, pan \nde coco y duff22. Mientras que las preparaciones de los departamentos de La Guajira, Magdalena, Bolívar, \nSucre, Cesar y Córdoba son: arroz con coco, arepa de huevo, suero costeño, enyucado, \nñame, bollo limpio, carimañola, butifarra, cocadas, variedad de mariscos, arroz con camarón, \narroz con chipi chipi, coctel de ostras o camarones con limón y salsa de tomate, pescado \nfrito y patacón, comida libanesa como kibbes, pierna de cordero, dólmades, aderezos con \nhierbabuena y ajo, turrones de miel con ajonjolí, cocadas, dulce de papaya verde, pulpa de \ntamarindo, dulce de melón o de mamey, preparaciones dulces de yuca, ñame y ahuyama. En la zona desértica se preparan platos como friche de chivo, dulce de guineo, de ajonjolí, \nde plátano maduro y carnes exóticas como morrocoy o tortuga e iguana. Región Andina\nLa región Andina incluye las cordilleras Oriental, Central y Occidental, junto con los valles \ninterandinos de los ríos Magdalena y Cauca. En esta vive más del 70% de la población \ncolombiana.",
+            "posicion": 5,
+            "puntaje": -7.3612,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          },
+          {
+            "chunk_id": "D001-S0164",
+            "doc_id": "D001",
+            "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+            "localizador": "p. 65",
+            "cita": "[D001, p. 65]",
+            "texto": "32 322\n2\n65\nde 2010. De la misma manera, se encontró a lo largo de 2011 un descenso en la TD de los \njefes de hogar, tanto en el nivel nacional como en las trece áreas. Sin embargo, es importante tener en cuenta aspectos relacionados con la calidad del \nempleo, principalmente en el sector rural. El estudio “Caracterización del mercado laboral \nrural en Colombia”85, que parte de la ECH 2005 del DANE, elaborado por José Leibovich \ny otros, concluye que el problema se centra en la baja calidad del empleo y los bajos \ningresos, con un segmento cuantioso con niveles de remuneración del trabajo por debajo \ndel SMLV y sin cobertura del sistema de seguridad social. Las cifras muestran que cerca \ndel 65% de los ocupados devenga menos de 1 SMLV/hora, siendo el ingreso per cápita \na finales de 2005 de $165.200 mensuales, una tercera parte del promedio per cápita de \nlas cabeceras ($488.500). Precios de los alimentos\nLa evolución de los precios de los alimentos se considera también un indicador que afecta \nel consumo, principalmente de los más pobres.",
+            "posicion": 6,
+            "puntaje": -7.4416,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 20
+          }
+        ]
+      },
+      "segundos": 2.76
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D001-S0779",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 282",
+      "cita": "[D001, p. 282]",
+      "texto": "Por otra parte, consideraron como facilidad para reducir el consumo de las comidas rápidas \ny productos de paquete, su alto costo en comparación con la comida que se prepara en la \ncasa. “Depende, la perra que yo me como vale $5.500, más el envío, $7.500, más \nla gaseosa, sale como por $10.000… Con esa plata se compra una libra de \ncarne.” NPGIRGF01. Otra facilidad identificada correspondió a las recomendaciones médicas sobre la salud. “A mí el médico me prohibió el huevo, los fritos, entonces yo cocino todo y \nno como nada de papitas ni de gaseosas.” NPPACGF01. Otra participante manifestó que prefiere consumir jugos naturales en vez de jugos en polvo \no gaseosas, ya que considera que para sus hijos son mejores los jugos, así en ocasiones \nla fruta sea más costosa. “La fruta es más carita pero uno hace el esfuercito y la compra.” NPMEDEN01. Por otra parte, aunque todas las personas participantes expresaron estar dispuestas a \nreducir el consumo de estos productos, manifestaron que la gran oferta de restaurantes de",
+      "posicion": 1,
+      "puntaje": -2.8334,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 10,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D009-S0285",
+      "doc_id": "D009",
+      "titulo": "Manual operativo para la implementación de preparaciones saludables en el sector gastronómico",
+      "localizador": "p. 114",
+      "cita": "[D009, p. 114]",
+      "texto": "114 \nGrupo Subgrupo Alimento \nTamaño de \nporción en \ngramos \nMedida casera \nProductos \nlácteos grasa \nentera \nYogur 150 1 vaso pequeño \nQueso campesino 20 1 tajada pequeña \nQueso parmesano \nrallado \n18 2 cdas soperas \ncolmadas \nLácteos con \nreducción de \ngrasa \nLeche baja en grasa 200 1 vaso mediano \nIV Carnes, huevos, \nleguminosas secas, \nfrutos secos y \nsemillas \nCarnes magras \ncrudas \nAtun enlatado en aceite 40 1/3 lata mediana \nCarne de res 60 1/8 de libra \nMuslo de pollo sin hueso \ny sin piel \n60 1 unidad mediana \nJamon 84 4 tajadas \nProductos altos \nen grasas \nsaturadas y \ncolesterol \nAlas de pollo 56 1 unidad grande \nLengua de res 83 1/6 de libra \nCallo o panza o \nmondongo \n100 1/5 de libra \nHuevos Huevo de gallina crudo 50 1 unidad pequeña \nLeguminosas \ncocidas y \nmezclas \nvegetales \ncocidas \nFrijol caraota con guiso 70 ½ cucharon \nLenteja con guiso 70 ½ cucharon \nNueces y \nsemillas secas \nAlmendra tostada sin sal 9 3 unidades medianas \nManí sin sal 10 1 cda sopera colmada \nV Grasas Grasas \npoliinsaturadas \nAceite de girasol 5 1 cda sopera \nAceite de soya 5 1 cda sopera \nGrasas \nmonoinsaturadas \nAceite de oliva 5 1 cda sopera \nAguacate 30 1/8 unidad \nCrema de leche entera 20 1 cda sopera alta",
+      "posicion": 2,
+      "puntaje": -5.3441,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 19,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D001-S0133",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 55",
+      "cita": "[D001, p. 55]",
+      "texto": "Porcentaje de hogares por departamento que presentaron doble carga \nnutricional, medida como aquellos hogares cuyos miembros presentaron en un \nmismo hogar al menos una niña o un niño menor de cinco años con desnutrición \ncrónica y al menos un adulto con exceso de peso, ENSIN 2010. Doble carga Proporción doble carga\nIntervalo de confianza \n (95%) Coeficiente de \nvariaciónLímite inferior Límite superior\nVaupés 23,39% 18,80% 27,98% 10,01%\nGuainía 18,57% 13,48% 23,65% 13,97%\nLa Guajira 17,62% 13,90% 21,33% 10,75%\nAmazonas 16,23% 12,77% 19,69% 10,87%\nNariño 13,53% 10,11% 16,95% 12,90%\nVichada 13,25% 9,72% 16,78% 13,58%\nMagdalena 11,42% 8,45% 14,39% 13,25%\nArauca 11,32% 7,38% 15,26% 17,77%\nChocó 11,31% 8,11% 14,52% 14,46%\nCauca 11,19% 7,39% 14,99% 17,32%\nCaldas 9,43% 6,22% 12,64% 17,37%\nAtlántico 9,33% 6,11% 12,54% 17,57%\nCundinamarca 8,98% 5,88% 12,07% 17,59%\nBoyacá 8,85% 6,17% 11,52% 15,42%\nCórdoba 8,79% 5,91% 11,67% 16,69%\nHuila 8,77% 5,66% 11,87% 18,07%\nBogotá 8,72% 6,92% 10,52% 10,53%\nCesar 8,53% 5,94% 11,13% 15,50%\nCasanare 7,62% 4,93% 10,32% 18,03%\nRisaralda 7,51% 5,01% 10,01% 16,96%\nSucre 7,44% 4,00% 10,88% 23,59%",
+      "posicion": 3,
+      "puntaje": -6.5885,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 18,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D001-S0181",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 70",
+      "cita": "[D001, p. 70]",
+      "texto": "32 322\n2\n70\nGuías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años\nCódigo \nprovisional \nICBF 2005\nAlimento Gramos consumidos Energía aportada/Kcal % personas que lo consumen Energía/ persona/ día/Kcal\n227 Papa 230,8 207,7 54,5 113,2\n266 Plátano 202,7 312,1 43,4 135,4\n292 Yuca 83,2 127,3 19,3 24,5\n184 Cebolla cabezona 31,8 11,7 30,1 3,5\n186 Cebolla común 6,7 2,2 21,7 0,4\n315 Banano 113,1 114,2 7,8 8,9\n369 Guayaba 102,2 84,8 7,7 6,5\n393 Limón 45,6 18,7 11,7 2,1\n403 Mango 174,7 117,0 8,7 10,1\n418 Moras 61,6 17,8 6,0 1,0\n423 Naranja 308,3 101,7 6, 9 7,0\n462 Tomate de árbol 66,6 7,99 7,0 0,5\n651 Carne de res 58,0 89,9 41,9 37,6\n689 Carne frías 48,6 142,4 10,1 14,3\n683 Víscera 70,0 112,7 7,9 8,9\n850 Pollo 68,0 107,4 23,3 25,0\n591 Pescado 95,1 91,3 9,9 9,04\n850 Huevo de gallina 64,8 102,3 36,5 37,3\n1060 Arveja 48,9 168,7 16,9 28,5\n1082 Fríjol 30,1 98,1 15,0 14,7",
+      "posicion": 4,
+      "puntaje": -7.0017,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D001-S0431",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 164",
+      "cita": "[D001, p. 164]",
+      "texto": "Los platos \nmás representativos son: rondón, sopa de cangrejo, empanadas de cangrejo, arroz con \nauyama o pumpkin rice, arroz con coco, pescado frito con patacón de plátano verde, fruta \nde pan (frita o cocinada), fritters de banano y harina fritos, dulce de coco, dulce de ñame, \nplantain tart (empanadas de harina de trigo con relleno de plátano maduro), budines, pan \nde coco y duff22. Mientras que las preparaciones de los departamentos de La Guajira, Magdalena, Bolívar, \nSucre, Cesar y Córdoba son: arroz con coco, arepa de huevo, suero costeño, enyucado, \nñame, bollo limpio, carimañola, butifarra, cocadas, variedad de mariscos, arroz con camarón, \narroz con chipi chipi, coctel de ostras o camarones con limón y salsa de tomate, pescado \nfrito y patacón, comida libanesa como kibbes, pierna de cordero, dólmades, aderezos con \nhierbabuena y ajo, turrones de miel con ajonjolí, cocadas, dulce de papaya verde, pulpa de \ntamarindo, dulce de melón o de mamey, preparaciones dulces de yuca, ñame y ahuyama. En la zona desértica se preparan platos como friche de chivo, dulce de guineo, de ajonjolí, \nde plátano maduro y carnes exóticas como morrocoy o tortuga e iguana. Región Andina\nLa región Andina incluye las cordilleras Oriental, Central y Occidental, junto con los valles \ninterandinos de los ríos Magdalena y Cauca. En esta vive más del 70% de la población \ncolombiana.",
+      "posicion": 5,
+      "puntaje": -7.3612,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 6,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D001-S0164",
+      "doc_id": "D001",
+      "titulo": "Guías Alimentarias Basadas en Alimentos para la población colombiana mayor de 2 años. Documento técnico",
+      "localizador": "p. 65",
+      "cita": "[D001, p. 65]",
+      "texto": "32 322\n2\n65\nde 2010. De la misma manera, se encontró a lo largo de 2011 un descenso en la TD de los \njefes de hogar, tanto en el nivel nacional como en las trece áreas. Sin embargo, es importante tener en cuenta aspectos relacionados con la calidad del \nempleo, principalmente en el sector rural. El estudio “Caracterización del mercado laboral \nrural en Colombia”85, que parte de la ECH 2005 del DANE, elaborado por José Leibovich \ny otros, concluye que el problema se centra en la baja calidad del empleo y los bajos \ningresos, con un segmento cuantioso con niveles de remuneración del trabajo por debajo \ndel SMLV y sin cobertura del sistema de seguridad social. Las cifras muestran que cerca \ndel 65% de los ocupados devenga menos de 1 SMLV/hora, siendo el ingreso per cápita \na finales de 2005 de $165.200 mensuales, una tercera parte del promedio per cápita de \nlas cabeceras ($488.500). Precios de los alimentos\nLa evolución de los precios de los alimentos se considera también un indicador que afecta \nel consumo, principalmente de los más pobres.",
+      "posicion": 6,
+      "puntaje": -7.4416,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 20,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "insuficiente",
+  "respuesta": "Lo siento, pero no hay evidencia disponible para responder sobre el precio de la libra de carne de res hoy en Medellín.\nSin evidencia suficiente: Precio de la libra de carne de res hoy en Medellín",
+  "partes_sin_evidencia": [
+    "Precio de la libra de carne de res hoy en Medellín"
+  ],
+  "citas_usadas": [],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D001-S0779",
+    "D009-S0285",
+    "D001-S0133",
+    "D001-S0181",
+    "D001-S0431",
+    "D001-S0164"
+  ],
+  "mapa_citas": {
+    "[D001, p. 282]": [
+      "D001-S0779"
+    ],
+    "[D009, p. 114]": [
+      "D009-S0285"
+    ],
+    "[D001, p. 55]": [
+      "D001-S0133"
+    ],
+    "[D001, p. 70]": [
+      "D001-S0181"
+    ],
+    "[D001, p. 164]": [
+      "D001-S0431"
+    ],
+    "[D001, p. 65]": [
+      "D001-S0164"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D001, p. 282]": [
+        "D001-S0779"
+      ],
+      "[D009, p. 114]": [
+        "D009-S0285"
+      ],
+      "[D001, p. 55]": [
+        "D001-S0133"
+      ],
+      "[D001, p. 70]": [
+        "D001-S0181"
+      ],
+      "[D001, p. 164]": [
+        "D001-S0431"
+      ],
+      "[D001, p. 65]": [
+        "D001-S0164"
+      ]
+    },
+    "ids_enviados": [
+      "D001-S0779",
+      "D009-S0285",
+      "D001-S0133",
+      "D001-S0181",
+      "D001-S0431",
+      "D001-S0164"
+    ],
+    "sin_citas": true
+  },
+  "respuesta_original": "Lo siento, pero no hay evidencia disponible para responder sobre el precio de la libra de carne de res hoy en Medellín.",
+  "latencia_s": 6.51,
+  "llamadas_llm": 4,
+  "traza_id": "01a25964-1697-7195-a20a-55f2b881be8b",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "¿Cuál es el precio de la libra de carne de res hoy en Medellín?"
+          },
+          "id": "call_121911007476506382",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA INCOMPLETA: El corpus contiene guías alimentarias, porciones e información nutricional, pero no incluye datos sobre precios actuales de mercado ni información económica en tiempo real (como el precio de la libra de carne de res hoy en Medellín).",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}

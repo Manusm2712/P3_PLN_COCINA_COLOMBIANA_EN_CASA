@@ -1,0 +1,386 @@
+{
+  "consulta": "¿Cómo se fríe y se rellena la arepa de huevo caribeña?",
+  "indice": "semantico",
+  "estrategia": "rerank",
+  "ruta": "descomposicion",
+  "motivo_ruta": "La pregunta consta de dos acciones distintas (freír y rellenar) sobre una misma receta, por lo que requiere descomponerse para obtener la evidencia adecuada de cada paso.",
+  "subconsultas": [
+    "Cómo se fríe la arepa de huevo caribeña",
+    "Cómo se rellena la arepa de huevo caribeña"
+  ],
+  "llamadas": 2,
+  "pendientes_ruta": [],
+  "resultados_herramientas": [
+    {
+      "n": 1,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "consulta": "Cómo se fríe la arepa de huevo caribeña",
+        "usar_hyde": false
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "Cómo se fríe la arepa de huevo caribeña",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D018-S0038",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 2",
+            "cita": "[D018, sec. Colombia, frag. 2]",
+            "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+            "posicion": 1,
+            "puntaje": 4.6898,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D018-S0033",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Rellenos, frag. 3",
+            "cita": "[D018, sec. Rellenos, frag. 3]",
+            "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+            "posicion": 2,
+            "puntaje": 0.896,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D019-S0001",
+            "doc_id": "D019",
+            "titulo": "Arepa de huevo",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D019, sec. Introducción, frag. 1]",
+            "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+            "posicion": 3,
+            "puntaje": -0.2381,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D018-S0001",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D018, sec. Introducción, frag. 1]",
+            "texto": "Arepa Arepas Tipo Cocción en seco: Asado Horneado Fritura Consumo Origen Indígena : Periodo arcaico de América Distribución Principalmente en sus territorios de origen, actuales Colombia y Venezuela . Datos generales Ingredientes Maíz Similares Tortilla panameña , talo , changa , pupusa , gordita . La arepa es un alimento tradicional y esencial en las gastronomías de Colombia y Venezuela , ​ elaborado principalmente con masa de maíz molido ( harina de maíz ), que se prepara de forma redonda y aplanada, cocinándose en plancha ( budare ), horneada o frita, logrando una corteza crujiente y un interior tierno. Constituye un alimento cotidiano que se consume en cualquier momento del día —desayuno, almuerzo, cena o como acompañante— ya sea sola, con mantequilla , queso o rellena con ingredientes variados como carne mechada , pollo , huevos , aguacate , frijoles negros , chorizo o combinaciones regionales. ​\nSu origen se remonta a las culturas indígenas precolombinas del norte de Sudamérica , mucho antes de la llegada de los europeos , cuando diversos pueblos originarios procesaban el maíz —cultivo central en su dieta— para preparar tortas cocidas sobre superficies calientes. El nombre «arepa» deriva del vocablo cumanagoto erepa , que designaba al maíz en esa lengua caribe de grupos que habitaban la costa oriental de lo que hoy es Venezuela. ​ ​ ​",
+            "posicion": 4,
+            "puntaje": -1.2554,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 13
+          },
+          {
+            "chunk_id": "D018-S0043",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Venezuela, frag. 2",
+            "cita": "[D018, sec. Venezuela, frag. 2]",
+            "texto": "Arepa de coco : lleva coco rallado en la masa; es típica de la región costera. Arepa andina : se prepara con harina de trigo y puede llevar azúcar o papelón ; propia de los Andes venezolanos . Arepa de trigo : variedad no dulce de la región andina, consumida como acompañante o rellena. Arepa de horno : cocida en horno de barro o leña, tradicional en zonas del occidente y los Andes. Arepa frita : sumergida en aceite caliente, extendida en todo el país. Arepa asada : cocida en budare o plancha, es la forma más común de preparación casera. Además de las formas tradicionales, las arepas venezolanas se distinguen por su gran diversidad de rellenos, que varían por región y contexto cultural. Algunas de las más populares son:\nArepa de huevo : arepa frita y rellena con huevo crudo que se cocina en el interior al freirla; originaria del estado Zulia. Reina pepiada : rellena con pollo desmechado, aguacate y mayonesa; surgida en Caracas en el siglo XX .",
+            "posicion": 5,
+            "puntaje": -1.8162,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          },
+          {
+            "chunk_id": "D006-S0053",
+            "doc_id": "D006",
+            "titulo": "Caracterización y composición nutricional de 18 preparaciones tradicionales en la población colombiana",
+            "localizador": "p. 28",
+            "cita": "[D006, p. 28]",
+            "texto": "Cocinar el arroz y \nla arveja por separado, y reservar. Sofreír la cebolla, el ajo, el \npimentón y el achiote en la manteca de cerdo. Mezclar con \nel arroz, la arveja y el maíz molido, hasta obtener una masa. Dejar reposar una hora. Cocinar el tocino, la costilla de cerdo \ny el pollo en agua y cebolla larga, durante 20 minutos a fuego \nmedio en olla con tapa, hasta que las carnes ablanden. Colar y \nreservar. Cocinar el huevo en agua y cuando se encuentre duro, \nretirar y subdividir en cascos. Decorticar y subdividir la papa \ny la zanahoria en rodajas. Para armar cada tamal, engrasar \nuna hoja de plátano con aceite. Agregar un poco de masa y \ncolocar encima un trozo de cada carne, dos rodajas de papa y \nuna de zanahoria, un casco de huevo, y cubrir con otra capa de \nmasa. Recoger las puntas y bordes de la hoja, formar el tamal \ny amarrar con una pita. Repetir el procedimiento hasta utilizar \ntodos los ingredientes. Cocinar los tamales en una olla grande, \nsobre una cama de tallos de hojas de plátano, durante 2 horas \ny media, vigilando el nivel del agua de cocción. Servir caliente \ncada tamal.",
+            "posicion": 6,
+            "puntaje": -2.0994,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 18
+          }
+        ]
+      },
+      "segundos": 2.58
+    },
+    {
+      "n": 2,
+      "herramienta": "buscar_fragmentos",
+      "argumentos": {
+        "usar_hyde": false,
+        "consulta": "Cómo se rellena la arepa de huevo caribeña"
+      },
+      "resultado": {
+        "tipo": "fragmentos",
+        "consulta": "Cómo se rellena la arepa de huevo caribeña",
+        "texto_hyde": null,
+        "items": [
+          {
+            "chunk_id": "D018-S0033",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Rellenos, frag. 3",
+            "cita": "[D018, sec. Rellenos, frag. 3]",
+            "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+            "posicion": 1,
+            "puntaje": 2.8101,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 2
+          },
+          {
+            "chunk_id": "D018-S0038",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 2",
+            "cita": "[D018, sec. Colombia, frag. 2]",
+            "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+            "posicion": 2,
+            "puntaje": 0.9158,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 4
+          },
+          {
+            "chunk_id": "D019-S0001",
+            "doc_id": "D019",
+            "titulo": "Arepa de huevo",
+            "localizador": "sec. Introducción, frag. 1",
+            "cita": "[D019, sec. Introducción, frag. 1]",
+            "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+            "posicion": 3,
+            "puntaje": 0.1012,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 1
+          },
+          {
+            "chunk_id": "D018-S0043",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Venezuela, frag. 2",
+            "cita": "[D018, sec. Venezuela, frag. 2]",
+            "texto": "Arepa de coco : lleva coco rallado en la masa; es típica de la región costera. Arepa andina : se prepara con harina de trigo y puede llevar azúcar o papelón ; propia de los Andes venezolanos . Arepa de trigo : variedad no dulce de la región andina, consumida como acompañante o rellena. Arepa de horno : cocida en horno de barro o leña, tradicional en zonas del occidente y los Andes. Arepa frita : sumergida en aceite caliente, extendida en todo el país. Arepa asada : cocida en budare o plancha, es la forma más común de preparación casera. Además de las formas tradicionales, las arepas venezolanas se distinguen por su gran diversidad de rellenos, que varían por región y contexto cultural. Algunas de las más populares son:\nArepa de huevo : arepa frita y rellena con huevo crudo que se cocina en el interior al freirla; originaria del estado Zulia. Reina pepiada : rellena con pollo desmechado, aguacate y mayonesa; surgida en Caracas en el siglo XX .",
+            "posicion": 4,
+            "puntaje": -0.159,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 5
+          },
+          {
+            "chunk_id": "D018-S0044",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Venezuela, frag. 3",
+            "cita": "[D018, sec. Venezuela, frag. 3]",
+            "texto": "Dominó : rellena con caraotas (frijoles negros) y queso blanco rallado. Perico : rellena con un sofrito de huevo, cebolla y tomate. Pelúa : lleva carne mechada y queso amarillo rallado. Catira : similar a la pelúa, pero con pollo mechado. Rumbera : rellena con pernil de cerdo y queso. La costumbre de rellenar las arepas está tan extendida que muchas veces estas preparaciones reciben nombres propios y pueden encontrarse en ventas callejeras, panaderías, locales especializados o preparadas en el hogar, tanto en desayuno como en cena.",
+            "posicion": 5,
+            "puntaje": -1.2104,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 3
+          },
+          {
+            "chunk_id": "D018-S0037",
+            "doc_id": "D018",
+            "titulo": "Arepa",
+            "localizador": "sec. Colombia, frag. 1",
+            "cita": "[D018, sec. Colombia, frag. 1]",
+            "texto": "Véase también: Anexo:Preparaciones regionales de arepa en Colombia\nArepa de huevo tradicional de la costa Caribe ​. La arepa en Colombia se manifiesta en una amplia diversidad de formas, sabores y texturas, reflejando la riqueza cultural y geográfica del país. Cada región ha desarrollado su propia versión, adaptándola a los ingredientes y las tradiciones locales. La arepa tela, originaria de la región paisa , es quizás la más emblemática. Se caracteriza por ser delgada, generalmente sin sal, y se consume a cualquier hora del día, a menudo acompañada de mantequilla y queso. Su importancia cultural es tal que en Medellín se celebra anualmente la feria La arepa invita . ​\nLa arepa boyacense , proveniente de la región de Boyacá , es notablemente diferente. Es una arepa gruesa y dulce, elaborada con harina de maíz amarillo y queso, y a menudo horneada.",
+            "posicion": 6,
+            "puntaje": -1.37,
+            "tipo_puntaje": "cross-encoder",
+            "rango_inicial": 6
+          }
+        ]
+      },
+      "segundos": 2.78
+    }
+  ],
+  "motivo_terminacion": "evidencia suficiente según el agente",
+  "evidencia_final": [
+    {
+      "chunk_id": "D018-S0038",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Colombia, frag. 2",
+      "cita": "[D018, sec. Colombia, frag. 2]",
+      "texto": "Su sabor dulce se debe en ocasiones a la adición de panela . ​\nEn la región Caribe colombiana , las arepas se preparan fritas o asadas, y la masa puede llevar queso costeño rallado. La arepa de huevo es un frito símbolo de la gastronomía local, hoy preparado en toda Colombia. Se prepara con maíz amarillo y, durante la fritura, se le introduce un huevo crudo que se cocina en su interior.",
+      "posicion": 1,
+      "puntaje": 4.6898,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 1,
+      "orden_final": 1
+    },
+    {
+      "chunk_id": "D018-S0033",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Rellenos, frag. 3",
+      "cita": "[D018, sec. Rellenos, frag. 3]",
+      "texto": "En ese país, esta combinación recibe el nombre de «arepa dominó». Huevo : en la costa Caribe colombiana se prepara la «arepa de huevo», una arepa frita que contiene un huevo en su interior. Butifarra : embutido empleado en la costa Caribe colombiana . Chorizo : embutido usado en la costa Caribe colombiana. Chicharrón : preparación del cerdo empleada en la costa Caribe colombiana. Huevos pericos : mezcla de huevos revueltos con cebolla y tomate, popular como relleno en diversas regiones.",
+      "posicion": 1,
+      "puntaje": 2.8101,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 2
+    },
+    {
+      "chunk_id": "D019-S0001",
+      "doc_id": "D019",
+      "titulo": "Arepa de huevo",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D019, sec. Introducción, frag. 1]",
+      "texto": "Arepa de huevo Arepa con huevo, arepa e' huevo Interior de una arepa de huevo Origen Gastronomía de Colombia Datos generales Ingredientes Maíz , huevo de gallina , sal Similares Arepa rellena\nLa arepa de huevo es una fritura típica de la Región Caribe de Colombia , que se compone de arepa de maíz y huevo de gallina en el interior. ​",
+      "posicion": 3,
+      "puntaje": -0.2381,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 2,
+      "orden_final": 3
+    },
+    {
+      "chunk_id": "D018-S0001",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Introducción, frag. 1",
+      "cita": "[D018, sec. Introducción, frag. 1]",
+      "texto": "Arepa Arepas Tipo Cocción en seco: Asado Horneado Fritura Consumo Origen Indígena : Periodo arcaico de América Distribución Principalmente en sus territorios de origen, actuales Colombia y Venezuela . Datos generales Ingredientes Maíz Similares Tortilla panameña , talo , changa , pupusa , gordita . La arepa es un alimento tradicional y esencial en las gastronomías de Colombia y Venezuela , ​ elaborado principalmente con masa de maíz molido ( harina de maíz ), que se prepara de forma redonda y aplanada, cocinándose en plancha ( budare ), horneada o frita, logrando una corteza crujiente y un interior tierno. Constituye un alimento cotidiano que se consume en cualquier momento del día —desayuno, almuerzo, cena o como acompañante— ya sea sola, con mantequilla , queso o rellena con ingredientes variados como carne mechada , pollo , huevos , aguacate , frijoles negros , chorizo o combinaciones regionales. ​\nSu origen se remonta a las culturas indígenas precolombinas del norte de Sudamérica , mucho antes de la llegada de los europeos , cuando diversos pueblos originarios procesaban el maíz —cultivo central en su dieta— para preparar tortas cocidas sobre superficies calientes. El nombre «arepa» deriva del vocablo cumanagoto erepa , que designaba al maíz en esa lengua caribe de grupos que habitaban la costa oriental de lo que hoy es Venezuela. ​ ​ ​",
+      "posicion": 4,
+      "puntaje": -1.2554,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 13,
+      "orden_final": 4
+    },
+    {
+      "chunk_id": "D018-S0043",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Venezuela, frag. 2",
+      "cita": "[D018, sec. Venezuela, frag. 2]",
+      "texto": "Arepa de coco : lleva coco rallado en la masa; es típica de la región costera. Arepa andina : se prepara con harina de trigo y puede llevar azúcar o papelón ; propia de los Andes venezolanos . Arepa de trigo : variedad no dulce de la región andina, consumida como acompañante o rellena. Arepa de horno : cocida en horno de barro o leña, tradicional en zonas del occidente y los Andes. Arepa frita : sumergida en aceite caliente, extendida en todo el país. Arepa asada : cocida en budare o plancha, es la forma más común de preparación casera. Además de las formas tradicionales, las arepas venezolanas se distinguen por su gran diversidad de rellenos, que varían por región y contexto cultural. Algunas de las más populares son:\nArepa de huevo : arepa frita y rellena con huevo crudo que se cocina en el interior al freirla; originaria del estado Zulia. Reina pepiada : rellena con pollo desmechado, aguacate y mayonesa; surgida en Caracas en el siglo XX .",
+      "posicion": 4,
+      "puntaje": -0.159,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 5,
+      "orden_final": 5
+    },
+    {
+      "chunk_id": "D018-S0044",
+      "doc_id": "D018",
+      "titulo": "Arepa",
+      "localizador": "sec. Venezuela, frag. 3",
+      "cita": "[D018, sec. Venezuela, frag. 3]",
+      "texto": "Dominó : rellena con caraotas (frijoles negros) y queso blanco rallado. Perico : rellena con un sofrito de huevo, cebolla y tomate. Pelúa : lleva carne mechada y queso amarillo rallado. Catira : similar a la pelúa, pero con pollo mechado. Rumbera : rellena con pernil de cerdo y queso. La costumbre de rellenar las arepas está tan extendida que muchas veces estas preparaciones reciben nombres propios y pueden encontrarse en ventas callejeras, panaderías, locales especializados o preparadas en el hogar, tanto en desayuno como en cena.",
+      "posicion": 5,
+      "puntaje": -1.2104,
+      "tipo_puntaje": "cross-encoder",
+      "rango_inicial": 3,
+      "orden_final": 6
+    }
+  ],
+  "datos_dominio": [],
+  "tipo_respuesta": "completa",
+  "respuesta": "La arepa de huevo es un frito símbolo de la gastronomía de la región Caribe [D018, sec. Colombia, frag. 2]. Se prepara con masa de maíz amarillo [D018, sec. Colombia, frag. 2]. Durante la fritura, se le introduce un huevo crudo que se cocina en su interior [D018, sec. Colombia, frag. 2].",
+  "partes_sin_evidencia": [],
+  "citas_usadas": [
+    "[D018, sec. Colombia, frag. 2]"
+  ],
+  "citas_invalidas": [],
+  "ids_enviados": [
+    "D018-S0038",
+    "D018-S0033",
+    "D019-S0001",
+    "D018-S0001",
+    "D018-S0043",
+    "D018-S0044"
+  ],
+  "mapa_citas": {
+    "[D018, sec. Colombia, frag. 2]": [
+      "D018-S0038"
+    ],
+    "[D018, sec. Rellenos, frag. 3]": [
+      "D018-S0033"
+    ],
+    "[D019, sec. Introducción, frag. 1]": [
+      "D019-S0001"
+    ],
+    "[D018, sec. Introducción, frag. 1]": [
+      "D018-S0001"
+    ],
+    "[D018, sec. Venezuela, frag. 2]": [
+      "D018-S0043"
+    ],
+    "[D018, sec. Venezuela, frag. 3]": [
+      "D018-S0044"
+    ]
+  },
+  "verificacion_citas": {
+    "citas_usadas": [
+      "[D018, sec. Colombia, frag. 2]"
+    ],
+    "citas_invalidas": [],
+    "mapa_citas": {
+      "[D018, sec. Colombia, frag. 2]": [
+        "D018-S0038"
+      ],
+      "[D018, sec. Rellenos, frag. 3]": [
+        "D018-S0033"
+      ],
+      "[D019, sec. Introducción, frag. 1]": [
+        "D019-S0001"
+      ],
+      "[D018, sec. Introducción, frag. 1]": [
+        "D018-S0001"
+      ],
+      "[D018, sec. Venezuela, frag. 2]": [
+        "D018-S0043"
+      ],
+      "[D018, sec. Venezuela, frag. 3]": [
+        "D018-S0044"
+      ]
+    },
+    "ids_enviados": [
+      "D018-S0038",
+      "D018-S0033",
+      "D019-S0001",
+      "D018-S0001",
+      "D018-S0043",
+      "D018-S0044"
+    ],
+    "sin_citas": false
+  },
+  "respuesta_original": "La arepa de huevo es un frito símbolo de la gastronomía de la región Caribe [D018, sec. Colombia, frag. 2]. Se prepara con masa de maíz amarillo [D018, sec. Colombia, frag. 2]. Durante la fritura, se le introduce un huevo crudo que se cocina en su interior [D018, sec. Colombia, frag. 2].",
+  "latencia_s": 31.74,
+  "llamadas_llm": 5,
+  "traza_id": "01a2595f-ed1a-7b81-8cb1-54a1c84ea416",
+  "decisiones_react": [
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "consulta": "Cómo se fríe la arepa de huevo caribeña",
+            "usar_hyde": false
+          },
+          "id": "call_5279484434162826791",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "",
+      "tool_calls": [
+        {
+          "name": "buscar_fragmentos",
+          "args": {
+            "usar_hyde": false,
+            "consulta": "Cómo se rellena la arepa de huevo caribeña"
+          },
+          "id": "call_11032559239612787282",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "texto": "EVIDENCIA INCOMPLETA: Se encontró información general sobre la arepa de huevo (origen, ingredientes y que el huevo crudo se introduce durante la fritura y se cocina en su interior), pero falta detalle paso a paso sobre cómo se fríe la masa y cómo se realiza el proceso técnico de rellenarla con el huevo crudo.",
+      "tool_calls": []
+    }
+  ],
+  "agentes": [
+    "agente_enrutador",
+    "agente_recuperador",
+    "agente_respuesta"
+  ]
+}
